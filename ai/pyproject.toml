@@ -1,0 +1,18 @@
+[project]
+name = "english-ai-service"
+version = "0.1.0"
+description = "Servicio de IA del tutor de inglés: conversa, corrige y procesa voz."
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi>=0.168,<0.169",
+  "uvicorn[standard]>=0.38",
+  "httpx>=0.28",
+  "pydantic-settings>=2.10",
+  "python-multipart>=0.0.20",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.4", "respx>=0.22"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

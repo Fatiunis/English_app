@@ -1,0 +1,66 @@
+name: Pruebas
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  backend:
+    name: Backend (PocketBase)
+    runs-on: ubuntu-latest
+    env:
+      PB_VERSION: 0.40.6
+      PB_ADMIN_EMAIL: superuser@example.test
+      PB_ADMIN_PASSWORD: test-superuser-pass
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Descargar PocketBase
+        run: |
+          curl -sSL -o pb.zip https://github.com/pocketbase/pocketbase/releases/download/v${PB_VERSION}/pocketbase_${PB_VERSION}_linux_amd64.zip
+          unzip -q pb.zip pocketbase
+      - name: Arrancar PocketBase con las migraciones
+        run: |
+          ./pocketbase superuser upsert "$PB_ADMIN_EMAIL" "$PB_ADMIN_PASSWORD" --dir=./pb_data
+          ./pocketbase serve --http=127.0.0.1:8090 --dir=./pb_data \
+            --migrationsDir=backend/pb_migrations --hooksDir=backend/pb_hooks > pb.log 2>&1 &
+          for i in $(seq 1 30); do curl -sf http://127.0.0.1:8090/api/health && break; sleep 1; done
+      - name: Pruebas de reglas de acceso
+        working-directory: backend
+        run: npm test
+      - name: Registro de PocketBase si algo falla
+        if: failure()
+        run: cat pb.log
+
+  ai:
+    name: Servicio de IA
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ai
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -e '.[dev]'
+      - run: pytest -q
+
+  app:
+    name: App móvil
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test -- --ci

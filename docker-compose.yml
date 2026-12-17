@@ -1,0 +1,32 @@
+# Todo el servidor de la app. En Windows se corre con Docker Desktop:
+#   docker compose up -d
+# y se publica a internet con:  tailscale funnel --bg 8080
+services:
+  pocketbase:
+    build: ./backend
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - ./data/pb_data:/pb/pb_data
+
+  ai:
+    build: ./ai
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      PB_URL: http://pocketbase:8090
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    depends_on:
+      - pocketbase
+
+  proxy:
+    image: caddy:2
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./proxy/Caddyfile:/etc/caddy/Caddyfile:ro
+    depends_on:
+      - pocketbase
+      - ai

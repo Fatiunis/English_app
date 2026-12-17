@@ -1,0 +1,9 @@
+# Una sola puerta para el celular: /ai/* va al servicio de IA, lo demás a PocketBase.
+:8080 {
+	handle_path /ai/* {
+		reverse_proxy ai:8000
+	}
+	handle {
+		reverse_proxy pocketbase:8090
+	}
+}
