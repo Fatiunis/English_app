@@ -119,7 +119,7 @@ async def tutor_reply(
     _user: str = Depends(current_user),
     llm: LLMClient = Depends(get_llm),
 ) -> TutorResponse:
-    system = prompts.tutor_system(req.level, req.profile, req.goal, req.target_words)
+    system = prompts.tutor_system(req.level, req.profile, req.goal, req.target_words, req.roleplay)
     messages = [{"role": "system", "content": system}] + [
         {"role": "user" if t.role == "user" else "assistant", "content": t.text} for t in req.history
     ]
@@ -137,7 +137,26 @@ async def tutor_reply(
     reply = str(data.get("reply", "")).strip()
     if not reply:
         raise HTTPException(502, "El tutor no respondió en el formato esperado.")
-    return TutorResponse(reply=reply, corrections=_corrections(data.get("corrections"), MAX_CORRECTIONS))
+    return TutorResponse(
+        reply=reply,
+        corrections=_corrections(data.get("corrections"), MAX_CORRECTIONS),
+        goals_met=_goals_met(data.get("goals_met"), len(req.roleplay.goals) if req.roleplay else 0),
+    )
+
+
+def _goals_met(raw: object, count: int) -> list[int]:
+    """Índices válidos y sin repetir, en orden."""
+    if not isinstance(raw, list):
+        return []
+    out: set[int] = set()
+    for v in raw:
+        try:
+            i = int(v)
+        except (TypeError, ValueError):
+            continue
+        if 0 <= i < count and not isinstance(v, bool):
+            out.add(i)
+    return sorted(out)
 
 
 @app.post("/v1/writing/feedback", response_model=WritingResponse)

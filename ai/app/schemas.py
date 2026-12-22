@@ -32,6 +32,14 @@ class Turn(BaseModel):
     text: str = Field(max_length=5000)
 
 
+class Roleplay(BaseModel):
+    """Juego de rol de una lección: el tutor actúa como un personaje (Helen, Kim, Sam...)."""
+
+    persona: str = Field(min_length=1, max_length=1500, description="El personaje y sus reglas, en inglés.")
+    scenario: str = Field(min_length=1, max_length=1000, description="La situación, en español.")
+    goals: list[str] = Field(default_factory=list, max_length=6, description="Metas del alumno, en español.")
+
+
 class TutorRequest(BaseModel):
     level: Level = "A1"
     history: list[Turn] = Field(min_length=1, max_length=40)
@@ -40,11 +48,14 @@ class TutorRequest(BaseModel):
     # Objetivo de la lección del día y palabras para reforzar (70/20/10 lo decide la app).
     goal: str | None = Field(default=None, max_length=300)
     target_words: list[str] = Field(default_factory=list, max_length=20)
+    roleplay: Roleplay | None = None
 
 
 class TutorResponse(BaseModel):
     reply: str
     corrections: list[Correction] = []
+    # Con roleplay: índices (desde 0) de las metas que el alumno ya cumplió en la conversación.
+    goals_met: list[int] = []
 
 
 class WritingRequest(BaseModel):

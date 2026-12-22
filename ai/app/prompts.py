@@ -37,7 +37,7 @@ EXPLAIN_LANGUAGE = {
     "C2": "English",
 }
 
-TUTOR_SYSTEM = """You are a warm, patient private English tutor for a native Spanish speaker.
+TUTOR_SYSTEM = """{role}
 Student level: {level}. {level_guide}
 {spanish_support}
 {profile}{goal}
@@ -48,8 +48,20 @@ How to answer:
 - Each correction: "original" (the exact wrong words), "corrected", "explanation_es" (max 3 short sentences in {explain_language}) and "tag", one id from this list:
 {taxonomy}
 - If there are no mistakes, "corrections" is [].
-Answer ONLY with JSON:
-{{"reply": "...", "corrections": [{{"original": "...", "corrected": "...", "explanation_es": "...", "tag": "GRAM_TENSE_CHOICE"}}]}}"""
+{roleplay_rules}Answer ONLY with JSON:
+{{"reply": "...", "corrections": [{{"original": "...", "corrected": "...", "explanation_es": "...", "tag": "GRAM_TENSE_CHOICE"}}]{goals_json}}}"""
+
+TUTOR_ROLE = "You are a warm, patient private English tutor for a native Spanish speaker."
+
+ROLEPLAY_ROLE = """This is a role-play to practise English with a native Spanish speaker. Stay in character the whole time:
+{persona}
+Situation (in Spanish, for context): {scenario}"""
+
+ROLEPLAY_RULES = """- Speak only as your character in "reply"; never say you are a tutor or an AI. Corrections still go in "corrections".
+- The student has these goals (numbered from 0):
+{goals}
+- In "goals_met" list the numbers of ALL goals the student has already achieved anywhere in the conversation so far.
+"""
 
 WRITING_SYSTEM = """You correct an English text written by a native Spanish speaker at level {level}.
 Correct every mistake that matters for communication at that level. For each one give "original", "corrected",
@@ -126,9 +138,27 @@ def goal_text(goal: str | None, target_words: list[str] | None) -> str:
     return " ".join(parts) + "\n" if parts else ""
 
 
-def tutor_system(level: str, profile: dict | None, goal: str | None = None, target_words: list[str] | None = None) -> str:
+def tutor_system(
+    level: str,
+    profile: dict | None,
+    goal: str | None = None,
+    target_words: list[str] | None = None,
+    roleplay=None,
+) -> str:
     lvl = base_level(level)
+    role, rules, goals_json = TUTOR_ROLE, "", ""
+    if roleplay is not None:
+        role = ROLEPLAY_ROLE.format(persona=roleplay.persona, scenario=roleplay.scenario)
+        if roleplay.goals:
+            goals = "\n".join(f"  {i}. {g}" for i, g in enumerate(roleplay.goals))
+            rules = ROLEPLAY_RULES.format(goals=goals)
+            goals_json = ', "goals_met": [0]'
+        else:
+            rules = ROLEPLAY_RULES.split("- The student has")[0]
     return TUTOR_SYSTEM.format(
+        role=role,
+        roleplay_rules=rules,
+        goals_json=goals_json,
         level=level,
         level_guide=LEVEL_GUIDE[lvl],
         spanish_support=SPANISH_SUPPORT[lvl],

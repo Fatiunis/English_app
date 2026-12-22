@@ -27,6 +27,16 @@ Si una parte de voz no está configurada, su ruta responde 503 y la app usa el r
 
 Cada corrección trae `original`, `corrected`, `explanation_es`, `tag` y `area`. El `tag` siempre es uno de los 21 tipos de error de hispanohablantes del método (por ejemplo `GRAM_TENSE_CHOICE` o `VOC_FALSE_FRIEND`; la lista está en `ai/app/taxonomy.py`). Si el modelo inventa otra etiqueta, el servicio la cambia por la más cercana, así que la app puede guardarla tal cual en `error_log.tag`. El `area` es `grammar`, `vocabulary`, `spelling` o `pronunciation`.
 
+### Juegos de rol
+
+Con el campo opcional `roleplay` en `/v1/tutor/reply`, el tutor actúa como un personaje de la lección (Helen, Kim, Sam...) y sigue las mismas reglas de nivel y correcciones:
+
+```
+"roleplay": {"persona": "You are Helen, a waitress...", "scenario": "Estás en un restaurante...", "goals": ["Saludar", "Pedir una bebida"]}
+```
+
+`persona` va en inglés, `scenario` y `goals` (máximo 6) en español. La respuesta trae `goals_met`: los índices, desde 0, de las metas que el alumno ya cumplió en toda la conversación. Los índices fuera de rango se descartan.
+
 ### Niveles
 
 `level` acepta `A1` a `C2` y también los subniveles del método (`A1.1`, `A1.2`... `C1.2`). Según el nivel, el tutor cambia:
@@ -114,6 +124,7 @@ Cada línea de `lecciones.jsonl` es `{"id": "...", "text": "...", "voice": "af_h
 - Pronunciación: se corrigieron los campos que se envían a OpenPronounce (`file`, `expected_text`, `lang`) y la respuesta ahora tiene un formato fijo, con consejos en español por tipo de error.
 - Transcripción: `whisper-server` convierte el audio del celular (m4a) con `--convert` y detecta si el alumno habla en español.
 - Perfil `voz` en `docker-compose.yml` con whisper.cpp, Kokoro y OpenPronounce.
+- Juegos de rol: campo `roleplay` en el tutor y `goals_met` en la respuesta (pedido del hilo de integración).
 - Scripts `evaluar_tutor` (velocidad y calidad con un modelo real) y `generar_audios`.
 - Las rutas que ya existían siguen igual. El único cambio visible es que `tag` ahora trae ids como `GRAM_TENSE_CHOICE` en lugar de etiquetas libres como `verb-tense`.
 

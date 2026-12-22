@@ -99,7 +99,7 @@ def test_tutor_tolerates_plain_text(client):
     respx.post(f"{PRIMARY}/chat/completions").mock(return_value=llm_answer("Great, tell me more!"))
     res = client.post("/v1/tutor/reply", json=TUTOR_BODY)
     assert res.status_code == 200
-    assert res.json() == {"reply": "Great, tell me more!", "corrections": []}
+    assert res.json() == {"reply": "Great, tell me more!", "corrections": [], "goals_met": []}
 
 
 @respx.mock

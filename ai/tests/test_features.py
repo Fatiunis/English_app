@@ -427,3 +427,55 @@ def test_generar_audios_skips_existing(tmp_path):
     assert json.loads(route.calls[0].request.content)["speed"] == 0.8
     with pytest.raises(ValueError), httpx.Client() as c:
         generate([{"id": "../x", "text": "no"}], tmp_path, "http://kokoro.test/speech", "af_heart", 1.0, "mp3", c)
+
+
+# ---------- Juegos de rol ----------
+
+ROLEPLAY = {
+    "persona": "You are Helen, a friendly waitress at a diner in Chicago. Keep answers short.",
+    "scenario": "Estás en un restaurante y quieres pedir comida.",
+    "goals": ["Saludar", "Pedir una bebida", "Pedir la cuenta"],
+}
+
+
+def test_roleplay_prompt_has_persona_and_numbered_goals():
+    from app.schemas import Roleplay
+
+    text = prompts.tutor_system("A2", None, roleplay=Roleplay(**ROLEPLAY))
+    assert "Helen" in text and "restaurante" in text
+    assert "0. Saludar" in text and "2. Pedir la cuenta" in text
+    assert '"goals_met"' in text and "private English tutor" not in text
+    no_goals = prompts.tutor_system("A2", None, roleplay=Roleplay(persona="You are Kim.", scenario="Una tienda."))
+    assert "Kim" in no_goals and "goals_met" not in no_goals
+    assert "goals_met" not in prompts.tutor_system("A2", None)
+
+
+@respx.mock
+def test_roleplay_returns_valid_goals_met(client):
+    route = respx.post(f"{PRIMARY}/chat/completions").mock(
+        return_value=llm_answer(
+            '{"reply": "Hi hon, what can I get you?", "corrections": [], "goals_met": [0, 1, 1, 7, -1, "x", true]}'
+        )
+    )
+    res = client.post(
+        "/v1/tutor/reply",
+        json={"level": "A2", "history": [{"role": "user", "text": "Hello! A coffee please"}], "roleplay": ROLEPLAY},
+    )
+    assert res.status_code == 200
+    assert res.json()["goals_met"] == [0, 1]
+    assert "Helen" in json.loads(route.calls[0].request.content)["messages"][0]["content"]
+
+
+@respx.mock
+def test_without_roleplay_goals_met_is_empty(client):
+    respx.post(f"{PRIMARY}/chat/completions").mock(
+        return_value=llm_answer('{"reply": "Hi", "corrections": [], "goals_met": [0]}')
+    )
+    res = client.post("/v1/tutor/reply", json={"level": "A1", "history": [{"role": "user", "text": "hi"}]})
+    assert res.json()["goals_met"] == []
+
+
+def test_roleplay_limits_goals(client):
+    bad = dict(ROLEPLAY, goals=[f"g{i}" for i in range(7)])
+    res = client.post("/v1/tutor/reply", json={"level": "A1", "history": [{"role": "user", "text": "hi"}], "roleplay": bad})
+    assert res.status_code == 422
