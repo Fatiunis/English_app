@@ -21,7 +21,7 @@ Celular ──https──> Tailscale Funnel ──> proxy :8080 ──> PocketBa
 
 ## Puesta en marcha
 
-Ver [docs/puesta-en-marcha.md](docs/puesta-en-marcha.md).
+En Windows, con doble clic en `scripts/windows/Iniciar.bat`: ver [docs/puesta-en-marcha.md](docs/puesta-en-marcha.md). App: [docs/apk.md](docs/apk.md). Cambios y propuestas: [docs/cambios.md](docs/cambios.md).
 
 ## Pruebas
 

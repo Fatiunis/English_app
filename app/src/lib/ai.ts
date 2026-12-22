@@ -1,4 +1,4 @@
-import { AI_URL } from './config';
+import { getAiUrl } from './config';
 
 export type Level = 'A1' | 'A2' | 'B1' | 'B2' | 'C1' | 'C2';
 
@@ -21,7 +21,7 @@ export class AIError extends Error {
 }
 
 async function post<T>(path: string, token: string, body: unknown, fetchImpl: typeof fetch = fetch): Promise<T> {
-  const res = await fetchImpl(`${AI_URL}${path}`, {
+  const res = await fetchImpl(`${getAiUrl()}${path}`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', Authorization: token },
     body: JSON.stringify(body),
