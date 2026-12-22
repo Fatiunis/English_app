@@ -65,7 +65,9 @@ def test_tutor_returns_reply_and_corrections(client):
     assert res.status_code == 200
     body = res.json()
     assert body["reply"].startswith("Nice!")
-    assert body["corrections"][0]["tag"] == "verb-tense"
+    # Las etiquetas libres se traducen a la lista cerrada.
+    assert body["corrections"][0]["tag"] == "GRAM_TENSE_CHOICE"
+    assert body["corrections"][0]["area"] == "grammar"
     sent = json.loads(route.calls[0].request.content)
     assert sent["model"] == "m1"
     assert "A2" in sent["messages"][0]["content"]

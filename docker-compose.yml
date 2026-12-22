@@ -1,6 +1,10 @@
 # Todo el servidor de la app. En Windows se corre con Docker Desktop:
 #   docker compose up -d
 # y se publica a internet con:  tailscale funnel --bg 8080
+#
+# Voz en el servidor (opcional, ver docs/ia.md): transcripción, pronunciación y voz del tutor.
+#   docker compose --profile voz up -d
+# Sin ese perfil la app usa el reconocimiento y la voz del teléfono.
 services:
   pocketbase:
     build: ./backend
@@ -30,3 +34,35 @@ services:
     depends_on:
       - pocketbase
       - ai
+
+  # ---------- Perfil "voz" (opcional) ----------
+
+  whisper:
+    profiles: ["voz"]
+    image: ghcr.io/ggml-org/whisper.cpp:main
+    restart: unless-stopped
+    environment:
+      WHISPER_MODEL: ${WHISPER_MODEL:-small}
+    volumes:
+      - ./data/whisper:/models
+    # Descarga el modelo la primera vez (small: ~490 MB) y entiende inglés y español.
+    command:
+      - >-
+        test -f /models/ggml-$${WHISPER_MODEL}.bin ||
+        /app/models/download-ggml-model.sh $${WHISPER_MODEL} /models &&
+        whisper-server --host 0.0.0.0 --port 8080 -m /models/ggml-$${WHISPER_MODEL}.bin
+        -l auto --convert -t 4
+
+  kokoro:
+    profiles: ["voz"]
+    image: ghcr.io/remsky/kokoro-fastapi-cpu:latest
+    restart: unless-stopped
+    ports:
+      # Solo en esta PC, para generar los audios de las lecciones con scripts/generar_audios.py.
+      - "127.0.0.1:8880:8880"
+
+  pronunciacion:
+    profiles: ["voz"]
+    # Se construye desde el código de OpenPronounce (AGPL-3.0). La primera vez descarga ~2.4 GB de modelos.
+    build: https://github.com/Halleck45/OpenPronounce.git
+    restart: unless-stopped

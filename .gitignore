@@ -1,8 +1,9 @@
 .env
-data/
+/data/
 node_modules/
 __pycache__/
 *.egg-info/
 .pytest_cache/
 .venv/
 pb_data/
+build/
