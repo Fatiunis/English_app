@@ -1,0 +1,1554 @@
+{
+  "code": "a1-02",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "order": 2,
+  "title_en": "Where are you from?",
+  "title_es": "¿De dónde eres?",
+  "summary_es": "Primer día de Ana en el hospital: conoce a Sam y a sus compañeros.",
+  "can_do": [
+    "Puedo decir de dónde soy y preguntar a otros",
+    "Puedo presentar a otra persona con he y she",
+    "Puedo decir y preguntar la edad",
+    "Puedo decir que algo no es cierto con isn't y aren't"
+  ],
+  "cast": [
+    {
+      "name": "Ana",
+      "role_es": "Enfermera nueva en el hospital"
+    },
+    {
+      "name": "Sam",
+      "role_es": "Enfermero, compañero de Ana, de Filipinas"
+    },
+    {
+      "name": "Dr. Gray",
+      "role_es": "Doctora del hospital, de Canadá"
+    },
+    {
+      "name": "Tom",
+      "role_es": "Enfermero de Texas, amigo de Sam"
+    },
+    {
+      "name": "Mr. Brown",
+      "role_es": "Paciente del hospital"
+    }
+  ],
+  "vocab": [
+    {
+      "term": "where",
+      "es": "dónde",
+      "example": "Where are you from?",
+      "emoji": "📍"
+    },
+    {
+      "term": "from",
+      "es": "de (origen)",
+      "example": "I'm from Guatemala.",
+      "emoji": "🧭"
+    },
+    {
+      "term": "Guatemala",
+      "es": "Guatemala",
+      "example": "I'm from Guatemala.",
+      "emoji": "🇬🇹"
+    },
+    {
+      "term": "the Philippines",
+      "es": "Filipinas",
+      "example": "I'm from the Philippines.",
+      "emoji": "🇵🇭"
+    },
+    {
+      "term": "Canada",
+      "es": "Canadá",
+      "example": "She's from Canada.",
+      "emoji": "🇨🇦"
+    },
+    {
+      "term": "the United States",
+      "es": "Estados Unidos",
+      "example": "He's from the United States.",
+      "emoji": "🇺🇸"
+    },
+    {
+      "term": "Mexico",
+      "es": "México",
+      "emoji": "🇲🇽"
+    },
+    {
+      "term": "Spain",
+      "es": "España",
+      "example": "Spain, not Espain!",
+      "emoji": "🇪🇸"
+    },
+    {
+      "term": "nurse",
+      "es": "enfermero, enfermera",
+      "example": "Are you the new nurse?",
+      "emoji": "🧑‍⚕️"
+    },
+    {
+      "term": "doctor",
+      "es": "doctor, doctora",
+      "example": "This is Dr. Gray.",
+      "emoji": "🩺"
+    },
+    {
+      "term": "patient",
+      "es": "paciente",
+      "example": "Mr. Brown is a patient.",
+      "emoji": "🛏️"
+    },
+    {
+      "term": "hospital",
+      "es": "hospital",
+      "example": "Welcome to the hospital!",
+      "emoji": "🏥"
+    },
+    {
+      "term": "this is",
+      "es": "este es, esta es (para presentar)",
+      "example": "This is Tom.",
+      "emoji": "👉"
+    },
+    {
+      "term": "he",
+      "es": "él",
+      "example": "He's from Texas.",
+      "emoji": "👨"
+    },
+    {
+      "term": "she",
+      "es": "ella",
+      "example": "She's from Canada.",
+      "emoji": "👩"
+    },
+    {
+      "term": "they",
+      "es": "ellos, ellas",
+      "example": "They're friends.",
+      "emoji": "👥"
+    },
+    {
+      "term": "friend",
+      "es": "amigo, amiga",
+      "example": "Sam and Tom are friends.",
+      "emoji": "🤝"
+    },
+    {
+      "term": "how old",
+      "es": "cuántos años (edad)",
+      "example": "How old are you?",
+      "emoji": "🎂"
+    },
+    {
+      "term": "years old",
+      "es": "años (de edad)",
+      "example": "I'm 73 years old.",
+      "emoji": "🎂"
+    },
+    {
+      "term": "eleven",
+      "es": "once",
+      "emoji": "1️⃣"
+    },
+    {
+      "term": "twelve",
+      "es": "doce",
+      "emoji": "1️⃣"
+    },
+    {
+      "term": "thirteen",
+      "es": "trece",
+      "example": "Thirteen, not thirty.",
+      "emoji": "1️⃣"
+    },
+    {
+      "term": "fifteen",
+      "es": "quince",
+      "emoji": "1️⃣"
+    },
+    {
+      "term": "twenty",
+      "es": "veinte",
+      "emoji": "2️⃣"
+    },
+    {
+      "term": "thirty",
+      "es": "treinta",
+      "example": "Thirty or thirteen?",
+      "emoji": "3️⃣"
+    },
+    {
+      "term": "forty",
+      "es": "cuarenta",
+      "emoji": "4️⃣"
+    },
+    {
+      "term": "fifty",
+      "es": "cincuenta",
+      "emoji": "5️⃣"
+    },
+    {
+      "term": "seventy",
+      "es": "setenta",
+      "example": "I'm seventy-three.",
+      "emoji": "7️⃣"
+    },
+    {
+      "term": "a hundred",
+      "es": "cien",
+      "emoji": "💯"
+    },
+    {
+      "term": "isn't",
+      "es": "no es, no está",
+      "example": "She isn't from the US.",
+      "emoji": "🚫"
+    },
+    {
+      "term": "aren't",
+      "es": "no son, no están",
+      "example": "They aren't doctors.",
+      "emoji": "🚫"
+    },
+    {
+      "term": "lunch",
+      "es": "almuerzo",
+      "example": "It's lunch time!",
+      "emoji": "🥪"
+    }
+  ],
+  "roleplay": {
+    "scenario_es": "Es la hora del almuerzo en el hospital. Sam te pregunta por tu vida y por los compañeros. Responde y hazle preguntas también.",
+    "persona": "Sam Reyes, a cheerful 30-year-old nurse from the Philippines. He asks where the learner is from and how old they are, then asks about Dr. Gray (Canada) and Tom (Texas, USA) with yes/no questions where some answers are 'no'. He also answers the learner's questions about himself.",
+    "opening": "Hey! Lunch time! So, where are you from?",
+    "goals": [
+      "Di de dónde eres",
+      "Pregúntale a Sam de dónde es o cuántos años tiene",
+      "Responde una pregunta con No, she isn't o No, he isn't"
+    ],
+    "hint_es": "Puedes decir: I'm from… / Where are you from? / How old are you? / No, she isn't. She's from…",
+    "allowed_vocab": [
+      "where",
+      "from",
+      "how old",
+      "years old",
+      "he",
+      "she",
+      "they",
+      "isn't",
+      "aren't",
+      "nurse",
+      "doctor",
+      "friend",
+      "lunch"
+    ],
+    "max_turns": 10
+  },
+  "lessons": [
+    {
+      "n": 1,
+      "title_es": "¿De dónde eres?",
+      "activities": [
+        {
+          "type": "vocab_intro",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.countries"
+          ],
+          "terms": [
+            "where",
+            "from",
+            "Guatemala",
+            "the Philippines",
+            "nurse",
+            "hospital",
+            "Spain",
+            "Mexico"
+          ]
+        },
+        {
+          "type": "story",
+          "strand": "input",
+          "skills": [
+            "a1.listen.personal_info",
+            "a1.vocab.countries"
+          ],
+          "title_es": "Episodio 5: El primer día en el hospital",
+          "intro_es": "Ana empieza a trabajar en un hospital de Houston. Un enfermero se le acerca en el pasillo.",
+          "lines": [
+            {
+              "speaker": "Sam",
+              "en": "Hi! Are you the new nurse?",
+              "es": "¡Hola! ¿Eres la enfermera nueva?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Yes, I'm Ana. Nice to meet you.",
+              "es": "Sí, soy Ana. Mucho gusto."
+            },
+            {
+              "speaker": "Sam",
+              "en": "Nice to meet you, Ana. I'm Sam. Welcome to the hospital!",
+              "es": "Mucho gusto, Ana. Soy Sam. ¡Bienvenida al hospital!"
+            },
+            {
+              "speaker": "Sam",
+              "en": "Where are you from?",
+              "es": "¿De dónde eres?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "I'm from Guatemala. And you?",
+              "es": "Soy de Guatemala. ¿Y tú?"
+            },
+            {
+              "speaker": "Sam",
+              "en": "I'm from the Philippines. From Manila.",
+              "es": "Soy de Filipinas. De Manila."
+            },
+            {
+              "speaker": "Ana",
+              "en": "Oh, cool!",
+              "es": "¡Ah, qué bien!"
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-02/e1-p1.svg",
+              "alt_es": "En el pasillo del hospital, Sam saluda a Ana.",
+              "from_line": 0,
+              "to_line": 2
+            },
+            {
+              "img": "a1-02/e1-p2.svg",
+              "alt_es": "Sam y Ana conversan; un globo muestra a Guatemala y otro a Filipinas.",
+              "from_line": 3,
+              "to_line": 6
+            }
+          ]
+        },
+        {
+          "type": "grammar_tip",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.wh_basic",
+            "a1.pron.s_clusters"
+          ],
+          "title_es": "Where are you from? I'm from…",
+          "body_es": "Para preguntar el origen se dice Where are you from?, con from al final. Se responde I'm from y el país. Ojo: Spain y school empiezan con s, sin \"e\" antes: no se dice \"Espain\".",
+          "examples": [
+            {
+              "en": "Where are you from?",
+              "es": "¿De dónde eres?"
+            },
+            {
+              "en": "I'm from Guatemala.",
+              "es": "Soy de Guatemala."
+            },
+            {
+              "en": "I'm from Spain.",
+              "es": "Soy de España. (Spain, sin e al inicio)"
+            }
+          ]
+        },
+        {
+          "type": "listen_tap",
+          "strand": "input",
+          "skills": [
+            "a1.vocab.countries"
+          ],
+          "items": [
+            {
+              "say": "I'm from Guatemala.",
+              "options": [
+                "Guatemala",
+                "Mexico",
+                "Canada",
+                "Spain"
+              ],
+              "answer": 0
+            },
+            {
+              "say": "I'm from the Philippines.",
+              "options": [
+                "Mexico",
+                "the Philippines",
+                "Spain",
+                "Canada"
+              ],
+              "answer": 1
+            },
+            {
+              "say": "I'm from Spain.",
+              "options": [
+                "Canada",
+                "Guatemala",
+                "Spain",
+                "the United States"
+              ],
+              "answer": 2
+            },
+            {
+              "say": "I'm from Mexico.",
+              "options": [
+                "the Philippines",
+                "Spain",
+                "Canada",
+                "Mexico"
+              ],
+              "answer": 3
+            },
+            {
+              "say": "I'm from Canada.",
+              "options": [
+                "Canada",
+                "Guatemala",
+                "Mexico",
+                "Spain"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "type": "repeat",
+          "strand": "output",
+          "skills": [
+            "a1.pron.s_clusters",
+            "a1.speak.ask_personal"
+          ],
+          "items": [
+            {
+              "en": "Where are you from?",
+              "es": "¿De dónde eres?"
+            },
+            {
+              "en": "I'm from Guatemala.",
+              "es": "Soy de Guatemala."
+            },
+            {
+              "en": "Spain, Spanish, school.",
+              "es": "España, español, escuela. (Empieza con s, sin e.)"
+            },
+            {
+              "en": "Welcome to the hospital!",
+              "es": "¡Bienvenida al hospital!"
+            }
+          ]
+        },
+        {
+          "type": "roleplay",
+          "strand": "output",
+          "skills": [
+            "a1.speak.introduce_self",
+            "a1.speak.ask_personal"
+          ],
+          "scenario_es": "Es tu primer día de trabajo. Un compañero se presenta en el pasillo.",
+          "persona": "Sam Reyes, a cheerful nurse from Manila, the Philippines. He introduces himself, asks the learner's name and where they are from, and answers when the learner asks him.",
+          "opening": "Hi! Are you new here?",
+          "goals": [
+            "Di tu nombre",
+            "Di de dónde eres",
+            "Pregúntale a Sam de dónde es"
+          ],
+          "hint_es": "Puedes decir: Yes, I'm… / I'm from… / Where are you from?",
+          "allowed_vocab": [
+            "where",
+            "from",
+            "nurse",
+            "hospital",
+            "nice to meet you",
+            "and you"
+          ],
+          "max_turns": 8
+        },
+        {
+          "type": "write",
+          "strand": "output",
+          "skills": [
+            "a1.write.personal_form"
+          ],
+          "prompt_es": "Escribe 2 frases: tu nombre y de dónde eres (país y ciudad).",
+          "min_words": 8,
+          "model_en": "I'm Diego. I'm from Guatemala, from Guatemala City."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title_es": "Él es Tom, ella es la doctora Gray",
+      "activities": [
+        {
+          "type": "vocab_intro",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.subject_pronouns",
+            "a1.vocab.jobs"
+          ],
+          "terms": [
+            "this is",
+            "he",
+            "she",
+            "doctor",
+            "Canada",
+            "the United States",
+            "friend",
+            "they"
+          ]
+        },
+        {
+          "type": "story",
+          "strand": "input",
+          "skills": [
+            "a1.listen.personal_info",
+            "a1.grammar.subject_pronouns"
+          ],
+          "title_es": "Episodio 6: Los compañeros",
+          "intro_es": "Sam le presenta a Ana dos personas del equipo.",
+          "lines": [
+            {
+              "speaker": "Sam",
+              "en": "Ana, this is Dr. Gray.",
+              "es": "Ana, ella es la doctora Gray."
+            },
+            {
+              "speaker": "Dr. Gray",
+              "en": "Hello, Ana. Welcome!",
+              "es": "Hola, Ana. ¡Bienvenida!"
+            },
+            {
+              "speaker": "Sam",
+              "en": "She's from Canada. She's a great doctor.",
+              "es": "Es de Canadá. Es una gran doctora."
+            },
+            {
+              "speaker": "Sam",
+              "en": "And this is Tom. He's a nurse too. He's from Texas.",
+              "es": "Y él es Tom. También es enfermero. Es de Texas."
+            },
+            {
+              "speaker": "Tom",
+              "en": "Hi, Ana! Sam and I are friends.",
+              "es": "¡Hola, Ana! Sam y yo somos amigos."
+            },
+            {
+              "speaker": "Ana",
+              "en": "Nice to meet you, Tom. Nice to meet you, Dr. Gray.",
+              "es": "Mucho gusto, Tom. Mucho gusto, doctora Gray."
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-02/e2-p1.svg",
+              "alt_es": "Sam presenta a la doctora Gray, que saluda a Ana.",
+              "from_line": 0,
+              "to_line": 2
+            },
+            {
+              "img": "a1-02/e2-p2.svg",
+              "alt_es": "Tom saluda con la mano a Ana; Sam está a su lado.",
+              "from_line": 3,
+              "to_line": 5
+            }
+          ]
+        },
+        {
+          "type": "grammar_tip",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.subject_pronouns",
+            "a1.grammar.be_present"
+          ],
+          "title_es": "He's, she's, they're",
+          "body_es": "He es él y she es ella; no se pueden omitir. Con be quedan he's, she's y they're. Para presentar a alguien se dice This is…, aunque sea una persona.",
+          "examples": [
+            {
+              "en": "This is Tom. He's from Texas.",
+              "es": "Él es Tom. Es de Texas."
+            },
+            {
+              "en": "This is Dr. Gray. She's from Canada.",
+              "es": "Ella es la doctora Gray. Es de Canadá."
+            },
+            {
+              "en": "Sam and Tom are friends. They're nurses.",
+              "es": "Sam y Tom son amigos. Son enfermeros."
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.subject_pronouns"
+          ],
+          "items": [
+            {
+              "prompt_es": "Dr. Gray es mujer. ___ is from Canada.",
+              "options": [
+                "He",
+                "She",
+                "They"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "Tom es hombre. ___ is a nurse.",
+              "options": [
+                "She",
+                "It",
+                "He"
+              ],
+              "answer": 2
+            },
+            {
+              "prompt_es": "Sam y Tom. ___ are friends.",
+              "options": [
+                "They",
+                "He",
+                "She"
+              ],
+              "answer": 0
+            },
+            {
+              "prompt_es": "Presentas a Sam:",
+              "options": [
+                "He is Sam.",
+                "This is Sam.",
+                "Is Sam."
+              ],
+              "answer": 1,
+              "explanation_es": "Para presentar se usa This is…"
+            },
+            {
+              "prompt_es": "Ana es de Guatemala:",
+              "options": [
+                "She's from Guatemala.",
+                "Is from Guatemala.",
+                "He's from Guatemala."
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "type": "memory",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.countries"
+          ],
+          "pairs": [
+            {
+              "en": "Canada",
+              "es": "Canadá"
+            },
+            {
+              "en": "the Philippines",
+              "es": "Filipinas"
+            },
+            {
+              "en": "the United States",
+              "es": "Estados Unidos"
+            },
+            {
+              "en": "Spain",
+              "es": "España"
+            },
+            {
+              "en": "doctor",
+              "es": "doctora"
+            },
+            {
+              "en": "friend",
+              "es": "amigo"
+            }
+          ]
+        },
+        {
+          "type": "roleplay",
+          "strand": "output",
+          "skills": [
+            "a1.speak.introduce_self",
+            "a1.grammar.subject_pronouns"
+          ],
+          "scenario_es": "Llega un estudiante nuevo, Max, al hospital. Tú le presentas a Sam y a la doctora Gray.",
+          "persona": "Max, a shy new student nurse. The learner must introduce Sam (from the Philippines) and Dr. Gray (from Canada) to him. Max asks simple questions like 'Where is he from?' or 'Is she a doctor?'.",
+          "opening": "Hi... I'm Max. I'm new. Who's that?",
+          "goals": [
+            "Presenta a Sam con This is…",
+            "Di de dónde es Sam (he's from…)",
+            "Presenta a la doctora Gray y di de dónde es (she's from…)"
+          ],
+          "hint_es": "Puedes decir: This is Sam. He's from the Philippines. / This is Dr. Gray. She's from Canada.",
+          "allowed_vocab": [
+            "this is",
+            "he",
+            "she",
+            "from",
+            "nurse",
+            "doctor",
+            "the Philippines",
+            "Canada"
+          ],
+          "max_turns": 8
+        },
+        {
+          "type": "write",
+          "strand": "output",
+          "skills": [
+            "a1.write.personal_form",
+            "a1.grammar.subject_pronouns"
+          ],
+          "prompt_es": "Presenta por escrito a dos personas que conoces: su nombre y de dónde son. Usa he o she.",
+          "min_words": 12,
+          "model_en": "This is Rosa. She's from Guatemala. This is Mario. He's from Mexico."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title_es": "¿Cuántos años tiene?",
+      "activities": [
+        {
+          "type": "vocab_intro",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.numbers_0_20",
+            "a1.grammar.age_with_be"
+          ],
+          "terms": [
+            "how old",
+            "years old",
+            "patient",
+            "eleven",
+            "twelve",
+            "thirteen",
+            "fifteen",
+            "twenty",
+            "thirty",
+            "forty",
+            "fifty",
+            "seventy",
+            "a hundred"
+          ]
+        },
+        {
+          "type": "story",
+          "strand": "input",
+          "skills": [
+            "a1.listen.numbers_spelling",
+            "a1.grammar.age_with_be"
+          ],
+          "title_es": "Episodio 7: El señor Brown",
+          "intro_es": "Ana llena la ficha de un paciente mayor, el señor Brown. Él habla rápido.",
+          "lines": [
+            {
+              "speaker": "Ana",
+              "en": "Good morning, Mr. Brown. How old are you?",
+              "es": "Buenos días, señor Brown. ¿Cuántos años tiene?"
+            },
+            {
+              "speaker": "Mr. Brown",
+              "en": "I'm seventy-three.",
+              "es": "Tengo setenta y tres."
+            },
+            {
+              "speaker": "Ana",
+              "en": "Sorry, thirty-three?",
+              "es": "Perdón, ¿treinta y tres?"
+            },
+            {
+              "speaker": "Mr. Brown",
+              "en": "Ha! No, I'm not thirty-three. Seventy-three! Seven, three.",
+              "es": "¡Ja! No, no tengo treinta y tres. ¡Setenta y tres! Siete, tres."
+            },
+            {
+              "speaker": "Ana",
+              "en": "Seventy-three. Thank you!",
+              "es": "Setenta y tres. ¡Gracias!"
+            },
+            {
+              "speaker": "Mr. Brown",
+              "en": "And you? How old are you?",
+              "es": "¿Y usted? ¿Cuántos años tiene?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "I'm twenty-nine.",
+              "es": "Tengo veintinueve."
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-02/e3-p1.svg",
+              "alt_es": "Ana, con una tabla de notas, pregunta la edad al señor Brown, sentado en la cama.",
+              "from_line": 0,
+              "to_line": 2
+            },
+            {
+              "img": "a1-02/e3-p2.svg",
+              "alt_es": "El señor Brown se ríe y muestra el número 73.",
+              "from_line": 3,
+              "to_line": 6
+            }
+          ]
+        },
+        {
+          "type": "grammar_tip",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.age_with_be",
+            "a1.listen.numbers_spelling",
+            "a1.pron.word_stress_numbers"
+          ],
+          "title_es": "I'm 29, no \"I have 29\"",
+          "body_es": "En inglés la edad se dice con be: I'm 29 (soy 29), nunca \"I have 29 years\". Thirteen (13) lleva la fuerza al final: thir-TEEN; thirty (30) al inicio: THIR-ty.",
+          "examples": [
+            {
+              "en": "How old are you?",
+              "es": "¿Cuántos años tienes?"
+            },
+            {
+              "en": "I'm twenty-nine.",
+              "es": "Tengo veintinueve."
+            },
+            {
+              "en": "thirTEEN / THIRty",
+              "es": "13 / 30"
+            },
+            {
+              "en": "fifTEEN / FIFty",
+              "es": "15 / 50"
+            }
+          ]
+        },
+        {
+          "type": "listen_tap",
+          "strand": "input",
+          "skills": [
+            "a1.listen.numbers_spelling",
+            "a1.vocab.numbers_0_20"
+          ],
+          "items": [
+            {
+              "say": "thirteen",
+              "options": [
+                "13",
+                "30",
+                "3",
+                "33"
+              ],
+              "answer": 0
+            },
+            {
+              "say": "thirty",
+              "options": [
+                "13",
+                "30",
+                "33",
+                "3"
+              ],
+              "answer": 1
+            },
+            {
+              "say": "fifteen",
+              "options": [
+                "50",
+                "5",
+                "15",
+                "55"
+              ],
+              "answer": 2
+            },
+            {
+              "say": "fifty",
+              "options": [
+                "15",
+                "5",
+                "55",
+                "50"
+              ],
+              "answer": 3
+            },
+            {
+              "say": "seventy-three",
+              "options": [
+                "73",
+                "37",
+                "33",
+                "70"
+              ],
+              "answer": 0
+            },
+            {
+              "say": "twenty-nine",
+              "options": [
+                "92",
+                "29",
+                "19",
+                "20"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "twin_sounds",
+          "strand": "form",
+          "skills": [
+            "a1.listen.numbers_spelling",
+            "a1.pron.word_stress_numbers"
+          ],
+          "items": [
+            {
+              "a": "thirteen",
+              "b": "thirty",
+              "say": "thirteen"
+            },
+            {
+              "a": "thirteen",
+              "b": "thirty",
+              "say": "thirty"
+            },
+            {
+              "a": "fifteen",
+              "b": "fifty",
+              "say": "fifty"
+            },
+            {
+              "a": "fourteen",
+              "b": "forty",
+              "say": "fourteen"
+            },
+            {
+              "a": "seventeen",
+              "b": "seventy",
+              "say": "seventy"
+            },
+            {
+              "a": "nineteen",
+              "b": "ninety",
+              "say": "nineteen"
+            }
+          ]
+        },
+        {
+          "type": "error_detective",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.age_with_be"
+          ],
+          "items": [
+            {
+              "sentence": "I have 29 years.",
+              "wrong": "have 29 years",
+              "right": "'m 29",
+              "explanation_es": "La edad va con be: I'm 29.",
+              "error_tag": "VOC_LITERAL_TRANSLATION"
+            },
+            {
+              "sentence": "He have 73 years.",
+              "wrong": "have 73 years",
+              "right": "'s 73",
+              "explanation_es": "Se dice He's 73.",
+              "error_tag": "VOC_LITERAL_TRANSLATION"
+            },
+            {
+              "sentence": "How many years you have?",
+              "wrong": "How many years you have",
+              "right": "How old are you",
+              "explanation_es": "Para la edad se pregunta How old are you?",
+              "error_tag": "VOC_LITERAL_TRANSLATION"
+            },
+            {
+              "sentence": "Is 30 years old.",
+              "wrong": "Is",
+              "right": "She's",
+              "explanation_es": "Falta decir quién: She's 30 years old.",
+              "error_tag": "GRAM_SUBJECT_OMISSION"
+            }
+          ]
+        },
+        {
+          "type": "roleplay",
+          "strand": "output",
+          "skills": [
+            "a1.speak.ask_personal",
+            "a1.grammar.age_with_be"
+          ],
+          "scenario_es": "Eres el enfermero o la enfermera. Llenas la ficha de una paciente nueva: nombre, de dónde es y edad.",
+          "persona": "Mrs. Lopez, a friendly 64-year-old patient from Mexico. She answers the learner's questions. When asked her age she says 'sixty-four' quickly; if the learner repeats it wrong she corrects them.",
+          "opening": "Hello, nurse! Is this my room?",
+          "goals": [
+            "Pregunta su nombre",
+            "Pregunta de dónde es",
+            "Pregunta su edad y repítela bien"
+          ],
+          "hint_es": "Puedes decir: What's your name? / Where are you from? / How old are you? / Sixty-four?",
+          "allowed_vocab": [
+            "name",
+            "where",
+            "from",
+            "how old",
+            "years old",
+            "sixty",
+            "four",
+            "patient",
+            "room"
+          ],
+          "max_turns": 8
+        },
+        {
+          "type": "write",
+          "strand": "output",
+          "skills": [
+            "a1.write.personal_form",
+            "a1.grammar.age_with_be"
+          ],
+          "prompt_es": "Escribe tu edad y la de dos personas de tu familia, en frases completas y con los números en letras.",
+          "min_words": 12,
+          "model_en": "I'm forty-two. My mom is sixty-eight. My brother is thirty-five."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title_es": "No, no es de Estados Unidos",
+      "activities": [
+        {
+          "type": "vocab_intro",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.be_questions"
+          ],
+          "terms": [
+            "isn't",
+            "aren't",
+            "lunch",
+            "they",
+            "friend"
+          ]
+        },
+        {
+          "type": "story",
+          "strand": "input",
+          "skills": [
+            "a1.listen.personal_info",
+            "a1.grammar.be_questions"
+          ],
+          "title_es": "Episodio 8: A la hora del almuerzo",
+          "intro_es": "En el almuerzo, Ana y Sam hablan del equipo. Ana se confunde un poco.",
+          "lines": [
+            {
+              "speaker": "Ana",
+              "en": "Is Dr. Gray from the United States?",
+              "es": "¿La doctora Gray es de Estados Unidos?"
+            },
+            {
+              "speaker": "Sam",
+              "en": "No, she isn't. She's from Canada.",
+              "es": "No. Es de Canadá."
+            },
+            {
+              "speaker": "Ana",
+              "en": "And are you and Tom brothers?",
+              "es": "¿Y Tom y tú son hermanos?"
+            },
+            {
+              "speaker": "Sam",
+              "en": "Ha! No, we aren't brothers. We're friends.",
+              "es": "¡Ja! No, no somos hermanos. Somos amigos."
+            },
+            {
+              "speaker": "Ana",
+              "en": "Is Tom from Houston?",
+              "es": "¿Tom es de Houston?"
+            },
+            {
+              "speaker": "Sam",
+              "en": "Yes, he is. He's from Houston, Texas.",
+              "es": "Sí. Es de Houston, Texas."
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-02/e4-p1.svg",
+              "alt_es": "Ana y Sam almuerzan en una mesa de la cafetería del hospital.",
+              "from_line": 0,
+              "to_line": 3
+            },
+            {
+              "img": "a1-02/e4-p2.svg",
+              "alt_es": "Tom saluda desde lejos con una bandeja; Sam lo señala.",
+              "from_line": 4,
+              "to_line": 5
+            }
+          ]
+        },
+        {
+          "type": "grammar_tip",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.be_questions"
+          ],
+          "title_es": "Is she…? No, she isn't.",
+          "body_es": "Para preguntar se pone is o are primero: Is she from Canada? Para negar se agrega not: isn't (is not) y aren't (are not). Las respuestas cortas repiten el verbo: Yes, he is. / No, she isn't.",
+          "examples": [
+            {
+              "en": "Is Tom from Houston? Yes, he is.",
+              "es": "¿Tom es de Houston? Sí."
+            },
+            {
+              "en": "Is Dr. Gray from the US? No, she isn't.",
+              "es": "¿La doctora Gray es de EE. UU.? No."
+            },
+            {
+              "en": "We aren't brothers.",
+              "es": "No somos hermanos."
+            }
+          ]
+        },
+        {
+          "type": "order_sentence",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.be_questions"
+          ],
+          "items": [
+            {
+              "en": "Is she from Canada?",
+              "es": "¿Ella es de Canadá?"
+            },
+            {
+              "en": "No, she isn't.",
+              "es": "No."
+            },
+            {
+              "en": "We aren't brothers.",
+              "es": "No somos hermanos."
+            },
+            {
+              "en": "Is Tom a nurse?",
+              "es": "¿Tom es enfermero?"
+            }
+          ]
+        },
+        {
+          "type": "error_detective",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.be_questions",
+            "a1.grammar.subject_pronouns"
+          ],
+          "items": [
+            {
+              "sentence": "She is from Canada?",
+              "wrong": "She is",
+              "right": "Is she",
+              "explanation_es": "En la pregunta, is va primero: Is she from Canada?",
+              "error_tag": "GRAM_AUX_QUESTION_NEG"
+            },
+            {
+              "sentence": "No, she no is.",
+              "wrong": "no is",
+              "right": "isn't",
+              "explanation_es": "Se niega con isn't: No, she isn't.",
+              "error_tag": "GRAM_AUX_QUESTION_NEG"
+            },
+            {
+              "sentence": "Tom is from Texas. She is a nurse.",
+              "wrong": "She",
+              "right": "He",
+              "explanation_es": "Tom es hombre: he.",
+              "error_tag": "GRAM_PRONOUN_GENDER"
+            },
+            {
+              "sentence": "Yes, is.",
+              "wrong": "is",
+              "right": "he is",
+              "explanation_es": "La respuesta corta lleva sujeto: Yes, he is.",
+              "error_tag": "GRAM_SUBJECT_OMISSION"
+            }
+          ]
+        },
+        {
+          "type": "repeat",
+          "strand": "output",
+          "skills": [
+            "a1.speak.ask_personal",
+            "a1.pron.question_intonation"
+          ],
+          "items": [
+            {
+              "en": "Is she from Canada?",
+              "es": "¿Ella es de Canadá? (La voz sube al final.)"
+            },
+            {
+              "en": "No, she isn't.",
+              "es": "No."
+            },
+            {
+              "en": "Yes, he is.",
+              "es": "Sí."
+            },
+            {
+              "en": "We aren't brothers. We're friends.",
+              "es": "No somos hermanos. Somos amigos."
+            }
+          ]
+        },
+        {
+          "type": "write",
+          "strand": "output",
+          "skills": [
+            "a1.write.personal_form",
+            "a1.grammar.be_questions"
+          ],
+          "prompt_es": "Escribe 3 frases sobre los compañeros de Ana: una con isn't, una con aren't y una pregunta con is.",
+          "min_words": 12,
+          "model_en": "Dr. Gray isn't from Texas. Sam and Tom aren't brothers. Is Sam a nurse?"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title_es": "Fluidez: la nueva compañera",
+      "activities": [
+        {
+          "type": "story",
+          "strand": "fluency",
+          "skills": [
+            "a1.listen.personal_info"
+          ],
+          "title_es": "Ana's new job (completo)",
+          "intro_es": "Escucha la semana de Ana en el hospital, de corrido.",
+          "continuous": true,
+          "lines": [
+            {
+              "speaker": "Sam",
+              "en": "Hi! I'm Sam. Where are you from?",
+              "es": "¡Hola! Soy Sam. ¿De dónde eres?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "I'm from Guatemala. And you?",
+              "es": "Soy de Guatemala. ¿Y tú?"
+            },
+            {
+              "speaker": "Sam",
+              "en": "I'm from the Philippines. This is Dr. Gray. She's from Canada.",
+              "es": "Soy de Filipinas. Ella es la doctora Gray. Es de Canadá."
+            },
+            {
+              "speaker": "Sam",
+              "en": "And this is Tom. He's from Texas. We're friends.",
+              "es": "Y él es Tom. Es de Texas. Somos amigos."
+            },
+            {
+              "speaker": "Ana",
+              "en": "How old are you, Mr. Brown?",
+              "es": "¿Cuántos años tiene, señor Brown?"
+            },
+            {
+              "speaker": "Mr. Brown",
+              "en": "I'm seventy-three. Not thirty-three!",
+              "es": "Tengo setenta y tres. ¡No treinta y tres!"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Is Dr. Gray from the United States?",
+              "es": "¿La doctora Gray es de Estados Unidos?"
+            },
+            {
+              "speaker": "Sam",
+              "en": "No, she isn't. She's from Canada.",
+              "es": "No. Es de Canadá."
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-02/e1-p2.svg",
+              "alt_es": "Sam y Ana se conocen.",
+              "from_line": 0,
+              "to_line": 1
+            },
+            {
+              "img": "a1-02/e2-p1.svg",
+              "alt_es": "Sam presenta a la doctora Gray.",
+              "from_line": 2,
+              "to_line": 2
+            },
+            {
+              "img": "a1-02/e2-p2.svg",
+              "alt_es": "Tom saluda.",
+              "from_line": 3,
+              "to_line": 3
+            },
+            {
+              "img": "a1-02/e3-p2.svg",
+              "alt_es": "El señor Brown muestra el 73.",
+              "from_line": 4,
+              "to_line": 5
+            },
+            {
+              "img": "a1-02/e4-p1.svg",
+              "alt_es": "Ana y Sam almuerzan.",
+              "from_line": 6,
+              "to_line": 7
+            }
+          ]
+        },
+        {
+          "type": "listen_tap",
+          "strand": "fluency",
+          "skills": [
+            "a1.vocab.countries",
+            "a1.vocab.numbers_0_20"
+          ],
+          "items": [
+            {
+              "say": "Canada",
+              "options": [
+                "Canada",
+                "Mexico",
+                "Spain",
+                "Guatemala"
+              ],
+              "answer": 0
+            },
+            {
+              "say": "forty",
+              "options": [
+                "14",
+                "40",
+                "4",
+                "44"
+              ],
+              "answer": 1
+            },
+            {
+              "say": "nurse",
+              "options": [
+                "doctor",
+                "patient",
+                "nurse",
+                "friend"
+              ],
+              "answer": 2
+            },
+            {
+              "say": "she",
+              "options": [
+                "he",
+                "they",
+                "we",
+                "she"
+              ],
+              "answer": 3
+            },
+            {
+              "say": "twelve",
+              "options": [
+                "12",
+                "20",
+                "2",
+                "11"
+              ],
+              "answer": 0
+            },
+            {
+              "say": "how old",
+              "options": [
+                "where",
+                "how old",
+                "from",
+                "who"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "speak_rounds",
+          "strand": "fluency",
+          "skills": [
+            "a1.speak.introduce_self",
+            "a1.speak.ask_personal"
+          ],
+          "prompt_es": "Preséntate como en tu primer día de trabajo: nombre, de dónde eres, tu edad, y presenta a una persona más (he o she). Cuéntalo tres veces, cada vez con menos tiempo.",
+          "support_en": [
+            "I'm…",
+            "I'm from…",
+            "I'm … years old.",
+            "This is… He's / She's from…"
+          ],
+          "rounds_seconds": [
+            60,
+            45,
+            30
+          ]
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title_es": "Repaso y mini examen",
+      "activities": [
+        {
+          "type": "memory",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.countries",
+            "a1.vocab.numbers_0_20"
+          ],
+          "pairs": [
+            {
+              "en": "thirteen",
+              "es": "13"
+            },
+            {
+              "en": "thirty",
+              "es": "30"
+            },
+            {
+              "en": "fifty",
+              "es": "50"
+            },
+            {
+              "en": "nurse",
+              "es": "enfermera"
+            },
+            {
+              "en": "patient",
+              "es": "paciente"
+            },
+            {
+              "en": "friend",
+              "es": "amigo"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "strand": "input",
+          "skills": [
+            "a1.listen.personal_info",
+            "a1.vocab.countries",
+            "a1.grammar.subject_pronouns",
+            "a1.grammar.age_with_be",
+            "a1.grammar.be_questions"
+          ],
+          "exam": true,
+          "items": [
+            {
+              "prompt_es": "Escucha. ¿De dónde es Sam?",
+              "en": "I'm from the Philippines.",
+              "options": [
+                "Canadá",
+                "Filipinas",
+                "México"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "Escucha. ¿Cuántos años tiene?",
+              "en": "I'm seventy-three.",
+              "options": [
+                "33",
+                "37",
+                "73"
+              ],
+              "answer": 2
+            },
+            {
+              "prompt_es": "Escucha. ¿Qué número es?",
+              "en": "fifteen",
+              "options": [
+                "15",
+                "50",
+                "5"
+              ],
+              "answer": 0
+            },
+            {
+              "prompt_es": "Dr. Gray is a woman. ___ is from Canada.",
+              "options": [
+                "He",
+                "She",
+                "They"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "Elige la frase correcta:",
+              "options": [
+                "I have 29 years.",
+                "I'm 29.",
+                "I am 29 years."
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "Elige la pregunta correcta:",
+              "options": [
+                "Is she from Canada?",
+                "She is from Canada?",
+                "From Canada is she?"
+              ],
+              "answer": 0
+            },
+            {
+              "prompt_es": "Is Tom from Spain? (Tom es de Texas)",
+              "options": [
+                "Yes, he is.",
+                "No, he isn't.",
+                "No, she isn't."
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "¿Qué significa patient?",
+              "options": [
+                "paciente",
+                "paciencia",
+                "doctor"
+              ],
+              "answer": 0,
+              "explanation_es": "Patient en el hospital es paciente."
+            }
+          ]
+        },
+        {
+          "type": "repeat",
+          "strand": "output",
+          "skills": [
+            "a1.speak.introduce_self"
+          ],
+          "items": [
+            {
+              "en": "I'm from Guatemala. I'm twenty-nine.",
+              "es": "Soy de Guatemala. Tengo veintinueve."
+            },
+            {
+              "en": "This is Sam. He's from the Philippines.",
+              "es": "Él es Sam. Es de Filipinas."
+            }
+          ]
+        },
+        {
+          "type": "write",
+          "strand": "output",
+          "skills": [
+            "a1.write.personal_form"
+          ],
+          "prompt_es": "Escribe una ficha sobre ti en 3 frases: nombre, de dónde eres y tu edad.",
+          "min_words": 12,
+          "model_en": "My name is Diego. I'm from Guatemala. I'm forty-two years old."
+        }
+      ]
+    }
+  ]
+}

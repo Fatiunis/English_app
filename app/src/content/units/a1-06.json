@@ -1,0 +1,1454 @@
+{
+  "code": "a1-06",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "order": 6,
+  "title_en": "Coffee, please!",
+  "title_es": "¡Un café, por favor!",
+  "summary_es": "Ana pide en una cafetería, cuenta qué comidas le gustan, hace la lista del súper y cena con sus amigos.",
+  "can_do": [
+    "Puedo pedir comida y bebida en una cafetería",
+    "Puedo decir qué me gusta y qué no",
+    "Puedo hacer una lista de compras con a, an y some",
+    "Puedo pedir en un restaurante y entender el precio"
+  ],
+  "cast": [
+    {
+      "name": "Ana",
+      "role_es": "Descubre la comida de Houston"
+    },
+    {
+      "name": "Barista",
+      "role_es": "Empleada de la cafetería"
+    },
+    {
+      "name": "Sam",
+      "role_es": "Compañero de Ana"
+    },
+    {
+      "name": "Helen",
+      "role_es": "Vecina de Ana"
+    },
+    {
+      "name": "Tom",
+      "role_es": "Amigo de Sam"
+    },
+    {
+      "name": "Waiter",
+      "role_es": "Mesero del restaurante"
+    }
+  ],
+  "vocab": [
+    {
+      "term": "can I have…?",
+      "es": "¿me da…?, ¿me puede dar…?",
+      "example": "Can I have a coffee, please?",
+      "emoji": "🙋"
+    },
+    {
+      "term": "I'd like",
+      "es": "quisiera",
+      "example": "I'd like the chicken, please.",
+      "emoji": "🙋"
+    },
+    {
+      "term": "small",
+      "es": "pequeño",
+      "example": "Small, please.",
+      "emoji": "🥤"
+    },
+    {
+      "term": "large",
+      "es": "grande (tamaño)",
+      "example": "Small or large?",
+      "emoji": "🥤"
+    },
+    {
+      "term": "anything else?",
+      "es": "¿algo más?",
+      "example": "Anything else?",
+      "emoji": "➕"
+    },
+    {
+      "term": "dollars",
+      "es": "dólares",
+      "example": "That's five dollars.",
+      "emoji": "💵"
+    },
+    {
+      "term": "water",
+      "es": "agua",
+      "example": "Water, please.",
+      "emoji": "💧"
+    },
+    {
+      "term": "tea",
+      "es": "té",
+      "emoji": "🍵"
+    },
+    {
+      "term": "juice",
+      "es": "jugo",
+      "emoji": "🧃"
+    },
+    {
+      "term": "muffin",
+      "es": "panecito dulce (muffin)",
+      "example": "A muffin, please.",
+      "emoji": "🧁"
+    },
+    {
+      "term": "pizza",
+      "es": "pizza",
+      "example": "I love pizza!",
+      "emoji": "🍕"
+    },
+    {
+      "term": "hamburger",
+      "es": "hamburguesa",
+      "emoji": "🍔"
+    },
+    {
+      "term": "rice",
+      "es": "arroz",
+      "example": "I like rice and beans.",
+      "emoji": "🍚"
+    },
+    {
+      "term": "beans",
+      "es": "frijoles",
+      "example": "Rice and beans!",
+      "emoji": "🫘"
+    },
+    {
+      "term": "chicken",
+      "es": "pollo",
+      "example": "I'd like the chicken.",
+      "emoji": "🍗"
+    },
+    {
+      "term": "fish",
+      "es": "pescado",
+      "emoji": "🐟"
+    },
+    {
+      "term": "eggs",
+      "es": "huevos",
+      "example": "We need some eggs.",
+      "emoji": "🥚"
+    },
+    {
+      "term": "an apple",
+      "es": "una manzana",
+      "example": "An apple, please.",
+      "emoji": "🍎"
+    },
+    {
+      "term": "an onion",
+      "es": "una cebolla",
+      "example": "An onion and some rice.",
+      "emoji": "🧅"
+    },
+    {
+      "term": "bread",
+      "es": "pan",
+      "emoji": "🍞"
+    },
+    {
+      "term": "milk",
+      "es": "leche",
+      "emoji": "🥛"
+    },
+    {
+      "term": "some",
+      "es": "algo de, unos, unas",
+      "example": "Some eggs.",
+      "emoji": "🤏"
+    },
+    {
+      "term": "like",
+      "es": "gustar",
+      "example": "I like coffee.",
+      "emoji": "👍"
+    },
+    {
+      "term": "love",
+      "es": "encantar",
+      "example": "I love pizza!",
+      "emoji": "❤️"
+    },
+    {
+      "term": "don't like",
+      "es": "no me gusta",
+      "example": "I don't like fish.",
+      "emoji": "👎"
+    },
+    {
+      "term": "cheap",
+      "es": "barato",
+      "example": "It's cheap!",
+      "emoji": "🏷️"
+    },
+    {
+      "term": "chips",
+      "es": "papitas fritas de bolsa",
+      "example": "Chips are cheap.",
+      "emoji": "🥔"
+    },
+    {
+      "term": "menu",
+      "es": "menú, carta",
+      "example": "Can I have the menu?",
+      "emoji": "📋"
+    },
+    {
+      "term": "the check",
+      "es": "la cuenta",
+      "example": "The check, please.",
+      "emoji": "🧾"
+    }
+  ],
+  "roleplay": {
+    "scenario_es": "Vas a cenar con Sam y Tom a un restaurante. Pide algo de comer y de tomar al mesero, di qué te gusta y pide la cuenta al final.",
+    "persona": "A friendly waiter at a small Houston restaurant. Menu: chicken with rice 12 dollars, fish 14 dollars, pizza 10 dollars, hamburger 9 dollars; drinks: water (free), juice 3 dollars, tea 2 dollars. He greets, asks what the learner would like, asks 'Anything to drink?', 'Anything else?', and at the end says the total when asked for the check.",
+    "opening": "Good evening! Here's the menu. What would you like?",
+    "goals": [
+      "Pide comida con I'd like o Can I have",
+      "Pide una bebida",
+      "Pide la cuenta y entiende el total"
+    ],
+    "hint_es": "Puedes decir: I'd like the chicken, please. / Can I have a juice? / The check, please.",
+    "allowed_vocab": [
+      "I'd like",
+      "can I have",
+      "please",
+      "chicken",
+      "rice",
+      "fish",
+      "pizza",
+      "hamburger",
+      "water",
+      "juice",
+      "tea",
+      "the check",
+      "dollars",
+      "anything else",
+      "no, thanks"
+    ],
+    "max_turns": 10
+  },
+  "lessons": [
+    {
+      "n": 1,
+      "title_es": "En la cafetería",
+      "activities": [
+        {
+          "type": "vocab_intro",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.food_drink",
+            "a1.speak.order_food"
+          ],
+          "terms": [
+            "can I have…?",
+            "small",
+            "large",
+            "anything else?",
+            "muffin",
+            "dollars",
+            "water",
+            "tea"
+          ]
+        },
+        {
+          "type": "story",
+          "strand": "input",
+          "skills": [
+            "a1.listen.prices_times",
+            "a1.speak.order_food"
+          ],
+          "title_es": "Episodio 21: El primer café",
+          "intro_es": "Antes del trabajo, Ana entra por primera vez a la cafetería del hospital.",
+          "lines": [
+            {
+              "speaker": "Barista",
+              "en": "Hi there! What can I get you?",
+              "es": "¡Hola! ¿Qué te sirvo?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Hi! Can I have a coffee, please?",
+              "es": "¡Hola! ¿Me da un café, por favor?"
+            },
+            {
+              "speaker": "Barista",
+              "en": "Sure. Small or large?",
+              "es": "Claro. ¿Pequeño o grande?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Small, please.",
+              "es": "Pequeño, por favor."
+            },
+            {
+              "speaker": "Barista",
+              "en": "Anything else?",
+              "es": "¿Algo más?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Yes, a muffin, please.",
+              "es": "Sí, un muffin, por favor."
+            },
+            {
+              "speaker": "Barista",
+              "en": "That's five dollars.",
+              "es": "Son cinco dólares."
+            },
+            {
+              "speaker": "Ana",
+              "en": "Here you are. Thank you!",
+              "es": "Aquí tiene. ¡Gracias!"
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-06/e1-p1.svg",
+              "alt_es": "Ana frente al mostrador de la cafetería; la barista sonríe.",
+              "from_line": 0,
+              "to_line": 3
+            },
+            {
+              "img": "a1-06/e1-p2.svg",
+              "alt_es": "La barista entrega un café y un muffin; un letrero dice $5.",
+              "from_line": 4,
+              "to_line": 7
+            }
+          ]
+        },
+        {
+          "type": "grammar_tip",
+          "strand": "form",
+          "skills": [
+            "a1.speak.order_food"
+          ],
+          "title_es": "Can I have…, please?",
+          "body_es": "Para pedir algo con educación se dice Can I have… please? o simplemente el nombre + please: Small, please. Al pagar se dice Here you are (aquí tiene).",
+          "examples": [
+            {
+              "en": "Can I have a coffee, please?",
+              "es": "¿Me da un café, por favor?"
+            },
+            {
+              "en": "A muffin, please.",
+              "es": "Un muffin, por favor."
+            },
+            {
+              "en": "Here you are.",
+              "es": "Aquí tiene."
+            }
+          ]
+        },
+        {
+          "type": "listen_tap",
+          "strand": "input",
+          "skills": [
+            "a1.listen.prices_times",
+            "a1.vocab.food_drink"
+          ],
+          "items": [
+            {
+              "say": "That's five dollars.",
+              "options": [
+                "$5",
+                "$15",
+                "$50",
+                "$9"
+              ],
+              "answer": 0
+            },
+            {
+              "say": "Small or large?",
+              "options": [
+                "¿Aquí o para llevar?",
+                "¿Pequeño o grande?",
+                "¿Frío o caliente?",
+                "¿Café o té?"
+              ],
+              "answer": 1
+            },
+            {
+              "say": "Anything else?",
+              "options": [
+                "¿Cuánto es?",
+                "¿Qué te sirvo?",
+                "¿Algo más?",
+                "¿Tu nombre?"
+              ],
+              "answer": 2
+            },
+            {
+              "say": "That's three fifty.",
+              "options": [
+                "$3.15",
+                "$13.50",
+                "$30.50",
+                "$3.50"
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "type": "repeat",
+          "strand": "output",
+          "skills": [
+            "a1.speak.order_food",
+            "a1.pron.question_intonation"
+          ],
+          "items": [
+            {
+              "en": "Can I have a coffee, please?",
+              "es": "¿Me da un café, por favor?"
+            },
+            {
+              "en": "Small, please.",
+              "es": "Pequeño, por favor."
+            },
+            {
+              "en": "Here you are. Thank you!",
+              "es": "Aquí tiene. ¡Gracias!"
+            }
+          ]
+        },
+        {
+          "type": "roleplay",
+          "strand": "output",
+          "skills": [
+            "a1.speak.order_food"
+          ],
+          "scenario_es": "Estás en una cafetería. Pide algo de tomar y algo de comer, y paga.",
+          "persona": "A cheerful barista. Menu: coffee small 2 dollars or large 3 dollars, tea 2 dollars, juice 3 dollars, muffin 3 dollars, bagel 2 dollars. Ask 'What can I get you?', 'Small or large?', 'Anything else?' and say the total.",
+          "opening": "Hi there! What can I get you?",
+          "goals": [
+            "Pide una bebida con Can I have…",
+            "Responde small o large",
+            "Pide algo de comer y di Here you are al pagar"
+          ],
+          "hint_es": "Puedes decir: Can I have a tea, please? / Large, please. / A muffin, please. / Here you are.",
+          "allowed_vocab": [
+            "can I have",
+            "please",
+            "coffee",
+            "tea",
+            "juice",
+            "muffin",
+            "small",
+            "large",
+            "anything else",
+            "dollars",
+            "here you are",
+            "thank you"
+          ],
+          "max_turns": 8
+        },
+        {
+          "type": "write",
+          "strand": "output",
+          "skills": [
+            "a1.write.short_message",
+            "a1.speak.order_food"
+          ],
+          "prompt_es": "Escribe lo que pides en tu cafetería favorita: bebida, tamaño y algo de comer.",
+          "min_words": 10,
+          "model_en": "Can I have a large coffee, please? And a muffin, please."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title_es": "¿Te gusta la pizza?",
+      "activities": [
+        {
+          "type": "vocab_intro",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.food_drink",
+            "a1.grammar.like_ing"
+          ],
+          "terms": [
+            "like",
+            "love",
+            "don't like",
+            "pizza",
+            "hamburger",
+            "rice",
+            "beans",
+            "fish"
+          ]
+        },
+        {
+          "type": "story",
+          "strand": "input",
+          "skills": [
+            "a1.listen.routines",
+            "a1.vocab.food_drink"
+          ],
+          "title_es": "Episodio 22: Gustos",
+          "intro_es": "Ana y Sam almuerzan y hablan de comida.",
+          "lines": [
+            {
+              "speaker": "Sam",
+              "en": "Do you like pizza, Ana?",
+              "es": "¿Te gusta la pizza, Ana?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Yes, I love pizza!",
+              "es": "¡Sí, me encanta la pizza!"
+            },
+            {
+              "speaker": "Sam",
+              "en": "Me too. I don't like fish.",
+              "es": "A mí también. No me gusta el pescado."
+            },
+            {
+              "speaker": "Ana",
+              "en": "I like fish. But I love rice and beans!",
+              "es": "A mí me gusta el pescado. ¡Pero me encantan el arroz y los frijoles!"
+            },
+            {
+              "speaker": "Sam",
+              "en": "Rice and beans? In the Philippines we love rice too!",
+              "es": "¿Arroz y frijoles? ¡En Filipinas también nos encanta el arroz!"
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-06/e2-p1.svg",
+              "alt_es": "Ana y Sam en la mesa; Ana sostiene una rebanada de pizza.",
+              "from_line": 0,
+              "to_line": 2
+            },
+            {
+              "img": "a1-06/e2-p2.svg",
+              "alt_es": "Un plato de arroz con frijoles; Ana y Sam sonríen.",
+              "from_line": 3,
+              "to_line": 4
+            }
+          ]
+        },
+        {
+          "type": "grammar_tip",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.do_does",
+            "a1.grammar.like_ing"
+          ],
+          "title_es": "I like, I don't like",
+          "body_es": "Gustar en inglés funciona al revés: el que gusta es el sujeto. Me gusta la pizza = I like pizza. Para negar se usa don't: I don't like fish. Para preguntar, Do you like…?",
+          "examples": [
+            {
+              "en": "I like coffee.",
+              "es": "Me gusta el café."
+            },
+            {
+              "en": "I love pizza!",
+              "es": "¡Me encanta la pizza!"
+            },
+            {
+              "en": "I don't like fish.",
+              "es": "No me gusta el pescado."
+            },
+            {
+              "en": "Do you like tea?",
+              "es": "¿Te gusta el té?"
+            }
+          ]
+        },
+        {
+          "type": "error_detective",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.do_does",
+            "a1.grammar.like_ing"
+          ],
+          "items": [
+            {
+              "sentence": "Me like pizza.",
+              "wrong": "Me like",
+              "right": "I like",
+              "explanation_es": "Me gusta = I like. El sujeto es I.",
+              "error_tag": "VOC_LITERAL_TRANSLATION"
+            },
+            {
+              "sentence": "I no like fish.",
+              "wrong": "no like",
+              "right": "don't like",
+              "explanation_es": "Para negar se usa don't: I don't like fish.",
+              "error_tag": "GRAM_AUX_QUESTION_NEG"
+            },
+            {
+              "sentence": "You like tea?",
+              "wrong": "You like",
+              "right": "Do you like",
+              "explanation_es": "Para preguntar se agrega do: Do you like tea?",
+              "error_tag": "GRAM_AUX_QUESTION_NEG"
+            },
+            {
+              "sentence": "I like the coffee in general.",
+              "wrong": "the coffee",
+              "right": "coffee",
+              "explanation_es": "Hablando en general no se usa the: I like coffee.",
+              "error_tag": "GRAM_ARTICLE"
+            }
+          ]
+        },
+        {
+          "type": "memory",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.food_drink"
+          ],
+          "pairs": [
+            {
+              "en": "rice",
+              "es": "arroz"
+            },
+            {
+              "en": "beans",
+              "es": "frijoles"
+            },
+            {
+              "en": "chicken",
+              "es": "pollo"
+            },
+            {
+              "en": "fish",
+              "es": "pescado"
+            },
+            {
+              "en": "bread",
+              "es": "pan"
+            },
+            {
+              "en": "milk",
+              "es": "leche"
+            }
+          ]
+        },
+        {
+          "type": "roleplay",
+          "strand": "output",
+          "skills": [
+            "a1.grammar.like_ing",
+            "a1.grammar.do_does"
+          ],
+          "scenario_es": "Sam quiere saber qué comidas te gustan para invitarte a comer. Respóndele y pregúntale a él.",
+          "persona": "Sam Reyes, the nurse. He asks 'Do you like…?' about pizza, fish, chicken, hamburgers, rice. He loves rice and chicken and doesn't like fish. He answers the learner's questions.",
+          "opening": "I want to cook for you and Tom! Do you like chicken?",
+          "goals": [
+            "Di algo que te gusta con I like o I love",
+            "Di algo que no te gusta con I don't like",
+            "Pregúntale a Sam con Do you like…?"
+          ],
+          "hint_es": "Puedes decir: Yes, I love chicken! / I don't like fish. / Do you like rice?",
+          "allowed_vocab": [
+            "like",
+            "love",
+            "don't like",
+            "do you like",
+            "pizza",
+            "fish",
+            "chicken",
+            "hamburger",
+            "rice",
+            "beans",
+            "yes",
+            "no",
+            "me too"
+          ],
+          "max_turns": 8
+        },
+        {
+          "type": "write",
+          "strand": "output",
+          "skills": [
+            "a1.write.short_message",
+            "a1.grammar.like_ing"
+          ],
+          "prompt_es": "Escribe 3 frases: algo que te encanta, algo que te gusta y algo que no te gusta comer.",
+          "min_words": 12,
+          "model_en": "I love tamales. I like chicken. I don't like fish."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title_es": "La lista del súper",
+      "activities": [
+        {
+          "type": "vocab_intro",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.countable_some_any",
+            "a1.grammar.articles_a_an"
+          ],
+          "terms": [
+            "some",
+            "eggs",
+            "an apple",
+            "an onion",
+            "bread",
+            "milk",
+            "cheap",
+            "chips"
+          ]
+        },
+        {
+          "type": "story",
+          "strand": "input",
+          "skills": [
+            "a1.listen.routines",
+            "a1.grammar.countable_some_any"
+          ],
+          "title_es": "Episodio 23: En el súper",
+          "intro_es": "Helen acompaña a Ana al supermercado por primera vez.",
+          "lines": [
+            {
+              "speaker": "Helen",
+              "en": "OK, what's on your list?",
+              "es": "Bueno, ¿qué hay en tu lista?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Some eggs, some rice, an onion and a chicken.",
+              "es": "Unos huevos, arroz, una cebolla y un pollo."
+            },
+            {
+              "speaker": "Helen",
+              "en": "And some bread? It's cheap here.",
+              "es": "¿Y pan? Aquí es barato."
+            },
+            {
+              "speaker": "Ana",
+              "en": "Yes! And these chips… are they cheap?",
+              "es": "¡Sí! Y estas papitas… ¿son baratas?"
+            },
+            {
+              "speaker": "Helen",
+              "en": "Ha! Chips, cheap. Yes, they're cheap!",
+              "es": "¡Ja! Chips, cheap. ¡Sí, son baratas!"
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-06/e3-p1.svg",
+              "alt_es": "Ana y Helen con un carrito; Ana lee una lista.",
+              "from_line": 0,
+              "to_line": 2
+            },
+            {
+              "img": "a1-06/e3-p2.svg",
+              "alt_es": "Ana sostiene una bolsa de papitas con una etiqueta de precio barato.",
+              "from_line": 3,
+              "to_line": 4
+            }
+          ]
+        },
+        {
+          "type": "grammar_tip",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.countable_some_any",
+            "a1.pron.vowel_length"
+          ],
+          "title_es": "A, an, some y la i larga",
+          "body_es": "A y an son para una cosa que se cuenta (an onion). Some es para varias (some eggs) o para lo que no se cuenta (some rice, some bread). Ojo: cheap tiene una i larga y sonriente; chip, una i corta y relajada.",
+          "examples": [
+            {
+              "en": "an onion, a chicken",
+              "es": "una cebolla, un pollo"
+            },
+            {
+              "en": "some eggs",
+              "es": "unos huevos"
+            },
+            {
+              "en": "some rice, some bread",
+              "es": "arroz, pan"
+            },
+            {
+              "en": "cheap / chip",
+              "es": "barato / papita"
+            }
+          ]
+        },
+        {
+          "type": "twin_sounds",
+          "strand": "form",
+          "skills": [
+            "a1.pron.vowel_length"
+          ],
+          "items": [
+            {
+              "a": "cheap",
+              "b": "chip",
+              "say": "cheap"
+            },
+            {
+              "a": "cheap",
+              "b": "chip",
+              "say": "chip"
+            },
+            {
+              "a": "eat",
+              "b": "it",
+              "say": "eat"
+            },
+            {
+              "a": "feel",
+              "b": "fill",
+              "say": "fill"
+            },
+            {
+              "a": "sheep",
+              "b": "ship",
+              "say": "ship"
+            },
+            {
+              "a": "beans",
+              "b": "bins",
+              "say": "beans"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.countable_some_any",
+            "a1.grammar.articles_a_an"
+          ],
+          "items": [
+            {
+              "prompt_es": "Completa: ___ onion",
+              "options": [
+                "a",
+                "an",
+                "some"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "Completa: ___ eggs",
+              "options": [
+                "a",
+                "an",
+                "some"
+              ],
+              "answer": 2
+            },
+            {
+              "prompt_es": "Completa: ___ chicken",
+              "options": [
+                "a",
+                "an"
+              ],
+              "answer": 0
+            },
+            {
+              "prompt_es": "Completa: ___ rice",
+              "options": [
+                "a",
+                "an",
+                "some"
+              ],
+              "answer": 2,
+              "explanation_es": "El arroz no se cuenta: some rice."
+            },
+            {
+              "prompt_es": "Completa: ___ apple",
+              "options": [
+                "a",
+                "an",
+                "some"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "dictation",
+          "strand": "input",
+          "skills": [
+            "a1.vocab.food_drink",
+            "a1.grammar.countable_some_any"
+          ],
+          "items": [
+            {
+              "en": "some eggs",
+              "es": "unos huevos"
+            },
+            {
+              "en": "an onion",
+              "es": "una cebolla"
+            },
+            {
+              "en": "some bread",
+              "es": "pan"
+            },
+            {
+              "en": "milk",
+              "es": "leche"
+            }
+          ]
+        },
+        {
+          "type": "write",
+          "strand": "output",
+          "skills": [
+            "a1.write.short_message",
+            "a1.grammar.countable_some_any"
+          ],
+          "prompt_es": "Escribe tu lista del súper de esta semana con 6 cosas, usando a, an o some.",
+          "min_words": 12,
+          "model_en": "Some milk, some bread, an onion, some tomatoes, a chicken and some rice."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title_es": "La cena en el restaurante",
+      "activities": [
+        {
+          "type": "vocab_intro",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.food_drink",
+            "a1.read.menus_ads"
+          ],
+          "terms": [
+            "I'd like",
+            "menu",
+            "chicken",
+            "juice",
+            "the check",
+            "dollars"
+          ]
+        },
+        {
+          "type": "story",
+          "strand": "input",
+          "skills": [
+            "a1.listen.prices_times",
+            "a1.speak.order_food"
+          ],
+          "title_es": "Episodio 24: La cena",
+          "intro_es": "Ana, Sam y Tom cenan juntos en un restaurante pequeño.",
+          "lines": [
+            {
+              "speaker": "Waiter",
+              "en": "Good evening. Here's the menu.",
+              "es": "Buenas noches. Aquí está el menú."
+            },
+            {
+              "speaker": "Tom",
+              "en": "I'd like a hamburger, please.",
+              "es": "Quisiera una hamburguesa, por favor."
+            },
+            {
+              "speaker": "Ana",
+              "en": "I'd like the chicken with rice, please.",
+              "es": "Quisiera el pollo con arroz, por favor."
+            },
+            {
+              "speaker": "Waiter",
+              "en": "Anything to drink?",
+              "es": "¿Algo de tomar?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Water, please.",
+              "es": "Agua, por favor."
+            },
+            {
+              "speaker": "Sam",
+              "en": "And can we have the check, please?",
+              "es": "¿Y nos trae la cuenta, por favor?"
+            },
+            {
+              "speaker": "Waiter",
+              "en": "Sure. That's thirty-six dollars.",
+              "es": "Claro. Son treinta y seis dólares."
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-06/e4-p1.svg",
+              "alt_es": "Ana, Sam y Tom en una mesa; el mesero con una libreta.",
+              "from_line": 0,
+              "to_line": 4
+            },
+            {
+              "img": "a1-06/e4-p2.svg",
+              "alt_es": "La cuenta en la mesa dice $36.",
+              "from_line": 5,
+              "to_line": 6
+            }
+          ]
+        },
+        {
+          "type": "grammar_tip",
+          "strand": "form",
+          "skills": [
+            "a1.speak.order_food",
+            "a1.read.menus_ads"
+          ],
+          "title_es": "I'd like = quisiera",
+          "body_es": "I'd like (I would like) es la forma amable de pedir en un restaurante: I'd like the fish. Para la cuenta se dice The check, please. Los precios se leen así: $12.50 es twelve fifty.",
+          "examples": [
+            {
+              "en": "I'd like the fish, please.",
+              "es": "Quisiera el pescado, por favor."
+            },
+            {
+              "en": "The check, please.",
+              "es": "La cuenta, por favor."
+            },
+            {
+              "en": "twelve fifty ($12.50)",
+              "es": "doce cincuenta"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "strand": "input",
+          "skills": [
+            "a1.read.menus_ads",
+            "a1.listen.prices_times"
+          ],
+          "items": [
+            {
+              "prompt_es": "Lee el menú: Chicken with rice $12 · Fish $14 · Pizza $10. ¿Cuánto cuesta el pescado?",
+              "options": [
+                "$12",
+                "$14",
+                "$10"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "Escucha. ¿Cuánto es?",
+              "en": "That's thirty-six dollars.",
+              "options": [
+                "$36",
+                "$63",
+                "$16"
+              ],
+              "answer": 0
+            },
+            {
+              "prompt_es": "Escucha. ¿Cuánto es?",
+              "en": "Twelve fifty.",
+              "options": [
+                "$12.15",
+                "$12.50",
+                "$15.20"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "Quieres la cuenta:",
+              "options": [
+                "The check, please.",
+                "The count, please.",
+                "The bill of me."
+              ],
+              "answer": 0,
+              "explanation_es": "La cuenta en EE. UU. es the check."
+            }
+          ]
+        },
+        {
+          "type": "order_sentence",
+          "strand": "form",
+          "skills": [
+            "a1.speak.order_food"
+          ],
+          "items": [
+            {
+              "en": "I'd like the chicken, please.",
+              "es": "Quisiera el pollo, por favor."
+            },
+            {
+              "en": "Can we have the check?",
+              "es": "¿Nos trae la cuenta?"
+            },
+            {
+              "en": "Anything to drink?",
+              "es": "¿Algo de tomar?"
+            }
+          ]
+        },
+        {
+          "type": "repeat",
+          "strand": "output",
+          "skills": [
+            "a1.speak.order_food"
+          ],
+          "items": [
+            {
+              "en": "I'd like the chicken with rice, please.",
+              "es": "Quisiera el pollo con arroz, por favor."
+            },
+            {
+              "en": "Water, please.",
+              "es": "Agua, por favor."
+            },
+            {
+              "en": "The check, please.",
+              "es": "La cuenta, por favor."
+            }
+          ]
+        },
+        {
+          "type": "write",
+          "strand": "output",
+          "skills": [
+            "a1.write.short_message",
+            "a1.speak.order_food"
+          ],
+          "prompt_es": "Escribe lo que dirías al mesero: tu comida, tu bebida y la cuenta.",
+          "min_words": 12,
+          "model_en": "I'd like the fish, please. A juice, please. The check, please."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title_es": "Fluidez: comida y compras",
+      "activities": [
+        {
+          "type": "story",
+          "strand": "fluency",
+          "skills": [
+            "a1.listen.prices_times"
+          ],
+          "title_es": "Ana and food (completo)",
+          "intro_es": "Escucha de corrido la semana de comida de Ana.",
+          "continuous": true,
+          "lines": [
+            {
+              "speaker": "Ana",
+              "en": "Can I have a small coffee and a muffin, please?",
+              "es": "¿Me da un café pequeño y un muffin, por favor?"
+            },
+            {
+              "speaker": "Barista",
+              "en": "That's five dollars.",
+              "es": "Son cinco dólares."
+            },
+            {
+              "speaker": "Sam",
+              "en": "Do you like pizza?",
+              "es": "¿Te gusta la pizza?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "I love pizza! And I love rice and beans.",
+              "es": "¡Me encanta la pizza! Y me encantan el arroz y los frijoles."
+            },
+            {
+              "speaker": "Ana",
+              "en": "Some eggs, some rice, an onion and a chicken. And chips. They're cheap!",
+              "es": "Unos huevos, arroz, una cebolla y un pollo. Y papitas. ¡Son baratas!"
+            },
+            {
+              "speaker": "Ana",
+              "en": "I'd like the chicken with rice, please. And water.",
+              "es": "Quisiera el pollo con arroz, por favor. Y agua."
+            },
+            {
+              "speaker": "Waiter",
+              "en": "That's thirty-six dollars.",
+              "es": "Son treinta y seis dólares."
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-06/e1-p2.svg",
+              "alt_es": "El café y el muffin.",
+              "from_line": 0,
+              "to_line": 1
+            },
+            {
+              "img": "a1-06/e2-p1.svg",
+              "alt_es": "La pizza.",
+              "from_line": 2,
+              "to_line": 3
+            },
+            {
+              "img": "a1-06/e3-p2.svg",
+              "alt_es": "Las papitas baratas.",
+              "from_line": 4,
+              "to_line": 4
+            },
+            {
+              "img": "a1-06/e4-p2.svg",
+              "alt_es": "La cuenta.",
+              "from_line": 5,
+              "to_line": 6
+            }
+          ]
+        },
+        {
+          "type": "listen_tap",
+          "strand": "fluency",
+          "skills": [
+            "a1.vocab.food_drink"
+          ],
+          "items": [
+            {
+              "say": "beans",
+              "options": [
+                "beans",
+                "bins",
+                "bread",
+                "rice"
+              ],
+              "answer": 0
+            },
+            {
+              "say": "onion",
+              "options": [
+                "apple",
+                "onion",
+                "orange",
+                "egg"
+              ],
+              "answer": 1
+            },
+            {
+              "say": "the check",
+              "options": [
+                "the menu",
+                "the chicken",
+                "the check",
+                "the chips"
+              ],
+              "answer": 2
+            },
+            {
+              "say": "large",
+              "options": [
+                "small",
+                "little",
+                "cheap",
+                "large"
+              ],
+              "answer": 3
+            },
+            {
+              "say": "juice",
+              "options": [
+                "juice",
+                "tea",
+                "water",
+                "milk"
+              ],
+              "answer": 0
+            },
+            {
+              "say": "cheap",
+              "options": [
+                "chip",
+                "cheap",
+                "chicken",
+                "check"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "speak_rounds",
+          "strand": "fluency",
+          "skills": [
+            "a1.speak.order_food",
+            "a1.grammar.like_ing"
+          ],
+          "prompt_es": "Habla de comida: qué te gusta, qué no te gusta y qué pides en tu restaurante favorito. Cuéntalo tres veces, cada vez con menos tiempo.",
+          "support_en": [
+            "I love…",
+            "I like…",
+            "I don't like…",
+            "In a restaurant I'd like…"
+          ],
+          "rounds_seconds": [
+            60,
+            45,
+            30
+          ]
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title_es": "Repaso y mini examen",
+      "activities": [
+        {
+          "type": "memory",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.food_drink"
+          ],
+          "pairs": [
+            {
+              "en": "the check",
+              "es": "la cuenta"
+            },
+            {
+              "en": "cheap",
+              "es": "barato"
+            },
+            {
+              "en": "an onion",
+              "es": "una cebolla"
+            },
+            {
+              "en": "eggs",
+              "es": "huevos"
+            },
+            {
+              "en": "juice",
+              "es": "jugo"
+            },
+            {
+              "en": "I'd like",
+              "es": "quisiera"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "strand": "input",
+          "skills": [
+            "a1.listen.prices_times",
+            "a1.vocab.food_drink",
+            "a1.grammar.like_ing",
+            "a1.grammar.countable_some_any",
+            "a1.speak.order_food"
+          ],
+          "exam": true,
+          "items": [
+            {
+              "prompt_es": "Escucha. ¿Cuánto es?",
+              "en": "That's five dollars.",
+              "options": [
+                "$5",
+                "$15",
+                "$50"
+              ],
+              "answer": 0
+            },
+            {
+              "prompt_es": "Escucha. ¿Qué no le gusta a Sam?",
+              "en": "I don't like fish.",
+              "options": [
+                "el pollo",
+                "el pescado",
+                "la pizza"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "Escucha. ¿Qué pide Ana?",
+              "en": "I'd like the chicken with rice, please.",
+              "options": [
+                "pescado",
+                "hamburguesa",
+                "pollo con arroz"
+              ],
+              "answer": 2
+            },
+            {
+              "prompt_es": "Me gusta el café:",
+              "options": [
+                "Me like coffee.",
+                "I like coffee.",
+                "I likes coffee."
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "No me gusta el té:",
+              "options": [
+                "I no like tea.",
+                "I don't like tea.",
+                "I not like tea."
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "Completa: ___ eggs",
+              "options": [
+                "an",
+                "a",
+                "some"
+              ],
+              "answer": 2
+            },
+            {
+              "prompt_es": "Pides con educación:",
+              "options": [
+                "Give me a coffee.",
+                "Can I have a coffee, please?",
+                "I want coffee now."
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "¿Qué significa the check en un restaurante?",
+              "options": [
+                "el cheque",
+                "la cuenta",
+                "la revisión"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "repeat",
+          "strand": "output",
+          "skills": [
+            "a1.speak.order_food",
+            "a1.pron.vowel_length"
+          ],
+          "items": [
+            {
+              "en": "Can I have a small coffee, please?",
+              "es": "¿Me da un café pequeño, por favor?"
+            },
+            {
+              "en": "The chips are cheap.",
+              "es": "Las papitas son baratas. (chip corta, cheap larga)"
+            }
+          ]
+        },
+        {
+          "type": "write",
+          "strand": "output",
+          "skills": [
+            "a1.write.short_message"
+          ],
+          "prompt_es": "Escribe 3 frases: qué te gusta comer, qué no te gusta y qué pides en una cafetería.",
+          "min_words": 15,
+          "model_en": "I love rice and beans. I don't like fish. In a café I have a large coffee."
+        }
+      ]
+    }
+  ]
+}

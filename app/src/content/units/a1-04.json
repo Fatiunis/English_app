@@ -1,0 +1,1551 @@
+{
+  "code": "a1-04",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "order": 4,
+  "title_en": "My new home",
+  "title_es": "Mi casa nueva",
+  "summary_es": "Ana amuebla su apartamento con ayuda de sus amigos y se lo enseña a Leo por video.",
+  "can_do": [
+    "Puedo decir qué hay en mi casa con there is y there are",
+    "Puedo decir dónde están las cosas con in, on, under y next to",
+    "Puedo describir objetos con a, an y colores",
+    "Puedo señalar cosas con this y that"
+  ],
+  "cast": [
+    {
+      "name": "Ana",
+      "role_es": "Amuebla su apartamento"
+    },
+    {
+      "name": "Helen",
+      "role_es": "Vecina de Ana"
+    },
+    {
+      "name": "Sam",
+      "role_es": "Compañero de trabajo de Ana"
+    },
+    {
+      "name": "Tom",
+      "role_es": "Amigo de Sam"
+    },
+    {
+      "name": "Leo",
+      "role_es": "Hermano de Ana"
+    }
+  ],
+  "vocab": [
+    {
+      "term": "room",
+      "es": "cuarto, habitación",
+      "example": "It's a small room.",
+      "emoji": "🚪"
+    },
+    {
+      "term": "bedroom",
+      "es": "dormitorio",
+      "example": "There's a bed in the bedroom.",
+      "emoji": "🛏️"
+    },
+    {
+      "term": "kitchen",
+      "es": "cocina",
+      "example": "This is my kitchen.",
+      "emoji": "🍳"
+    },
+    {
+      "term": "bathroom",
+      "es": "baño",
+      "example": "The bathroom is small.",
+      "emoji": "🛁"
+    },
+    {
+      "term": "living room",
+      "es": "sala",
+      "example": "There's a sofa in the living room.",
+      "emoji": "🛋️"
+    },
+    {
+      "term": "bed",
+      "es": "cama",
+      "example": "There's a bed.",
+      "emoji": "🛏️"
+    },
+    {
+      "term": "table",
+      "es": "mesa",
+      "example": "Is it on the table?",
+      "emoji": "🪑"
+    },
+    {
+      "term": "chair",
+      "es": "silla",
+      "example": "There are two chairs.",
+      "emoji": "🪑"
+    },
+    {
+      "term": "sofa",
+      "es": "sofá",
+      "example": "A green sofa!",
+      "emoji": "🛋️"
+    },
+    {
+      "term": "lamp",
+      "es": "lámpara",
+      "example": "That's my lamp.",
+      "emoji": "💡"
+    },
+    {
+      "term": "window",
+      "es": "ventana",
+      "example": "Next to the window.",
+      "emoji": "🪟"
+    },
+    {
+      "term": "TV",
+      "es": "televisor",
+      "example": "Is there a TV?",
+      "emoji": "📺"
+    },
+    {
+      "term": "box",
+      "es": "caja",
+      "example": "Is it in the box?",
+      "emoji": "📦"
+    },
+    {
+      "term": "armchair",
+      "es": "sillón",
+      "example": "An orange armchair.",
+      "emoji": "💺"
+    },
+    {
+      "term": "there is",
+      "es": "hay (uno)",
+      "example": "There's a bed in the bedroom.",
+      "emoji": "☝️"
+    },
+    {
+      "term": "there are",
+      "es": "hay (varios)",
+      "example": "There are two chairs.",
+      "emoji": "✌️"
+    },
+    {
+      "term": "in",
+      "es": "en, dentro de",
+      "example": "It's in the box.",
+      "emoji": "📥"
+    },
+    {
+      "term": "on",
+      "es": "en, sobre, encima de",
+      "example": "It's on the table.",
+      "emoji": "⬆️"
+    },
+    {
+      "term": "under",
+      "es": "debajo de",
+      "example": "It's under the chair!",
+      "emoji": "⬇️"
+    },
+    {
+      "term": "next to",
+      "es": "al lado de",
+      "example": "Next to the window.",
+      "emoji": "↔️"
+    },
+    {
+      "term": "this",
+      "es": "este, esta (cerca)",
+      "example": "This is my sofa.",
+      "emoji": "👇"
+    },
+    {
+      "term": "that",
+      "es": "ese, esa, aquel (lejos)",
+      "example": "That's my lamp.",
+      "emoji": "👉"
+    },
+    {
+      "term": "new",
+      "es": "nuevo, nueva",
+      "example": "My new sofa.",
+      "emoji": "✨"
+    },
+    {
+      "term": "green",
+      "es": "verde",
+      "example": "A green sofa.",
+      "emoji": "🟢"
+    },
+    {
+      "term": "orange",
+      "es": "anaranjado",
+      "example": "An orange lamp.",
+      "emoji": "🟠"
+    },
+    {
+      "term": "blue",
+      "es": "azul",
+      "example": "A blue chair.",
+      "emoji": "🔵"
+    },
+    {
+      "term": "white",
+      "es": "blanco",
+      "example": "A white table.",
+      "emoji": "⚪"
+    },
+    {
+      "term": "brown",
+      "es": "café, marrón",
+      "example": "A brown box.",
+      "emoji": "🟤"
+    },
+    {
+      "term": "where's",
+      "es": "dónde está",
+      "example": "Where's my key?",
+      "emoji": "❓"
+    }
+  ],
+  "roleplay": {
+    "scenario_es": "Leo te llama por video y quiere conocer tu casa. Muéstrasela: di qué hay en cada cuarto y dónde están las cosas.",
+    "persona": "Leo, the learner's brother, on a video call. He is curious and asks 'Is there a TV?', 'Where's the sofa?', 'Is the bedroom big?'. He reacts with short comments like 'Nice!' or 'Oh, small!'.",
+    "opening": "Hi! Show me your home! Is it big?",
+    "goals": [
+      "Di qué hay en un cuarto con there is o there are",
+      "Responde a una pregunta con Yes, there is o No, there isn't",
+      "Di dónde está algo con in, on, under o next to"
+    ],
+    "hint_es": "Puedes decir: This is my living room. There's a sofa. / There are two chairs. / No, there isn't. / It's next to the window.",
+    "allowed_vocab": [
+      "room",
+      "bedroom",
+      "kitchen",
+      "bathroom",
+      "living room",
+      "bed",
+      "table",
+      "chair",
+      "sofa",
+      "lamp",
+      "window",
+      "TV",
+      "there is",
+      "there are",
+      "in",
+      "on",
+      "under",
+      "next to",
+      "this",
+      "that",
+      "big",
+      "small",
+      "new"
+    ],
+    "max_turns": 10
+  },
+  "lessons": [
+    {
+      "n": 1,
+      "title_es": "¿Qué hay en la casa?",
+      "activities": [
+        {
+          "type": "vocab_intro",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.house"
+          ],
+          "terms": [
+            "bedroom",
+            "kitchen",
+            "bed",
+            "table",
+            "chair",
+            "sofa",
+            "there is",
+            "there are"
+          ]
+        },
+        {
+          "type": "story",
+          "strand": "input",
+          "skills": [
+            "a1.listen.personal_info",
+            "a1.grammar.there_is_are"
+          ],
+          "title_es": "Episodio 13: Los muebles",
+          "intro_es": "Llegan los primeros muebles al apartamento de Ana. Helen pasa a ver.",
+          "lines": [
+            {
+              "speaker": "Helen",
+              "en": "Oh, there's a bed in the bedroom now!",
+              "es": "¡Ah, ya hay una cama en el dormitorio!"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Yes! And there are two chairs in the kitchen.",
+              "es": "¡Sí! Y hay dos sillas en la cocina."
+            },
+            {
+              "speaker": "Helen",
+              "en": "Is there a table?",
+              "es": "¿Hay una mesa?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Yes, there is. It's small.",
+              "es": "Sí, sí hay. Es pequeña."
+            },
+            {
+              "speaker": "Helen",
+              "en": "And a sofa?",
+              "es": "¿Y un sofá?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "No, there isn't a sofa. Not yet!",
+              "es": "No, no hay sofá. ¡Todavía no!"
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-04/e1-p1.svg",
+              "alt_es": "Helen mira el dormitorio de Ana, con una cama nueva.",
+              "from_line": 0,
+              "to_line": 1
+            },
+            {
+              "img": "a1-04/e1-p2.svg",
+              "alt_es": "La cocina con una mesa pequeña y dos sillas; un espacio vacío donde iría el sofá.",
+              "from_line": 2,
+              "to_line": 5
+            }
+          ]
+        },
+        {
+          "type": "grammar_tip",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.there_is_are",
+            "a1.pron.th"
+          ],
+          "title_es": "There is, there are = hay",
+          "body_es": "Para decir \"hay\" se usa there is (there's) con una cosa y there are con varias. Para preguntar se invierte: Is there…? Are there…? La th de there se dice con la lengua entre los dientes, como una d suave.",
+          "examples": [
+            {
+              "en": "There's a bed in the bedroom.",
+              "es": "Hay una cama en el dormitorio."
+            },
+            {
+              "en": "There are two chairs.",
+              "es": "Hay dos sillas."
+            },
+            {
+              "en": "Is there a table? Yes, there is.",
+              "es": "¿Hay una mesa? Sí."
+            },
+            {
+              "en": "There isn't a sofa.",
+              "es": "No hay sofá."
+            }
+          ]
+        },
+        {
+          "type": "listen_tap",
+          "strand": "input",
+          "skills": [
+            "a1.vocab.house"
+          ],
+          "items": [
+            {
+              "say": "kitchen",
+              "options": [
+                "kitchen",
+                "bedroom",
+                "bathroom",
+                "chicken"
+              ],
+              "answer": 0
+            },
+            {
+              "say": "chair",
+              "options": [
+                "table",
+                "chair",
+                "share",
+                "bed"
+              ],
+              "answer": 1
+            },
+            {
+              "say": "bedroom",
+              "options": [
+                "bathroom",
+                "kitchen",
+                "bedroom",
+                "living room"
+              ],
+              "answer": 2
+            },
+            {
+              "say": "sofa",
+              "options": [
+                "lamp",
+                "table",
+                "box",
+                "sofa"
+              ],
+              "answer": 3
+            },
+            {
+              "say": "There are two chairs.",
+              "options": [
+                "2 sillas",
+                "1 silla",
+                "2 mesas",
+                "1 mesa"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.there_is_are"
+          ],
+          "items": [
+            {
+              "prompt_es": "___ a bed in the bedroom.",
+              "options": [
+                "There's",
+                "There are",
+                "It's"
+              ],
+              "answer": 0
+            },
+            {
+              "prompt_es": "___ two chairs in the kitchen.",
+              "options": [
+                "There's",
+                "There are",
+                "Is"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "Pregunta: ¿Hay una mesa?",
+              "options": [
+                "There is a table?",
+                "Is there a table?",
+                "Has a table?"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "No hay sofá:",
+              "options": [
+                "There isn't a sofa.",
+                "No there is sofa.",
+                "Not have sofa."
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "type": "repeat",
+          "strand": "output",
+          "skills": [
+            "a1.pron.th",
+            "a1.grammar.there_is_are"
+          ],
+          "items": [
+            {
+              "en": "There's a bed in the bedroom.",
+              "es": "Hay una cama en el dormitorio."
+            },
+            {
+              "en": "There are two chairs.",
+              "es": "Hay dos sillas."
+            },
+            {
+              "en": "Is there a table?",
+              "es": "¿Hay una mesa?"
+            }
+          ]
+        },
+        {
+          "type": "roleplay",
+          "strand": "output",
+          "skills": [
+            "a1.grammar.there_is_are",
+            "a1.vocab.house"
+          ],
+          "scenario_es": "Helen te pregunta qué muebles tienes ya en tu casa. Respóndele con la verdad o invéntalo.",
+          "persona": "Helen Brooks, the kind neighbor. She asks yes/no questions with 'Is there…?' and 'Are there…?' about the learner's home (a sofa, a TV, chairs, a table, a lamp) and reacts warmly.",
+          "opening": "So, is your home ready? Is there a sofa?",
+          "goals": [
+            "Responde con Yes, there is o No, there isn't",
+            "Di qué hay en un cuarto con there are",
+            "Pregúntale a Helen algo con Is there…?"
+          ],
+          "hint_es": "Puedes decir: Yes, there is. / No, there isn't. / There are two chairs in the kitchen. / Is there a TV in your home?",
+          "allowed_vocab": [
+            "there is",
+            "there are",
+            "is there",
+            "are there",
+            "bed",
+            "table",
+            "chair",
+            "sofa",
+            "lamp",
+            "TV",
+            "kitchen",
+            "bedroom",
+            "living room"
+          ],
+          "max_turns": 8
+        },
+        {
+          "type": "write",
+          "strand": "output",
+          "skills": [
+            "a1.grammar.there_is_are",
+            "a1.vocab.house"
+          ],
+          "prompt_es": "Escribe 3 frases sobre tu casa con there is y there are.",
+          "min_words": 15,
+          "model_en": "There's a big table in my kitchen. There are four chairs. There isn't a TV in my bedroom."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title_es": "¿Dónde está mi llave?",
+      "activities": [
+        {
+          "type": "vocab_intro",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.prep_place"
+          ],
+          "terms": [
+            "in",
+            "on",
+            "under",
+            "next to",
+            "box",
+            "where's",
+            "window"
+          ]
+        },
+        {
+          "type": "story",
+          "strand": "input",
+          "skills": [
+            "a1.listen.personal_info",
+            "a1.grammar.prep_place"
+          ],
+          "title_es": "Episodio 14: La llave perdida",
+          "intro_es": "Ana tiene que ir al trabajo, pero no encuentra su llave.",
+          "lines": [
+            {
+              "speaker": "Ana",
+              "en": "Oh no! Where's my key?",
+              "es": "¡Ay, no! ¿Dónde está mi llave?"
+            },
+            {
+              "speaker": "Helen",
+              "en": "Is it on the table?",
+              "es": "¿Está en la mesa?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "No, it isn't on the table.",
+              "es": "No, no está en la mesa."
+            },
+            {
+              "speaker": "Helen",
+              "en": "Is it in the box?",
+              "es": "¿Está en la caja?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "No… It isn't in the box.",
+              "es": "No… No está en la caja."
+            },
+            {
+              "speaker": "Helen",
+              "en": "Look! It's under the chair, next to the window!",
+              "es": "¡Mira! ¡Está debajo de la silla, al lado de la ventana!"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Thank you, Helen!",
+              "es": "¡Gracias, Helen!"
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-04/e2-p1.svg",
+              "alt_es": "Ana busca su llave junto a una mesa y una caja abierta.",
+              "from_line": 0,
+              "to_line": 4
+            },
+            {
+              "img": "a1-04/e2-p2.svg",
+              "alt_es": "Helen señala la llave debajo de una silla junto a la ventana.",
+              "from_line": 5,
+              "to_line": 6
+            }
+          ]
+        },
+        {
+          "type": "grammar_tip",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.prep_place"
+          ],
+          "title_es": "In, on, under, next to",
+          "body_es": "In es dentro (in the box), on es encima (on the table), under es debajo (under the chair) y next to es al lado (next to the window). En español \"en\" sirve para in y on, por eso hay que fijarse si es dentro o encima.",
+          "examples": [
+            {
+              "en": "It's in the box.",
+              "es": "Está dentro de la caja."
+            },
+            {
+              "en": "It's on the table.",
+              "es": "Está sobre la mesa."
+            },
+            {
+              "en": "It's under the chair.",
+              "es": "Está debajo de la silla."
+            },
+            {
+              "en": "It's next to the window.",
+              "es": "Está al lado de la ventana."
+            }
+          ]
+        },
+        {
+          "type": "listen_tap",
+          "strand": "input",
+          "skills": [
+            "a1.grammar.prep_place"
+          ],
+          "items": [
+            {
+              "say": "It's under the chair.",
+              "options": [
+                "debajo de la silla",
+                "sobre la silla",
+                "al lado de la silla",
+                "dentro de la silla"
+              ],
+              "answer": 0
+            },
+            {
+              "say": "It's on the table.",
+              "options": [
+                "debajo de la mesa",
+                "sobre la mesa",
+                "al lado de la mesa",
+                "lejos de la mesa"
+              ],
+              "answer": 1
+            },
+            {
+              "say": "It's in the box.",
+              "options": [
+                "al lado de la caja",
+                "debajo de la caja",
+                "dentro de la caja",
+                "sobre la caja"
+              ],
+              "answer": 2
+            },
+            {
+              "say": "It's next to the window.",
+              "options": [
+                "en la ventana",
+                "debajo de la ventana",
+                "sobre la ventana",
+                "al lado de la ventana"
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "type": "error_detective",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.prep_place"
+          ],
+          "items": [
+            {
+              "sentence": "The key is in the table.",
+              "wrong": "in",
+              "right": "on",
+              "explanation_es": "La llave está encima de la mesa: on the table.",
+              "error_tag": "GRAM_PREPOSITION"
+            },
+            {
+              "sentence": "The cat is under of the bed.",
+              "wrong": "under of",
+              "right": "under",
+              "explanation_es": "Under no lleva of: under the bed.",
+              "error_tag": "GRAM_PREPOSITION"
+            },
+            {
+              "sentence": "The lamp is next the sofa.",
+              "wrong": "next",
+              "right": "next to",
+              "explanation_es": "Se dice next to: next to the sofa.",
+              "error_tag": "GRAM_PREPOSITION"
+            },
+            {
+              "sentence": "Where is my key? Is on the table.",
+              "wrong": "Is on",
+              "right": "It's on",
+              "explanation_es": "Falta it: It's on the table.",
+              "error_tag": "GRAM_SUBJECT_OMISSION"
+            }
+          ]
+        },
+        {
+          "type": "order_sentence",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.prep_place"
+          ],
+          "items": [
+            {
+              "en": "Where's my key?",
+              "es": "¿Dónde está mi llave?"
+            },
+            {
+              "en": "It's under the chair.",
+              "es": "Está debajo de la silla."
+            },
+            {
+              "en": "Is it in the box?",
+              "es": "¿Está en la caja?"
+            },
+            {
+              "en": "The lamp is next to the sofa.",
+              "es": "La lámpara está al lado del sofá."
+            }
+          ]
+        },
+        {
+          "type": "roleplay",
+          "strand": "output",
+          "skills": [
+            "a1.grammar.prep_place",
+            "a1.speak.ask_personal"
+          ],
+          "scenario_es": "Helen perdió sus lentes en su casa. Tú la ayudas a buscarlos preguntando dónde están.",
+          "persona": "Helen Brooks has lost her glasses. They are on the sofa, under a newspaper. She answers 'No, they aren't' to wrong guesses. When the learner asks about the sofa, she finds them: 'Yes! They're on the sofa!'. Keep sentences short.",
+          "opening": "Oh dear, where are my glasses?",
+          "goals": [
+            "Pregunta con Are they in…? o Are they on…?",
+            "Usa al menos dos de: in, on, under, next to",
+            "Celebra cuando aparezcan"
+          ],
+          "hint_es": "Puedes decir: Are they on the table? / Are they in the kitchen? / Are they under the chair? / Great!",
+          "allowed_vocab": [
+            "where",
+            "in",
+            "on",
+            "under",
+            "next to",
+            "table",
+            "chair",
+            "sofa",
+            "kitchen",
+            "bedroom",
+            "box",
+            "window",
+            "glasses"
+          ],
+          "max_turns": 8
+        },
+        {
+          "type": "write",
+          "strand": "output",
+          "skills": [
+            "a1.grammar.prep_place"
+          ],
+          "prompt_es": "Mira a tu alrededor y escribe dónde están 3 cosas, con in, on, under o next to.",
+          "min_words": 15,
+          "model_en": "My phone is on the table. My bag is under the chair. The lamp is next to the window."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title_es": "Un sofá verde",
+      "activities": [
+        {
+          "type": "vocab_intro",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.colors",
+            "a1.grammar.articles_a_an"
+          ],
+          "terms": [
+            "green",
+            "orange",
+            "blue",
+            "white",
+            "brown",
+            "armchair",
+            "lamp",
+            "new"
+          ]
+        },
+        {
+          "type": "story",
+          "strand": "input",
+          "skills": [
+            "a1.listen.personal_info",
+            "a1.grammar.this_that"
+          ],
+          "title_es": "Episodio 15: El sofá nuevo",
+          "intro_es": "Sam y Tom ayudan a Ana a subir sus muebles nuevos.",
+          "lines": [
+            {
+              "speaker": "Sam",
+              "en": "Wow, this is a big sofa!",
+              "es": "¡Uf, este sofá es grande!"
+            },
+            {
+              "speaker": "Tom",
+              "en": "And it's green! Is this your new sofa, Ana?",
+              "es": "¡Y es verde! ¿Este es tu sofá nuevo, Ana?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Yes! Put it next to the window, please.",
+              "es": "¡Sí! Pónganlo al lado de la ventana, por favor."
+            },
+            {
+              "speaker": "Sam",
+              "en": "OK. And what's in that box?",
+              "es": "Bueno. ¿Y qué hay en esa caja?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "That's an orange lamp. And this is an armchair.",
+              "es": "Es una lámpara anaranjada. Y esto es un sillón."
+            },
+            {
+              "speaker": "Tom",
+              "en": "A blue armchair. Nice!",
+              "es": "Un sillón azul. ¡Qué bonito!"
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-04/e3-p1.svg",
+              "alt_es": "Sam y Tom cargan un sofá verde grande; Ana señala la ventana.",
+              "from_line": 0,
+              "to_line": 2
+            },
+            {
+              "img": "a1-04/e3-p2.svg",
+              "alt_es": "Ana saca una lámpara anaranjada de una caja; al lado hay un sillón azul.",
+              "from_line": 3,
+              "to_line": 5
+            }
+          ]
+        },
+        {
+          "type": "grammar_tip",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.articles_a_an",
+            "a1.grammar.adj_order_basic",
+            "a1.grammar.this_that"
+          ],
+          "title_es": "A o an, y el color va antes",
+          "body_es": "Se usa an cuando la palabra siguiente empieza con sonido de vocal: an orange lamp, an armchair; si no, a: a green sofa. El color va antes de la cosa: a green sofa, no \"a sofa green\". This es para algo cerca y that para algo lejos.",
+          "examples": [
+            {
+              "en": "a green sofa",
+              "es": "un sofá verde"
+            },
+            {
+              "en": "an orange lamp",
+              "es": "una lámpara anaranjada"
+            },
+            {
+              "en": "This is my sofa.",
+              "es": "Este es mi sofá (aquí)."
+            },
+            {
+              "en": "That's my lamp.",
+              "es": "Esa es mi lámpara (allá)."
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.articles_a_an",
+            "a1.grammar.adj_order_basic"
+          ],
+          "items": [
+            {
+              "prompt_es": "Elige: ___ armchair",
+              "options": [
+                "a",
+                "an"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "Elige: ___ blue chair",
+              "options": [
+                "a",
+                "an"
+              ],
+              "answer": 0
+            },
+            {
+              "prompt_es": "Elige: ___ orange lamp",
+              "options": [
+                "a",
+                "an"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "Un sofá verde:",
+              "options": [
+                "a sofa green",
+                "a green sofa",
+                "an green sofa"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "Señalas una caja lejos:",
+              "options": [
+                "This box",
+                "That box"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "memory",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.colors"
+          ],
+          "pairs": [
+            {
+              "en": "green",
+              "es": "verde"
+            },
+            {
+              "en": "orange",
+              "es": "anaranjado"
+            },
+            {
+              "en": "blue",
+              "es": "azul"
+            },
+            {
+              "en": "white",
+              "es": "blanco"
+            },
+            {
+              "en": "brown",
+              "es": "café"
+            },
+            {
+              "en": "armchair",
+              "es": "sillón"
+            }
+          ]
+        },
+        {
+          "type": "dictation",
+          "strand": "input",
+          "skills": [
+            "a1.vocab.colors",
+            "a1.grammar.articles_a_an"
+          ],
+          "items": [
+            {
+              "en": "a green sofa",
+              "es": "un sofá verde"
+            },
+            {
+              "en": "an orange lamp",
+              "es": "una lámpara anaranjada"
+            },
+            {
+              "en": "a white table",
+              "es": "una mesa blanca"
+            },
+            {
+              "en": "that box",
+              "es": "esa caja"
+            }
+          ]
+        },
+        {
+          "type": "roleplay",
+          "strand": "output",
+          "skills": [
+            "a1.grammar.this_that",
+            "a1.vocab.colors"
+          ],
+          "scenario_es": "Estás en una tienda de muebles con Sam. Él señala cosas y tú dices cuáles te gustan para tu casa.",
+          "persona": "Sam Reyes, helping the learner choose furniture in a store. He points at items and asks 'Is this your color?' or 'What about that lamp?'. Items: a green sofa, a blue armchair, an orange lamp, a white table, brown chairs.",
+          "opening": "Look at this sofa! It's green. Is this your color?",
+          "goals": [
+            "Usa this o that para señalar algo",
+            "Di el color de algo con a o an (a blue chair, an orange lamp)",
+            "Elige un mueble para tu casa"
+          ],
+          "hint_es": "Puedes decir: Yes! This green sofa. / No, that blue armchair. / An orange lamp, please.",
+          "allowed_vocab": [
+            "this",
+            "that",
+            "green",
+            "orange",
+            "blue",
+            "white",
+            "brown",
+            "sofa",
+            "armchair",
+            "lamp",
+            "table",
+            "chair",
+            "new",
+            "big",
+            "small"
+          ],
+          "max_turns": 8
+        },
+        {
+          "type": "write",
+          "strand": "output",
+          "skills": [
+            "a1.vocab.colors",
+            "a1.grammar.articles_a_an"
+          ],
+          "prompt_es": "Describe 3 cosas de tu casa con su color, usando a o an.",
+          "min_words": 12,
+          "model_en": "I have a brown table, an orange armchair and a white bed."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title_es": "Te enseño mi casa",
+      "activities": [
+        {
+          "type": "vocab_intro",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.house"
+          ],
+          "terms": [
+            "living room",
+            "bathroom",
+            "room",
+            "TV",
+            "this",
+            "that"
+          ]
+        },
+        {
+          "type": "story",
+          "strand": "input",
+          "skills": [
+            "a1.listen.personal_info",
+            "a1.grammar.there_is_are"
+          ],
+          "title_es": "Episodio 16: El tour por video",
+          "intro_es": "Ana le enseña su apartamento terminado a Leo por videollamada.",
+          "lines": [
+            {
+              "speaker": "Ana",
+              "en": "Look, Leo! This is my living room.",
+              "es": "¡Mira, Leo! Esta es mi sala."
+            },
+            {
+              "speaker": "Ana",
+              "en": "There's a green sofa next to the window, and an orange lamp.",
+              "es": "Hay un sofá verde al lado de la ventana, y una lámpara anaranjada."
+            },
+            {
+              "speaker": "Leo",
+              "en": "Nice! Is there a TV?",
+              "es": "¡Qué bonito! ¿Hay televisor?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "No, there isn't. I have books!",
+              "es": "No. ¡Tengo libros!"
+            },
+            {
+              "speaker": "Ana",
+              "en": "And this is my kitchen. It's small. There are two chairs.",
+              "es": "Y esta es mi cocina. Es pequeña. Hay dos sillas."
+            },
+            {
+              "speaker": "Leo",
+              "en": "Two chairs? One is for me!",
+              "es": "¿Dos sillas? ¡Una es para mí!"
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-04/e4-p1.svg",
+              "alt_es": "La sala de Ana: sofá verde junto a la ventana, lámpara anaranjada y sillón azul.",
+              "from_line": 0,
+              "to_line": 3
+            },
+            {
+              "img": "a1-04/e4-p2.svg",
+              "alt_es": "Ana en la cocina con el teléfono; Leo ríe en la pantalla.",
+              "from_line": 4,
+              "to_line": 5
+            }
+          ]
+        },
+        {
+          "type": "grammar_tip",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.there_is_are",
+            "a1.grammar.prep_place"
+          ],
+          "title_es": "Describir un cuarto paso a paso",
+          "body_es": "Para describir un cuarto: di qué cuarto es (This is my…), qué hay (There's… / There are…) y dónde está (next to…, on…). Tres frases cortas bastan.",
+          "examples": [
+            {
+              "en": "This is my living room.",
+              "es": "Esta es mi sala."
+            },
+            {
+              "en": "There's a green sofa.",
+              "es": "Hay un sofá verde."
+            },
+            {
+              "en": "It's next to the window.",
+              "es": "Está al lado de la ventana."
+            }
+          ]
+        },
+        {
+          "type": "twin_sounds",
+          "strand": "form",
+          "skills": [
+            "a1.pron.th"
+          ],
+          "items": [
+            {
+              "a": "there",
+              "b": "dare",
+              "say": "there"
+            },
+            {
+              "a": "they",
+              "b": "day",
+              "say": "they"
+            },
+            {
+              "a": "three",
+              "b": "tree",
+              "say": "three"
+            },
+            {
+              "a": "three",
+              "b": "tree",
+              "say": "tree"
+            },
+            {
+              "a": "thank",
+              "b": "tank",
+              "say": "thank"
+            }
+          ]
+        },
+        {
+          "type": "repeat",
+          "strand": "output",
+          "skills": [
+            "a1.pron.th",
+            "a1.grammar.there_is_are"
+          ],
+          "items": [
+            {
+              "en": "This is my living room.",
+              "es": "Esta es mi sala."
+            },
+            {
+              "en": "There's a green sofa next to the window.",
+              "es": "Hay un sofá verde al lado de la ventana."
+            },
+            {
+              "en": "There are three chairs.",
+              "es": "Hay tres sillas. (th de three: lengua entre los dientes, sale aire.)"
+            }
+          ]
+        },
+        {
+          "type": "write",
+          "strand": "output",
+          "skills": [
+            "a1.grammar.there_is_are",
+            "a1.vocab.house"
+          ],
+          "prompt_es": "Describe un cuarto de tu casa en 3 o 4 frases: qué cuarto es, qué hay y dónde.",
+          "min_words": 18,
+          "model_en": "This is my bedroom. There's a big bed. There are two lamps. My phone is on the table next to the bed."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title_es": "Fluidez: la casa de Ana",
+      "activities": [
+        {
+          "type": "story",
+          "strand": "fluency",
+          "skills": [
+            "a1.listen.personal_info"
+          ],
+          "title_es": "Ana's home (completo)",
+          "intro_es": "Escucha de corrido toda la historia de la casa de Ana.",
+          "continuous": true,
+          "lines": [
+            {
+              "speaker": "Helen",
+              "en": "There's a bed in the bedroom now! Is there a sofa?",
+              "es": "¡Ya hay una cama en el dormitorio! ¿Hay un sofá?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "No, there isn't a sofa. Not yet!",
+              "es": "No, no hay sofá. ¡Todavía no!"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Where's my key? It isn't on the table.",
+              "es": "¿Dónde está mi llave? No está en la mesa."
+            },
+            {
+              "speaker": "Helen",
+              "en": "Look! It's under the chair, next to the window!",
+              "es": "¡Mira! ¡Está debajo de la silla, al lado de la ventana!"
+            },
+            {
+              "speaker": "Sam",
+              "en": "This is a big sofa! And it's green!",
+              "es": "¡Este sofá es grande! ¡Y es verde!"
+            },
+            {
+              "speaker": "Ana",
+              "en": "That's an orange lamp. And this is a blue armchair.",
+              "es": "Esa es una lámpara anaranjada. Y este es un sillón azul."
+            },
+            {
+              "speaker": "Ana",
+              "en": "Look, Leo! This is my living room. There's a green sofa next to the window.",
+              "es": "¡Mira, Leo! Esta es mi sala. Hay un sofá verde al lado de la ventana."
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-04/e1-p1.svg",
+              "alt_es": "La cama nueva.",
+              "from_line": 0,
+              "to_line": 1
+            },
+            {
+              "img": "a1-04/e2-p2.svg",
+              "alt_es": "La llave debajo de la silla.",
+              "from_line": 2,
+              "to_line": 3
+            },
+            {
+              "img": "a1-04/e3-p1.svg",
+              "alt_es": "Sam y Tom con el sofá.",
+              "from_line": 4,
+              "to_line": 5
+            },
+            {
+              "img": "a1-04/e4-p1.svg",
+              "alt_es": "La sala terminada.",
+              "from_line": 6,
+              "to_line": 6
+            }
+          ]
+        },
+        {
+          "type": "listen_tap",
+          "strand": "fluency",
+          "skills": [
+            "a1.vocab.house",
+            "a1.grammar.prep_place"
+          ],
+          "items": [
+            {
+              "say": "under",
+              "options": [
+                "under",
+                "on",
+                "in",
+                "next to"
+              ],
+              "answer": 0
+            },
+            {
+              "say": "lamp",
+              "options": [
+                "lamb",
+                "lamp",
+                "land",
+                "lap"
+              ],
+              "answer": 1
+            },
+            {
+              "say": "bathroom",
+              "options": [
+                "bedroom",
+                "kitchen",
+                "bathroom",
+                "living room"
+              ],
+              "answer": 2
+            },
+            {
+              "say": "white",
+              "options": [
+                "green",
+                "blue",
+                "brown",
+                "white"
+              ],
+              "answer": 3
+            },
+            {
+              "say": "there are",
+              "options": [
+                "there are",
+                "there is",
+                "they are",
+                "where are"
+              ],
+              "answer": 0
+            },
+            {
+              "say": "armchair",
+              "options": [
+                "chair",
+                "armchair",
+                "sofa",
+                "table"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "speak_rounds",
+          "strand": "fluency",
+          "skills": [
+            "a1.grammar.there_is_are",
+            "a1.grammar.prep_place"
+          ],
+          "prompt_es": "Describe tu casa o tu cuarto: qué hay, de qué color y dónde está cada cosa. Cuéntalo tres veces, cada vez con menos tiempo.",
+          "support_en": [
+            "This is my…",
+            "There's a… / There are…",
+            "It's next to / on / under…",
+            "It's green / blue / white…"
+          ],
+          "rounds_seconds": [
+            60,
+            45,
+            30
+          ]
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title_es": "Repaso y mini examen",
+      "activities": [
+        {
+          "type": "memory",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.house",
+            "a1.grammar.prep_place"
+          ],
+          "pairs": [
+            {
+              "en": "kitchen",
+              "es": "cocina"
+            },
+            {
+              "en": "bedroom",
+              "es": "dormitorio"
+            },
+            {
+              "en": "under",
+              "es": "debajo de"
+            },
+            {
+              "en": "next to",
+              "es": "al lado de"
+            },
+            {
+              "en": "chair",
+              "es": "silla"
+            },
+            {
+              "en": "window",
+              "es": "ventana"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "strand": "input",
+          "skills": [
+            "a1.listen.personal_info",
+            "a1.vocab.house",
+            "a1.grammar.there_is_are",
+            "a1.grammar.prep_place",
+            "a1.grammar.articles_a_an"
+          ],
+          "exam": true,
+          "items": [
+            {
+              "prompt_es": "Escucha. ¿Dónde está la llave?",
+              "en": "It's under the chair.",
+              "options": [
+                "sobre la mesa",
+                "debajo de la silla",
+                "en la caja"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "Escucha. ¿Cuántas sillas hay?",
+              "en": "There are two chairs in the kitchen.",
+              "options": [
+                "1",
+                "2",
+                "3"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "Escucha. ¿De qué color es el sofá?",
+              "en": "There's a green sofa.",
+              "options": [
+                "verde",
+                "azul",
+                "café"
+              ],
+              "answer": 0
+            },
+            {
+              "prompt_es": "___ two lamps in my room.",
+              "options": [
+                "There is",
+                "There are",
+                "Is there"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "Elige: ___ orange armchair",
+              "options": [
+                "a",
+                "an"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "La llave está encima de la mesa:",
+              "options": [
+                "The key is in the table.",
+                "The key is on the table.",
+                "The key is under the table."
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "Elige la frase correcta:",
+              "options": [
+                "A sofa green.",
+                "A green sofa.",
+                "An green sofa."
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "¿Hay un televisor? (no hay)",
+              "options": [
+                "Yes, there is.",
+                "No, there isn't.",
+                "No, it isn't."
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "repeat",
+          "strand": "output",
+          "skills": [
+            "a1.pron.th"
+          ],
+          "items": [
+            {
+              "en": "There's a green sofa in the living room.",
+              "es": "Hay un sofá verde en la sala."
+            },
+            {
+              "en": "My key is under the chair.",
+              "es": "Mi llave está debajo de la silla."
+            }
+          ]
+        },
+        {
+          "type": "write",
+          "strand": "output",
+          "skills": [
+            "a1.grammar.there_is_are",
+            "a1.vocab.house"
+          ],
+          "prompt_es": "Escribe 3 frases sobre tu sala o tu cuarto: qué hay, de qué color y dónde.",
+          "min_words": 15,
+          "model_en": "There's a brown sofa in my living room. There are two white lamps. The TV is next to the window."
+        }
+      ]
+    }
+  ]
+}
