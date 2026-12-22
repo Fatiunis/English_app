@@ -89,6 +89,8 @@ export function AppProvider({ children }: { children: ReactNode }) {
     if (userRef.current?.id !== u.id) return;
     progressRef.current = p;
     setProgress(p);
+    // Al abrir la app con conexión, sube el respaldo por si quedó algo pendiente.
+    if (raw) pushRemote(u.id, profileIdRef.current, p).then((id) => (profileIdRef.current = id));
   }, []);
 
   useEffect(() => {

@@ -41,6 +41,6 @@ Para usar una llave privada (una sola vez, en la PC):
    - `ANDROID_KEYSTORE_PASSWORD`: contraseña del almacén
    - `ANDROID_KEY_ALIAS`: `aprende-ingles`
    - `ANDROID_KEY_PASSWORD`: contraseña de la llave
-4. Lanzar el workflow APK. Desde entonces todos los APK salen con la llave privada. Quien ya tenía instalada la versión con llave de depuración debe desinstalarla una vez e instalar la nueva.
+4. Lanzar el workflow APK. Desde entonces todos los APK salen con la llave privada. Quien ya tenía instalada la versión con llave de depuración debe desinstalarla una vez e instalar la nueva. Antes de desinstalar, abrir la app con internet un momento: así sube su respaldo y lo que tenga pendiente, y al entrar con la versión nueva recupera todo su progreso.
 
 La llave **nunca** se sube al repositorio (es público).
