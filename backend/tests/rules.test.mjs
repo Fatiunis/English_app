@@ -174,3 +174,24 @@ test("los respaldos nocturnos quedan programados", async () => {
   assert.equal(r.json.backups.cron, "0 3 * * *");
   assert.equal(r.json.backups.cronMaxKeep, 14);
 });
+
+test("el respaldo del progreso (app_state) es del alumno y nadie más lo cambia", async () => {
+  const state = { version: 1, xp: 42, lessonsDone: { "a1-01": [1, 2] } };
+  const created = await api("/api/collections/learner_profile/records", {
+    method: "POST",
+    token: people.ana.token,
+    body: { user: people.ana.id, app_state: state },
+  });
+  assert.equal(created.status, 200, JSON.stringify(created.json));
+  assert.deepEqual(created.json.app_state, state);
+
+  const other = await api(`/api/collections/learner_profile/records/${created.json.id}`, { token: people.beto.token });
+  assert.equal(other.status, 404);
+
+  const hijack = await api(`/api/collections/learner_profile/records/${created.json.id}`, {
+    method: "PATCH",
+    token: people.beto.token,
+    body: { app_state: { xp: 0 } },
+  });
+  assert.equal(hijack.status, 404);
+});

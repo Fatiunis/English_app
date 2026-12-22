@@ -45,7 +45,7 @@ Sin vidas ni castigos: equivocarse solo muestra la respuesta correcta.
 
 ## Datos y sin señal
 
-- El progreso (lecciones, racha, tarjetas, dominio por habilidad) vive en el teléfono (`app/src/lib/progress.ts`, una clave por usuario).
+- El progreso (lecciones, racha, tarjetas, dominio por habilidad) vive en el teléfono (`app/src/lib/progress.ts`, una clave por usuario) y se respalda en el servidor unos segundos después de cada cambio (`learner_profile.app_state`). En un teléfono nuevo o tras reinstalar, se recupera al iniciar sesión.
 - Cada respuesta se manda a PocketBase (`attempts`) con la bandeja de salida: si no hay señal, se guarda y se sube después.
 - El dominio por habilidad usa BKT del método (`updateMastery`) y se siembra tras la prueba con `initialMastery`.
 

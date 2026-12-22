@@ -24,12 +24,45 @@ const AppCtx = createContext<Ctx | null>(null);
 
 const keyFor = (userId: string) => `progress.v1.${userId}`;
 
+/** Lee el respaldo del progreso guardado en el servidor (learner_profile.app_state). */
+async function fetchRemote(userId: string): Promise<{ id: string; state: Progress | null } | null> {
+  try {
+    const rec = await pb
+      .collection('learner_profile')
+      .getFirstListItem(pb.filter('user = {:u}', { u: userId }), { requestKey: null });
+    return { id: rec.id, state: (rec.app_state as Progress | null) ?? null };
+  } catch {
+    return null;
+  }
+}
+
+/** Guarda el progreso en el servidor para no perderlo si se cambia de teléfono o se reinstala la app. */
+async function pushRemote(userId: string, profileId: string | null, state: Progress): Promise<string | null> {
+  try {
+    if (profileId) {
+      await pb.collection('learner_profile').update(profileId, { app_state: state }, { requestKey: null });
+      return profileId;
+    }
+    const existing = await fetchRemote(userId);
+    if (existing) {
+      await pb.collection('learner_profile').update(existing.id, { app_state: state }, { requestKey: null });
+      return existing.id;
+    }
+    const rec = await pb.collection('learner_profile').create({ user: userId, app_state: state }, { requestKey: null });
+    return rec.id;
+  } catch {
+    return profileId; // sin señal: se reintenta en el próximo cambio
+  }
+}
+
 export function AppProvider({ children }: { children: ReactNode }) {
   const [ready, setReady] = useState(false);
   const [user, setUser] = useState<RecordModel | null>(null);
   const [progress, setProgress] = useState<Progress>(emptyProgress);
   const progressRef = useRef(progress);
   const userRef = useRef<RecordModel | null>(null);
+  const profileIdRef = useRef<string | null>(null);
+  const backupTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const load = useCallback(async (u: RecordModel | null) => {
     userRef.current = u;
@@ -39,8 +72,21 @@ export function AppProvider({ children }: { children: ReactNode }) {
       setProgress(progressRef.current);
       return;
     }
+    profileIdRef.current = null;
     const raw = await Storage.getItem(keyFor(u.id));
-    const p = raw ? reviveDates(JSON.parse(raw) as Progress) : { ...emptyProgress(), name: u.name };
+    let p: Progress = raw ? reviveDates(JSON.parse(raw) as Progress) : { ...emptyProgress(), name: u.name };
+    if (!raw) {
+      // Teléfono nuevo o app reinstalada: recupera el respaldo del servidor si existe.
+      const remote = await fetchRemote(u.id);
+      if (remote) {
+        profileIdRef.current = remote.id;
+        if (remote.state) {
+          p = reviveDates(remote.state);
+          await Storage.setItem(keyFor(u.id), JSON.stringify(p)).catch(() => {});
+        }
+      }
+    }
+    if (userRef.current?.id !== u.id) return;
     progressRef.current = p;
     setProgress(p);
   }, []);
@@ -84,7 +130,12 @@ export function AppProvider({ children }: { children: ReactNode }) {
     progressRef.current = next;
     setProgress(next);
     const u = userRef.current;
-    if (u) Storage.setItem(keyFor(u.id), JSON.stringify(next)).catch(() => {});
+    if (!u) return;
+    Storage.setItem(keyFor(u.id), JSON.stringify(next)).catch(() => {});
+    if (backupTimer.current) clearTimeout(backupTimer.current);
+    backupTimer.current = setTimeout(async () => {
+      profileIdRef.current = await pushRemote(u.id, profileIdRef.current, progressRef.current);
+    }, 4000);
   }, []);
 
   const queue = useCallback((collection: string, data: Record<string, unknown>) => {

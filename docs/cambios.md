@@ -4,6 +4,7 @@ Lo más reciente arriba. Cada entrada dice qué cambió, por qué, y si fue prop
 
 | Fecha | Cambio | Estado |
 | --- | --- | --- |
+| 2026-12-22 | Respaldo del progreso del alumno en el servidor (`learner_profile.app_state`); al reinstalar la app o cambiar de teléfono se recupera al iniciar sesión | Decisión técnica dentro de la aprobación de Diego |
 | 2026-12-22 | App versión 1 funcional: registro con invitación, prueba de nivel adaptativa, inicio con sesión del día, lecciones con 14 tipos de actividades y juegos, tutor Max por voz, repaso FSRS, progreso, perfil y panel de Diego ([app.md](app.md)) | Aprobado por Diego ("crea todo lo necesario… no necesitas mi aprobación") |
 | 2026-12-22 | Diseño con la paleta de Diego (marfil, chocolate, verde azulado, terracota, salvia) en tokens editables (`app/src/theme/tokens.ts`) | Aprobado por Diego (paleta enviada por él) |
 | 2026-12-22 | Unidades A1.1 empaquetadas en la app para usarse sin señal; audio con la voz del teléfono mientras llega el audio grabado | Decisión técnica dentro de la aprobación de Diego |
