@@ -1,7 +1,7 @@
 import PocketBase, { AsyncAuthStore, ClientResponseError } from 'pocketbase';
 import Storage from 'expo-sqlite/kv-store';
 
-import { API_URL } from './config';
+import { getServerUrl, onServerUrlChange } from './config';
 import { Outbox, type OutboxItem, type SendResult } from './outbox';
 
 const authStore = new AsyncAuthStore({
@@ -10,7 +10,12 @@ const authStore = new AsyncAuthStore({
   clear: async () => Storage.removeItem('pb_auth'),
 });
 
-export const pb = new PocketBase(API_URL, authStore);
+export const pb = new PocketBase(getServerUrl(), authStore);
+
+// Si el alumno cambia la dirección del servidor, el cliente la usa de inmediato.
+onServerUrlChange((url) => {
+  pb.baseURL = url;
+});
 
 /** Crea la cuenta con el código de invitación que entrega Diego. */
 export async function redeemInvite(input: { code: string; email: string; password: string; name: string }) {
