@@ -1,0 +1,2768 @@
+[
+ {
+  "code": "a1.vocab.greetings",
+  "name_es": "Saludos y despedidas",
+  "area": "vocabulary",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a1.vocab.numbers_0_20",
+  "name_es": "Números del 0 al 20",
+  "area": "vocabulary",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a1.vocab.countries",
+  "name_es": "Países y nacionalidades",
+  "area": "vocabulary",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": [
+   "SPELL_CAPITALIZATION"
+  ]
+ },
+ {
+  "code": "a1.vocab.family",
+  "name_es": "La familia",
+  "area": "vocabulary",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a1.vocab.jobs",
+  "name_es": "Profesiones",
+  "area": "vocabulary",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a1.vocab.classroom",
+  "name_es": "Instrucciones y objetos básicos",
+  "area": "vocabulary",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a1.vocab.colors",
+  "name_es": "Colores",
+  "area": "vocabulary",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a1.vocab.days_months",
+  "name_es": "Días de la semana y meses",
+  "area": "vocabulary",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": [
+   "SPELL_CAPITALIZATION"
+  ]
+ },
+ {
+  "code": "a1.grammar.be_present",
+  "name_es": "Verbo be en presente (am, is, are)",
+  "area": "grammar",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": [
+   "GRAM_SUBJECT_OMISSION"
+  ]
+ },
+ {
+  "code": "a1.grammar.subject_pronouns",
+  "name_es": "Pronombres personales (I, you, he, she, it, we, they)",
+  "area": "grammar",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": [
+   "GRAM_SUBJECT_OMISSION",
+   "GRAM_PRONOUN_GENDER"
+  ]
+ },
+ {
+  "code": "a1.grammar.possessive_adj",
+  "name_es": "Posesivos (my, your, his, her, our, their)",
+  "area": "grammar",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": [
+   "GRAM_PRONOUN_GENDER"
+  ]
+ },
+ {
+  "code": "a1.grammar.articles_a_an",
+  "name_es": "Artículos a / an",
+  "area": "grammar",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": [
+   "GRAM_ARTICLE"
+  ]
+ },
+ {
+  "code": "a1.grammar.plural_nouns",
+  "name_es": "Plural regular de sustantivos",
+  "area": "grammar",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a1.grammar.this_that",
+  "name_es": "This, that, these, those",
+  "area": "grammar",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a1.grammar.be_questions",
+  "name_es": "Preguntas y negación con be",
+  "area": "grammar",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": [
+   "GRAM_AUX_QUESTION_NEG"
+  ]
+ },
+ {
+  "code": "a1.grammar.wh_basic",
+  "name_es": "Preguntas con what, where, who, how old",
+  "area": "grammar",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": [
+   "GRAM_AUX_QUESTION_NEG"
+  ]
+ },
+ {
+  "code": "a1.grammar.age_with_be",
+  "name_es": "Decir la edad con be (I'm 30)",
+  "area": "grammar",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": [
+   "VOC_LITERAL_TRANSLATION"
+  ]
+ },
+ {
+  "code": "a1.grammar.have_has",
+  "name_es": "Have / has para familia y posesión",
+  "area": "grammar",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": [
+   "GRAM_SUBJECT_OMISSION"
+  ]
+ },
+ {
+  "code": "a1.pron.word_stress_numbers",
+  "name_es": "Acento en números (thirteen / thirty)",
+  "area": "pronunciation",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.25
+  },
+  "error_tags": [
+   "PRON_STRESS_RHYTHM"
+  ]
+ },
+ {
+  "code": "a1.pron.question_intonation",
+  "name_es": "Entonación de preguntas básicas",
+  "area": "pronunciation",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.25
+  },
+  "error_tags": [
+   "PRON_STRESS_RHYTHM"
+  ]
+ },
+ {
+  "code": "a1.speak.greetings_feelings",
+  "name_es": "Saludar y decir cómo está",
+  "area": "speaking",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.15
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a1.pron.alphabet",
+  "name_es": "El alfabeto y deletrear",
+  "area": "pronunciation",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a1.pron.vowel_length",
+  "name_es": "Vocales largas y cortas (ship / sheep)",
+  "area": "pronunciation",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.25
+  },
+  "error_tags": [
+   "PRON_VOWEL_LENGTH"
+  ]
+ },
+ {
+  "code": "a1.pron.th",
+  "name_es": "Sonido th (think, this)",
+  "area": "pronunciation",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.25
+  },
+  "error_tags": [
+   "PRON_TH"
+  ]
+ },
+ {
+  "code": "a1.pron.s_clusters",
+  "name_es": "S inicial sin e (school, Spain)",
+  "area": "pronunciation",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.25
+  },
+  "error_tags": [
+   "PRON_EPENTHETIC_E"
+  ]
+ },
+ {
+  "code": "a1.listen.personal_info",
+  "name_es": "Entender datos personales lentos (nombre, edad, origen)",
+  "area": "listening",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.12,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a1.listen.numbers_spelling",
+  "name_es": "Entender números y deletreo",
+  "area": "listening",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.12,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a1.read.signs_forms",
+  "name_es": "Leer letreros y formularios sencillos",
+  "area": "reading",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.12,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a1.write.personal_form",
+  "name_es": "Llenar un formulario con datos personales",
+  "area": "writing",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.15
+  },
+  "error_tags": [
+   "SPELL_CAPITALIZATION"
+  ]
+ },
+ {
+  "code": "a1.speak.introduce_self",
+  "name_es": "Presentarse y presentar a alguien",
+  "area": "speaking",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.15
+  },
+  "error_tags": [
+   "GRAM_SUBJECT_OMISSION"
+  ]
+ },
+ {
+  "code": "a1.speak.ask_personal",
+  "name_es": "Preguntar nombre, origen y trabajo",
+  "area": "speaking",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.15
+  },
+  "error_tags": [
+   "GRAM_AUX_QUESTION_NEG"
+  ]
+ },
+ {
+  "code": "a1.vocab.daily_routine",
+  "name_es": "Rutina diaria",
+  "area": "vocabulary",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a1.vocab.food_drink",
+  "name_es": "Comida y bebida",
+  "area": "vocabulary",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a1.vocab.house",
+  "name_es": "La casa y los muebles",
+  "area": "vocabulary",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a1.vocab.time_clock",
+  "name_es": "La hora",
+  "area": "vocabulary",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": [
+   "GRAM_PREPOSITION"
+  ]
+ },
+ {
+  "code": "a1.vocab.numbers_big",
+  "name_es": "Números hasta 1000 y precios",
+  "area": "vocabulary",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a1.vocab.places_town",
+  "name_es": "Lugares de la ciudad",
+  "area": "vocabulary",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a1.vocab.clothes",
+  "name_es": "Ropa",
+  "area": "vocabulary",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a1.vocab.adjectives_basic",
+  "name_es": "Adjetivos básicos (big, small, cheap…)",
+  "area": "vocabulary",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": [
+   "GRAM_ADJ_ORDER"
+  ]
+ },
+ {
+  "code": "a1.grammar.present_simple",
+  "name_es": "Presente simple afirmativo",
+  "area": "grammar",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": [
+   "GRAM_SUBJECT_OMISSION"
+  ]
+ },
+ {
+  "code": "a1.grammar.present_simple_3rd",
+  "name_es": "Tercera persona con -s (she works)",
+  "area": "grammar",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a1.grammar.do_does",
+  "name_es": "Preguntas y negación con do / does",
+  "area": "grammar",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": [
+   "GRAM_AUX_QUESTION_NEG"
+  ]
+ },
+ {
+  "code": "a1.grammar.adverbs_frequency",
+  "name_es": "Adverbios de frecuencia (always, never)",
+  "area": "grammar",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a1.grammar.there_is_are",
+  "name_es": "There is / there are",
+  "area": "grammar",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": [
+   "GRAM_SUBJECT_OMISSION"
+  ]
+ },
+ {
+  "code": "a1.grammar.prep_time",
+  "name_es": "Preposiciones de tiempo (in, on, at)",
+  "area": "grammar",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": [
+   "GRAM_PREPOSITION"
+  ]
+ },
+ {
+  "code": "a1.grammar.prep_place",
+  "name_es": "Preposiciones de lugar (in, on, under, next to)",
+  "area": "grammar",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": [
+   "GRAM_PREPOSITION"
+  ]
+ },
+ {
+  "code": "a1.grammar.can_ability",
+  "name_es": "Can / can't para habilidad",
+  "area": "grammar",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a1.grammar.like_ing",
+  "name_es": "Like / love / hate + -ing",
+  "area": "grammar",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": [
+   "GRAM_VERB_PATTERN"
+  ]
+ },
+ {
+  "code": "a1.grammar.adj_order_basic",
+  "name_es": "Adjetivo antes del sustantivo",
+  "area": "grammar",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": [
+   "GRAM_ADJ_ORDER"
+  ]
+ },
+ {
+  "code": "a1.grammar.object_pronouns",
+  "name_es": "Pronombres de objeto (me, him, her, them)",
+  "area": "grammar",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": [
+   "GRAM_PRONOUN_GENDER"
+  ]
+ },
+ {
+  "code": "a1.grammar.countable_some_any",
+  "name_es": "Some / any y contables",
+  "area": "grammar",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": [
+   "GRAM_ARTICLE"
+  ]
+ },
+ {
+  "code": "a1.pron.b_v",
+  "name_es": "Distinguir b y v",
+  "area": "pronunciation",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.25
+  },
+  "error_tags": [
+   "PRON_B_V"
+  ]
+ },
+ {
+  "code": "a1.pron.third_s",
+  "name_es": "Sonido final -s / -es",
+  "area": "pronunciation",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a1.pron.final_m_n",
+  "name_es": "Consonantes finales (m, n, d, t)",
+  "area": "pronunciation",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a1.listen.routines",
+  "name_es": "Entender a alguien que describe su rutina",
+  "area": "listening",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.12,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a1.listen.prices_times",
+  "name_es": "Entender precios y horas",
+  "area": "listening",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.12,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a1.read.short_messages",
+  "name_es": "Leer mensajes y notas cortas",
+  "area": "reading",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.12,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a1.read.menus_ads",
+  "name_es": "Leer menús y anuncios",
+  "area": "reading",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.12,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a1.write.short_message",
+  "name_es": "Escribir un mensaje corto (invitar, avisar)",
+  "area": "writing",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.15
+  },
+  "error_tags": [
+   "SPELL_ORTHOGRAPHY"
+  ]
+ },
+ {
+  "code": "a1.speak.order_food",
+  "name_es": "Pedir comida y bebida",
+  "area": "speaking",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.15
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a1.speak.describe_routine",
+  "name_es": "Describir la rutina",
+  "area": "speaking",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.15
+  },
+  "error_tags": [
+   "GRAM_SUBJECT_OMISSION"
+  ]
+ },
+ {
+  "code": "a1.speak.shopping",
+  "name_es": "Comprar y preguntar precios",
+  "area": "speaking",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.15
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a2.vocab.weather_seasons",
+  "name_es": "Clima y estaciones",
+  "area": "vocabulary",
+  "level": "A2",
+  "sublevel": "A2.1",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a2.vocab.transport",
+  "name_es": "Transporte y viajes",
+  "area": "vocabulary",
+  "level": "A2",
+  "sublevel": "A2.1",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a2.vocab.health_body",
+  "name_es": "Cuerpo y salud básica",
+  "area": "vocabulary",
+  "level": "A2",
+  "sublevel": "A2.1",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a2.vocab.free_time",
+  "name_es": "Pasatiempos y tiempo libre",
+  "area": "vocabulary",
+  "level": "A2",
+  "sublevel": "A2.1",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a2.vocab.directions",
+  "name_es": "Direcciones (turn left, go straight)",
+  "area": "vocabulary",
+  "level": "A2",
+  "sublevel": "A2.1",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a2.vocab.make_do",
+  "name_es": "Make y do",
+  "area": "vocabulary",
+  "level": "A2",
+  "sublevel": "A2.1",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": [
+   "VOC_CONFUSED_VERB"
+  ]
+ },
+ {
+  "code": "a2.grammar.past_be",
+  "name_es": "Was / were",
+  "area": "grammar",
+  "level": "A2",
+  "sublevel": "A2.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a2.grammar.past_simple_regular",
+  "name_es": "Pasado simple regular (-ed)",
+  "area": "grammar",
+  "level": "A2",
+  "sublevel": "A2.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": [
+   "GRAM_TENSE_CHOICE"
+  ]
+ },
+ {
+  "code": "a2.grammar.past_simple_irregular",
+  "name_es": "Pasado simple irregular (went, had)",
+  "area": "grammar",
+  "level": "A2",
+  "sublevel": "A2.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": [
+   "GRAM_TENSE_CHOICE"
+  ]
+ },
+ {
+  "code": "a2.grammar.did_questions",
+  "name_es": "Preguntas y negación con did",
+  "area": "grammar",
+  "level": "A2",
+  "sublevel": "A2.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": [
+   "GRAM_AUX_QUESTION_NEG"
+  ]
+ },
+ {
+  "code": "a2.grammar.present_continuous",
+  "name_es": "Presente continuo",
+  "area": "grammar",
+  "level": "A2",
+  "sublevel": "A2.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a2.grammar.simple_vs_continuous",
+  "name_es": "Presente simple contra continuo",
+  "area": "grammar",
+  "level": "A2",
+  "sublevel": "A2.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": [
+   "GRAM_TENSE_CHOICE"
+  ]
+ },
+ {
+  "code": "a2.grammar.comparatives",
+  "name_es": "Comparativos (bigger, more expensive)",
+  "area": "grammar",
+  "level": "A2",
+  "sublevel": "A2.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a2.grammar.much_many",
+  "name_es": "Much / many / a lot of",
+  "area": "grammar",
+  "level": "A2",
+  "sublevel": "A2.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a2.grammar.imperatives",
+  "name_es": "Imperativos e instrucciones",
+  "area": "grammar",
+  "level": "A2",
+  "sublevel": "A2.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a2.pron.ed_endings",
+  "name_es": "Terminación -ed (t, d, id)",
+  "area": "pronunciation",
+  "level": "A2",
+  "sublevel": "A2.1",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.25
+  },
+  "error_tags": [
+   "PRON_ED_ENDING"
+  ]
+ },
+ {
+  "code": "a2.pron.word_stress",
+  "name_es": "Acento de palabra",
+  "area": "pronunciation",
+  "level": "A2",
+  "sublevel": "A2.1",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.25
+  },
+  "error_tags": [
+   "PRON_STRESS_RHYTHM"
+  ]
+ },
+ {
+  "code": "a2.listen.directions",
+  "name_es": "Entender direcciones",
+  "area": "listening",
+  "level": "A2",
+  "sublevel": "A2.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.12,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a2.listen.past_story",
+  "name_es": "Entender un relato corto en pasado",
+  "area": "listening",
+  "level": "A2",
+  "sublevel": "A2.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.12,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a2.read.simple_story",
+  "name_es": "Leer una historia sencilla",
+  "area": "reading",
+  "level": "A2",
+  "sublevel": "A2.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.12,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a2.write.postcard",
+  "name_es": "Escribir una postal o correo sobre un viaje",
+  "area": "writing",
+  "level": "A2",
+  "sublevel": "A2.1",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.15
+  },
+  "error_tags": [
+   "GRAM_TENSE_CHOICE"
+  ]
+ },
+ {
+  "code": "a2.speak.past_weekend",
+  "name_es": "Contar lo que hizo el fin de semana",
+  "area": "speaking",
+  "level": "A2",
+  "sublevel": "A2.1",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.15
+  },
+  "error_tags": [
+   "GRAM_TENSE_CHOICE"
+  ]
+ },
+ {
+  "code": "a2.speak.ask_directions",
+  "name_es": "Pedir y dar direcciones",
+  "area": "speaking",
+  "level": "A2",
+  "sublevel": "A2.1",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.15
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a2.vocab.work_study",
+  "name_es": "Trabajo y estudios",
+  "area": "vocabulary",
+  "level": "A2",
+  "sublevel": "A2.2",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a2.vocab.feelings",
+  "name_es": "Emociones y estados",
+  "area": "vocabulary",
+  "level": "A2",
+  "sublevel": "A2.2",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": [
+   "VOC_FALSE_FRIEND"
+  ]
+ },
+ {
+  "code": "a2.vocab.false_friends_basic",
+  "name_es": "Falsos amigos básicos (actually, embarrassed)",
+  "area": "vocabulary",
+  "level": "A2",
+  "sublevel": "A2.2",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": [
+   "VOC_FALSE_FRIEND"
+  ]
+ },
+ {
+  "code": "a2.vocab.say_tell",
+  "name_es": "Say / tell / speak / talk",
+  "area": "vocabulary",
+  "level": "A2",
+  "sublevel": "A2.2",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": [
+   "VOC_CONFUSED_VERB"
+  ]
+ },
+ {
+  "code": "a2.vocab.phrasal_basic",
+  "name_es": "Verbos con partícula básicos (get up, turn on)",
+  "area": "vocabulary",
+  "level": "A2",
+  "sublevel": "A2.2",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a2.grammar.going_to",
+  "name_es": "Futuro con going to",
+  "area": "grammar",
+  "level": "A2",
+  "sublevel": "A2.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a2.grammar.will_future",
+  "name_es": "Futuro con will (decisiones, promesas)",
+  "area": "grammar",
+  "level": "A2",
+  "sublevel": "A2.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a2.grammar.present_continuous_future",
+  "name_es": "Presente continuo para planes",
+  "area": "grammar",
+  "level": "A2",
+  "sublevel": "A2.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a2.grammar.superlatives",
+  "name_es": "Superlativos (the biggest)",
+  "area": "grammar",
+  "level": "A2",
+  "sublevel": "A2.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": [
+   "GRAM_ARTICLE"
+  ]
+ },
+ {
+  "code": "a2.grammar.modals_obligation",
+  "name_es": "Have to / must / should",
+  "area": "grammar",
+  "level": "A2",
+  "sublevel": "A2.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a2.grammar.past_continuous",
+  "name_es": "Pasado continuo",
+  "area": "grammar",
+  "level": "A2",
+  "sublevel": "A2.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a2.grammar.adverbs_manner",
+  "name_es": "Adverbios de modo (quickly, well)",
+  "area": "grammar",
+  "level": "A2",
+  "sublevel": "A2.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a2.grammar.articles_general",
+  "name_es": "Sin artículo para hablar en general (Life is…)",
+  "area": "grammar",
+  "level": "A2",
+  "sublevel": "A2.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": [
+   "GRAM_ARTICLE"
+  ]
+ },
+ {
+  "code": "a2.grammar.want_to",
+  "name_es": "Want / need / would like + to",
+  "area": "grammar",
+  "level": "A2",
+  "sublevel": "A2.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": [
+   "GRAM_VERB_PATTERN"
+  ]
+ },
+ {
+  "code": "a2.pron.sentence_rhythm",
+  "name_es": "Ritmo de frase y palabras débiles",
+  "area": "pronunciation",
+  "level": "A2",
+  "sublevel": "A2.2",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.25
+  },
+  "error_tags": [
+   "PRON_STRESS_RHYTHM"
+  ]
+ },
+ {
+  "code": "a2.pron.sh_ch",
+  "name_es": "Sonidos sh y ch",
+  "area": "pronunciation",
+  "level": "A2",
+  "sublevel": "A2.2",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a2.listen.announcements",
+  "name_es": "Entender anuncios y avisos",
+  "area": "listening",
+  "level": "A2",
+  "sublevel": "A2.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.12,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a2.listen.phone_calls",
+  "name_es": "Entender llamadas sencillas",
+  "area": "listening",
+  "level": "A2",
+  "sublevel": "A2.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.12,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a2.read.emails_personal",
+  "name_es": "Leer correos personales",
+  "area": "reading",
+  "level": "A2",
+  "sublevel": "A2.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.12,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a2.read.instructions",
+  "name_es": "Leer instrucciones",
+  "area": "reading",
+  "level": "A2",
+  "sublevel": "A2.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.12,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a2.write.personal_email",
+  "name_es": "Escribir un correo personal",
+  "area": "writing",
+  "level": "A2",
+  "sublevel": "A2.2",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.15
+  },
+  "error_tags": [
+   "SPELL_ORTHOGRAPHY"
+  ]
+ },
+ {
+  "code": "a2.speak.plans",
+  "name_es": "Hablar de planes y del futuro",
+  "area": "speaking",
+  "level": "A2",
+  "sublevel": "A2.2",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.15
+  },
+  "error_tags": []
+ },
+ {
+  "code": "a2.speak.doctor",
+  "name_es": "Explicar un malestar al médico",
+  "area": "speaking",
+  "level": "A2",
+  "sublevel": "A2.2",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.15
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b1.vocab.travel_problems",
+  "name_es": "Problemas de viaje y alojamiento",
+  "area": "vocabulary",
+  "level": "B1",
+  "sublevel": "B1.1",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b1.vocab.money",
+  "name_es": "Dinero y compras",
+  "area": "vocabulary",
+  "level": "B1",
+  "sublevel": "B1.1",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": [
+   "VOC_CONFUSED_VERB"
+  ]
+ },
+ {
+  "code": "b1.vocab.borrow_lend",
+  "name_es": "Borrow / lend, rob / steal",
+  "area": "vocabulary",
+  "level": "B1",
+  "sublevel": "B1.1",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": [
+   "VOC_CONFUSED_VERB"
+  ]
+ },
+ {
+  "code": "b1.vocab.collocations_basic",
+  "name_es": "Colocaciones frecuentes (take a photo, have a shower)",
+  "area": "vocabulary",
+  "level": "B1",
+  "sublevel": "B1.1",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": [
+   "VOC_LITERAL_TRANSLATION"
+  ]
+ },
+ {
+  "code": "b1.vocab.phrasal_common",
+  "name_es": "Verbos con partícula frecuentes (look for, give up)",
+  "area": "vocabulary",
+  "level": "B1",
+  "sublevel": "B1.1",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b1.grammar.present_perfect",
+  "name_es": "Presente perfecto (experiencias)",
+  "area": "grammar",
+  "level": "B1",
+  "sublevel": "B1.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": [
+   "GRAM_TENSE_CHOICE"
+  ]
+ },
+ {
+  "code": "b1.grammar.perfect_vs_past",
+  "name_es": "Presente perfecto contra pasado simple",
+  "area": "grammar",
+  "level": "B1",
+  "sublevel": "B1.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": [
+   "GRAM_TENSE_CHOICE"
+  ]
+ },
+ {
+  "code": "b1.grammar.for_since",
+  "name_es": "For / since con presente perfecto",
+  "area": "grammar",
+  "level": "B1",
+  "sublevel": "B1.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": [
+   "GRAM_TENSE_CHOICE"
+  ]
+ },
+ {
+  "code": "b1.grammar.first_conditional",
+  "name_es": "Primer condicional",
+  "area": "grammar",
+  "level": "B1",
+  "sublevel": "B1.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b1.grammar.gerund_infinitive",
+  "name_es": "Gerundio o infinitivo (enjoy doing, decide to do)",
+  "area": "grammar",
+  "level": "B1",
+  "sublevel": "B1.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": [
+   "GRAM_VERB_PATTERN"
+  ]
+ },
+ {
+  "code": "b1.grammar.used_to",
+  "name_es": "Used to",
+  "area": "grammar",
+  "level": "B1",
+  "sublevel": "B1.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b1.grammar.relative_clauses",
+  "name_es": "Oraciones de relativo (who, which, that)",
+  "area": "grammar",
+  "level": "B1",
+  "sublevel": "B1.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b1.grammar.too_enough",
+  "name_es": "Too / enough",
+  "area": "grammar",
+  "level": "B1",
+  "sublevel": "B1.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": [
+   "GRAM_ADJ_ORDER"
+  ]
+ },
+ {
+  "code": "b1.pron.linking",
+  "name_es": "Enlace entre palabras",
+  "area": "pronunciation",
+  "level": "B1",
+  "sublevel": "B1.1",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.25
+  },
+  "error_tags": [
+   "PRON_STRESS_RHYTHM"
+  ]
+ },
+ {
+  "code": "b1.pron.schwa",
+  "name_es": "Vocal neutra (schwa)",
+  "area": "pronunciation",
+  "level": "B1",
+  "sublevel": "B1.1",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.25
+  },
+  "error_tags": [
+   "PRON_VOWEL_LENGTH"
+  ]
+ },
+ {
+  "code": "b1.listen.conversations",
+  "name_es": "Seguir conversaciones cotidianas",
+  "area": "listening",
+  "level": "B1",
+  "sublevel": "B1.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.12,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b1.listen.radio_simple",
+  "name_es": "Entender las ideas de un audio sencillo",
+  "area": "listening",
+  "level": "B1",
+  "sublevel": "B1.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.12,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b1.read.articles_simple",
+  "name_es": "Leer artículos sencillos",
+  "area": "reading",
+  "level": "B1",
+  "sublevel": "B1.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.12,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b1.write.experience",
+  "name_es": "Contar una experiencia por escrito",
+  "area": "writing",
+  "level": "B1",
+  "sublevel": "B1.1",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.15
+  },
+  "error_tags": [
+   "GRAM_TENSE_CHOICE"
+  ]
+ },
+ {
+  "code": "b1.speak.experiences",
+  "name_es": "Contar experiencias",
+  "area": "speaking",
+  "level": "B1",
+  "sublevel": "B1.1",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.15
+  },
+  "error_tags": [
+   "GRAM_TENSE_CHOICE"
+  ]
+ },
+ {
+  "code": "b1.speak.complain_solve",
+  "name_es": "Resolver un problema o queja",
+  "area": "speaking",
+  "level": "B1",
+  "sublevel": "B1.1",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.15
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b1.vocab.opinions",
+  "name_es": "Expresar opiniones y acuerdo",
+  "area": "vocabulary",
+  "level": "B1",
+  "sublevel": "B1.2",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b1.vocab.false_friends",
+  "name_es": "Falsos amigos frecuentes (assist, attend, library)",
+  "area": "vocabulary",
+  "level": "B1",
+  "sublevel": "B1.2",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": [
+   "VOC_FALSE_FRIEND"
+  ]
+ },
+ {
+  "code": "b1.vocab.word_formation",
+  "name_es": "Formación de palabras (-ful, -less, un-)",
+  "area": "vocabulary",
+  "level": "B1",
+  "sublevel": "B1.2",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": [
+   "SPELL_ORTHOGRAPHY"
+  ]
+ },
+ {
+  "code": "b1.vocab.technology",
+  "name_es": "Tecnología e internet",
+  "area": "vocabulary",
+  "level": "B1",
+  "sublevel": "B1.2",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b1.grammar.second_conditional",
+  "name_es": "Segundo condicional",
+  "area": "grammar",
+  "level": "B1",
+  "sublevel": "B1.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b1.grammar.passive_present_past",
+  "name_es": "Voz pasiva en presente y pasado",
+  "area": "grammar",
+  "level": "B1",
+  "sublevel": "B1.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b1.grammar.reported_statements",
+  "name_es": "Estilo indirecto (said that…)",
+  "area": "grammar",
+  "level": "B1",
+  "sublevel": "B1.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": [
+   "VOC_CONFUSED_VERB"
+  ]
+ },
+ {
+  "code": "b1.grammar.modals_deduction",
+  "name_es": "Must / might / can't para deducir",
+  "area": "grammar",
+  "level": "B1",
+  "sublevel": "B1.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b1.grammar.past_perfect",
+  "name_es": "Pasado perfecto",
+  "area": "grammar",
+  "level": "B1",
+  "sublevel": "B1.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": [
+   "GRAM_TENSE_CHOICE"
+  ]
+ },
+ {
+  "code": "b1.grammar.question_tags",
+  "name_es": "Question tags",
+  "area": "grammar",
+  "level": "B1",
+  "sublevel": "B1.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b1.grammar.prep_verbs",
+  "name_es": "Verbos con preposición (depend on, think about)",
+  "area": "grammar",
+  "level": "B1",
+  "sublevel": "B1.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": [
+   "GRAM_PREPOSITION",
+   "GRAM_VERB_PATTERN"
+  ]
+ },
+ {
+  "code": "b1.pron.intonation",
+  "name_es": "Entonación en preguntas",
+  "area": "pronunciation",
+  "level": "B1",
+  "sublevel": "B1.2",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.25
+  },
+  "error_tags": [
+   "PRON_STRESS_RHYTHM"
+  ]
+ },
+ {
+  "code": "b1.listen.opinions",
+  "name_es": "Entender opiniones en una conversación",
+  "area": "listening",
+  "level": "B1",
+  "sublevel": "B1.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.12,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b1.read.opinion_texts",
+  "name_es": "Leer textos de opinión",
+  "area": "reading",
+  "level": "B1",
+  "sublevel": "B1.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.12,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b1.write.opinion_paragraph",
+  "name_es": "Escribir un párrafo de opinión",
+  "area": "writing",
+  "level": "B1",
+  "sublevel": "B1.2",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.15
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b1.speak.give_opinion",
+  "name_es": "Dar y justificar una opinión",
+  "area": "speaking",
+  "level": "B1",
+  "sublevel": "B1.2",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.15
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b2.vocab.idioms_common",
+  "name_es": "Modismos frecuentes",
+  "area": "vocabulary",
+  "level": "B2",
+  "sublevel": "B2.1",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": [
+   "VOC_LITERAL_TRANSLATION"
+  ]
+ },
+ {
+  "code": "b2.vocab.phrasal_advanced",
+  "name_es": "Verbos con partícula de varios significados",
+  "area": "vocabulary",
+  "level": "B2",
+  "sublevel": "B2.1",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b2.vocab.linkers",
+  "name_es": "Conectores (however, although, therefore)",
+  "area": "vocabulary",
+  "level": "B2",
+  "sublevel": "B2.1",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b2.vocab.work_formal",
+  "name_es": "Vocabulario de trabajo formal",
+  "area": "vocabulary",
+  "level": "B2",
+  "sublevel": "B2.1",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b2.grammar.third_conditional",
+  "name_es": "Tercer condicional",
+  "area": "grammar",
+  "level": "B2",
+  "sublevel": "B2.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b2.grammar.perfect_continuous",
+  "name_es": "Presente perfecto continuo",
+  "area": "grammar",
+  "level": "B2",
+  "sublevel": "B2.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": [
+   "GRAM_TENSE_CHOICE"
+  ]
+ },
+ {
+  "code": "b2.grammar.passive_advanced",
+  "name_es": "Pasiva con modales y tiempos perfectos",
+  "area": "grammar",
+  "level": "B2",
+  "sublevel": "B2.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b2.grammar.wish",
+  "name_es": "Wish / if only",
+  "area": "grammar",
+  "level": "B2",
+  "sublevel": "B2.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b2.grammar.reported_questions",
+  "name_es": "Preguntas indirectas",
+  "area": "grammar",
+  "level": "B2",
+  "sublevel": "B2.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": [
+   "GRAM_AUX_QUESTION_NEG"
+  ]
+ },
+ {
+  "code": "b2.grammar.articles_advanced",
+  "name_es": "Artículos en casos difíciles",
+  "area": "grammar",
+  "level": "B2",
+  "sublevel": "B2.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": [
+   "GRAM_ARTICLE"
+  ]
+ },
+ {
+  "code": "b2.pron.connected_speech",
+  "name_es": "Habla conectada (gonna, wanna, elisión)",
+  "area": "pronunciation",
+  "level": "B2",
+  "sublevel": "B2.1",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b2.listen.natural_speed",
+  "name_es": "Entender conversación a velocidad natural",
+  "area": "listening",
+  "level": "B2",
+  "sublevel": "B2.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.12,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b2.listen.news",
+  "name_es": "Entender noticias",
+  "area": "listening",
+  "level": "B2",
+  "sublevel": "B2.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.12,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b2.read.news_articles",
+  "name_es": "Leer noticias y reportajes",
+  "area": "reading",
+  "level": "B2",
+  "sublevel": "B2.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.12,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b2.write.formal_email",
+  "name_es": "Escribir un correo formal",
+  "area": "writing",
+  "level": "B2",
+  "sublevel": "B2.1",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.15
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b2.speak.debate",
+  "name_es": "Argumentar en una discusión",
+  "area": "speaking",
+  "level": "B2",
+  "sublevel": "B2.1",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.15
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b2.vocab.nuance",
+  "name_es": "Matices de significado y registro",
+  "area": "vocabulary",
+  "level": "B2",
+  "sublevel": "B2.2",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b2.vocab.collocations_advanced",
+  "name_es": "Colocaciones avanzadas",
+  "area": "vocabulary",
+  "level": "B2",
+  "sublevel": "B2.2",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": [
+   "VOC_LITERAL_TRANSLATION"
+  ]
+ },
+ {
+  "code": "b2.grammar.mixed_conditionals",
+  "name_es": "Condicionales mixtos",
+  "area": "grammar",
+  "level": "B2",
+  "sublevel": "B2.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b2.grammar.modals_past",
+  "name_es": "Modales en pasado (should have, might have)",
+  "area": "grammar",
+  "level": "B2",
+  "sublevel": "B2.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b2.grammar.causative",
+  "name_es": "Causativo (have something done)",
+  "area": "grammar",
+  "level": "B2",
+  "sublevel": "B2.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b2.grammar.participle_clauses",
+  "name_es": "Cláusulas de participio",
+  "area": "grammar",
+  "level": "B2",
+  "sublevel": "B2.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b2.listen.series_films",
+  "name_es": "Entender series y películas",
+  "area": "listening",
+  "level": "B2",
+  "sublevel": "B2.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.12,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b2.read.long_texts",
+  "name_es": "Leer textos largos con detalle",
+  "area": "reading",
+  "level": "B2",
+  "sublevel": "B2.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.12,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b2.write.essay",
+  "name_es": "Escribir un ensayo argumentativo",
+  "area": "writing",
+  "level": "B2",
+  "sublevel": "B2.2",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.15
+  },
+  "error_tags": []
+ },
+ {
+  "code": "b2.speak.presentation",
+  "name_es": "Hacer una presentación corta",
+  "area": "speaking",
+  "level": "B2",
+  "sublevel": "B2.2",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.15
+  },
+  "error_tags": []
+ },
+ {
+  "code": "c1.vocab.academic",
+  "name_es": "Vocabulario académico y abstracto",
+  "area": "vocabulary",
+  "level": "C1",
+  "sublevel": "C1.1",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "c1.vocab.idioms_advanced",
+  "name_es": "Modismos y expresiones avanzadas",
+  "area": "vocabulary",
+  "level": "C1",
+  "sublevel": "C1.1",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": [
+   "VOC_LITERAL_TRANSLATION"
+  ]
+ },
+ {
+  "code": "c1.grammar.inversion",
+  "name_es": "Inversión (Never have I…, Rarely…)",
+  "area": "grammar",
+  "level": "C1",
+  "sublevel": "C1.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": []
+ },
+ {
+  "code": "c1.grammar.cleft_sentences",
+  "name_es": "Oraciones hendidas (What I need is…)",
+  "area": "grammar",
+  "level": "C1",
+  "sublevel": "C1.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": []
+ },
+ {
+  "code": "c1.grammar.advanced_modals",
+  "name_es": "Modales avanzados y matices de certeza",
+  "area": "grammar",
+  "level": "C1",
+  "sublevel": "C1.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": []
+ },
+ {
+  "code": "c1.listen.implicit_meaning",
+  "name_es": "Captar lo implícito y el tono",
+  "area": "listening",
+  "level": "C1",
+  "sublevel": "C1.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.12,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "c1.read.complex_texts",
+  "name_es": "Leer textos complejos y entender lo implícito",
+  "area": "reading",
+  "level": "C1",
+  "sublevel": "C1.1",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.12,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "c1.write.report",
+  "name_es": "Escribir informes y textos bien estructurados",
+  "area": "writing",
+  "level": "C1",
+  "sublevel": "C1.1",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.15
+  },
+  "error_tags": []
+ },
+ {
+  "code": "c1.speak.fluent_discussion",
+  "name_es": "Discutir con fluidez temas complejos",
+  "area": "speaking",
+  "level": "C1",
+  "sublevel": "C1.1",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.15
+  },
+  "error_tags": []
+ },
+ {
+  "code": "c1.vocab.register",
+  "name_es": "Registro formal e informal con precisión",
+  "area": "vocabulary",
+  "level": "C1",
+  "sublevel": "C1.2",
+  "bkt_params": {
+   "p_init": 0.25,
+   "p_transit": 0.2,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "c1.grammar.subjunctive_formal",
+  "name_es": "Subjuntivo y estructuras formales (It is essential that he be…)",
+  "area": "grammar",
+  "level": "C1",
+  "sublevel": "C1.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": []
+ },
+ {
+  "code": "c1.grammar.ellipsis_substitution",
+  "name_es": "Elipsis y sustitución",
+  "area": "grammar",
+  "level": "C1",
+  "sublevel": "C1.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.15,
+   "p_slip": 0.1,
+   "p_guess": 0.2
+  },
+  "error_tags": []
+ },
+ {
+  "code": "c1.listen.accents",
+  "name_es": "Entender distintos acentos",
+  "area": "listening",
+  "level": "C1",
+  "sublevel": "C1.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.12,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "c1.read.literary",
+  "name_es": "Leer textos literarios",
+  "area": "reading",
+  "level": "C1",
+  "sublevel": "C1.2",
+  "bkt_params": {
+   "p_init": 0.2,
+   "p_transit": 0.12,
+   "p_slip": 0.1,
+   "p_guess": 0.25
+  },
+  "error_tags": []
+ },
+ {
+  "code": "c1.write.persuasive",
+  "name_es": "Escribir textos persuasivos",
+  "area": "writing",
+  "level": "C1",
+  "sublevel": "C1.2",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.15
+  },
+  "error_tags": []
+ },
+ {
+  "code": "c1.speak.nuanced_argument",
+  "name_es": "Argumentar con matices",
+  "area": "speaking",
+  "level": "C1",
+  "sublevel": "C1.2",
+  "bkt_params": {
+   "p_init": 0.15,
+   "p_transit": 0.1,
+   "p_slip": 0.15,
+   "p_guess": 0.15
+  },
+  "error_tags": []
+ }
+]

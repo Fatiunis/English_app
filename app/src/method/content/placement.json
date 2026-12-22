@@ -1,0 +1,2467 @@
+[
+ {
+  "id": "pl-voc-a11-1",
+  "area": "vocabulary",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "difficulty": -2.85,
+  "prompt_es": "¿Cómo se dice \"hermano\" en inglés?",
+  "options": [
+   "father",
+   "sister",
+   "cousin",
+   "brother"
+  ],
+  "answer": 3,
+  "skills": [
+   "a1.vocab.family"
+  ]
+ },
+ {
+  "id": "pl-voc-a11-2",
+  "area": "vocabulary",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "difficulty": -2.7,
+  "prompt_es": "Elige la palabra que completa la frase.",
+  "text_en": "Good ___! See you tomorrow.",
+  "options": [
+   "name",
+   "hello",
+   "night",
+   "morning"
+  ],
+  "answer": 2,
+  "skills": [
+   "a1.vocab.greetings"
+  ]
+ },
+ {
+  "id": "pl-voc-a11-3",
+  "area": "vocabulary",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "difficulty": -2.55,
+  "prompt_es": "¿Qué número es \"fifteen\"?",
+  "options": [
+   "50",
+   "16",
+   "5",
+   "15"
+  ],
+  "answer": 3,
+  "skills": [
+   "a1.vocab.numbers_0_20"
+  ]
+ },
+ {
+  "id": "pl-voc-a12-1",
+  "area": "vocabulary",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "difficulty": -2.25,
+  "prompt_es": "Elige la palabra que completa la frase.",
+  "text_en": "I drink ___ in the morning.",
+  "options": [
+   "bread",
+   "chicken",
+   "coffee",
+   "rice"
+  ],
+  "answer": 2,
+  "skills": [
+   "a1.vocab.food_drink"
+  ]
+ },
+ {
+  "id": "pl-voc-a12-2",
+  "area": "vocabulary",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "difficulty": -2.1,
+  "prompt_es": "¿Dónde duermes?",
+  "options": [
+   "in the kitchen",
+   "in the bathroom",
+   "in the garden",
+   "in the bedroom"
+  ],
+  "answer": 3,
+  "skills": [
+   "a1.vocab.house"
+  ]
+ },
+ {
+  "id": "pl-voc-a12-3",
+  "area": "vocabulary",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "difficulty": -1.95,
+  "prompt_es": "Elige la palabra que completa la frase.",
+  "text_en": "It's cold. Put on your ___.",
+  "options": [
+   "shorts",
+   "T-shirt",
+   "sandals",
+   "jacket"
+  ],
+  "answer": 3,
+  "skills": [
+   "a1.vocab.clothes"
+  ]
+ },
+ {
+  "id": "pl-voc-a21-1",
+  "area": "vocabulary",
+  "level": "A2",
+  "sublevel": "A2.1",
+  "difficulty": -1.65,
+  "prompt_es": "Elige la palabra que completa la frase.",
+  "text_en": "Take an umbrella. It's going to ___.",
+  "options": [
+   "sunny",
+   "shine",
+   "rain",
+   "snowing"
+  ],
+  "answer": 2,
+  "skills": [
+   "a2.vocab.weather_seasons"
+  ]
+ },
+ {
+  "id": "pl-voc-a21-2",
+  "area": "vocabulary",
+  "level": "A2",
+  "sublevel": "A2.1",
+  "difficulty": -1.5,
+  "prompt_es": "Elige la palabra que completa la frase.",
+  "text_en": "Can you ___ me a favor?",
+  "options": [
+   "make",
+   "take",
+   "do",
+   "give"
+  ],
+  "answer": 2,
+  "skills": [
+   "a2.vocab.make_do"
+  ]
+ },
+ {
+  "id": "pl-voc-a21-3",
+  "area": "vocabulary",
+  "level": "A2",
+  "sublevel": "A2.1",
+  "difficulty": -1.35,
+  "prompt_es": "Elige la palabra que completa la frase.",
+  "text_en": "Go straight and ___ left at the bank.",
+  "options": [
+   "turn",
+   "go back",
+   "return",
+   "change"
+  ],
+  "answer": 0,
+  "skills": [
+   "a2.vocab.directions"
+  ]
+ },
+ {
+  "id": "pl-voc-a22-1",
+  "area": "vocabulary",
+  "level": "A2",
+  "sublevel": "A2.2",
+  "difficulty": -1.05,
+  "prompt_es": "¿Qué significa \"actually\"?",
+  "options": [
+   "activamente",
+   "a veces",
+   "en realidad",
+   "actualmente"
+  ],
+  "answer": 2,
+  "skills": [
+   "a2.vocab.false_friends_basic"
+  ]
+ },
+ {
+  "id": "pl-voc-a22-2",
+  "area": "vocabulary",
+  "level": "A2",
+  "sublevel": "A2.2",
+  "difficulty": -0.9,
+  "prompt_es": "Elige la palabra que completa la frase.",
+  "text_en": "Can you ___ me the time, please?",
+  "options": [
+   "speak",
+   "say",
+   "talk",
+   "tell"
+  ],
+  "answer": 3,
+  "skills": [
+   "a2.vocab.say_tell"
+  ]
+ },
+ {
+  "id": "pl-voc-a22-3",
+  "area": "vocabulary",
+  "level": "A2",
+  "sublevel": "A2.2",
+  "difficulty": -0.75,
+  "prompt_es": "Elige la palabra que completa la frase.",
+  "text_en": "I ___ up at 6 every day.",
+  "options": [
+   "make",
+   "go",
+   "stand",
+   "get"
+  ],
+  "answer": 3,
+  "skills": [
+   "a2.vocab.phrasal_basic"
+  ]
+ },
+ {
+  "id": "pl-voc-b11-1",
+  "area": "vocabulary",
+  "level": "B1",
+  "sublevel": "B1.1",
+  "difficulty": -0.45,
+  "prompt_es": "Elige la palabra que completa la frase.",
+  "text_en": "Can I ___ your pen? I'll give it back.",
+  "options": [
+   "owe",
+   "lend",
+   "borrow",
+   "rent"
+  ],
+  "answer": 2,
+  "skills": [
+   "b1.vocab.borrow_lend"
+  ]
+ },
+ {
+  "id": "pl-voc-b11-2",
+  "area": "vocabulary",
+  "level": "B1",
+  "sublevel": "B1.1",
+  "difficulty": -0.3,
+  "prompt_es": "Elige la palabra que completa la frase.",
+  "text_en": "Don't ___ up! You can do it.",
+  "options": [
+   "put",
+   "make",
+   "take",
+   "give"
+  ],
+  "answer": 3,
+  "skills": [
+   "b1.vocab.phrasal_common"
+  ]
+ },
+ {
+  "id": "pl-voc-b11-3",
+  "area": "vocabulary",
+  "level": "B1",
+  "sublevel": "B1.1",
+  "difficulty": -0.15,
+  "prompt_es": "Elige la palabra que completa la frase.",
+  "text_en": "Let's ___ a photo of the lake.",
+  "options": [
+   "take",
+   "do",
+   "get",
+   "make"
+  ],
+  "answer": 0,
+  "skills": [
+   "b1.vocab.collocations_basic"
+  ]
+ },
+ {
+  "id": "pl-voc-b12-1",
+  "area": "vocabulary",
+  "level": "B1",
+  "sublevel": "B1.2",
+  "difficulty": 0.15,
+  "prompt_es": "¿Qué significa \"I attended the meeting\"?",
+  "options": [
+   "Organicé la reunión.",
+   "Asistí a la reunión.",
+   "Esperé la reunión.",
+   "Atendí a la gente de la reunión."
+  ],
+  "answer": 1,
+  "skills": [
+   "b1.vocab.false_friends"
+  ]
+ },
+ {
+  "id": "pl-voc-b12-2",
+  "area": "vocabulary",
+  "level": "B1",
+  "sublevel": "B1.2",
+  "difficulty": 0.3,
+  "prompt_es": "Elige la palabra que completa la frase.",
+  "text_en": "The instructions were ___; I couldn't understand anything.",
+  "options": [
+   "useful",
+   "careless",
+   "careful",
+   "useless"
+  ],
+  "answer": 3,
+  "skills": [
+   "b1.vocab.word_formation"
+  ]
+ },
+ {
+  "id": "pl-voc-b12-3",
+  "area": "vocabulary",
+  "level": "B1",
+  "sublevel": "B1.2",
+  "difficulty": 0.45,
+  "prompt_es": "Elige la palabra que completa la frase.",
+  "text_en": "I ___ with you: it's a great idea.",
+  "options": [
+   "accept",
+   "according",
+   "agree",
+   "approve"
+  ],
+  "answer": 2,
+  "skills": [
+   "b1.vocab.opinions"
+  ]
+ },
+ {
+  "id": "pl-voc-b21-1",
+  "area": "vocabulary",
+  "level": "B2",
+  "sublevel": "B2.1",
+  "difficulty": 0.75,
+  "prompt_es": "Elige la palabra que completa la frase.",
+  "text_en": "The test was a piece of ___. I finished in ten minutes.",
+  "options": [
+   "candy",
+   "pie",
+   "bread",
+   "cake"
+  ],
+  "answer": 3,
+  "skills": [
+   "b2.vocab.idioms_common"
+  ]
+ },
+ {
+  "id": "pl-voc-b21-2",
+  "area": "vocabulary",
+  "level": "B2",
+  "sublevel": "B2.1",
+  "difficulty": 0.9,
+  "prompt_es": "Elige la palabra que completa la frase.",
+  "text_en": "It was raining. ___, we went for a walk.",
+  "options": [
+   "Nevertheless",
+   "Therefore",
+   "Because",
+   "Unless"
+  ],
+  "answer": 0,
+  "skills": [
+   "b2.vocab.linkers"
+  ]
+ },
+ {
+  "id": "pl-voc-b21-3",
+  "area": "vocabulary",
+  "level": "B2",
+  "sublevel": "B2.1",
+  "difficulty": 1.05,
+  "prompt_es": "Elige la palabra que completa la frase.",
+  "text_en": "The meeting was ___ off until next week.",
+  "options": [
+   "put",
+   "taken",
+   "turned",
+   "called"
+  ],
+  "answer": 0,
+  "skills": [
+   "b2.vocab.phrasal_advanced"
+  ]
+ },
+ {
+  "id": "pl-voc-b22-1",
+  "area": "vocabulary",
+  "level": "B2",
+  "sublevel": "B2.2",
+  "difficulty": 1.35,
+  "prompt_es": "Elige la palabra que completa la frase.",
+  "text_en": "She ___ a lot of attention to detail.",
+  "options": [
+   "pays",
+   "does",
+   "makes",
+   "gives"
+  ],
+  "answer": 0,
+  "skills": [
+   "b2.vocab.collocations_advanced"
+  ]
+ },
+ {
+  "id": "pl-voc-b22-2",
+  "area": "vocabulary",
+  "level": "B2",
+  "sublevel": "B2.2",
+  "difficulty": 1.5,
+  "prompt_es": "¿Qué palabra es la más formal para \"get\"?",
+  "options": [
+   "grab",
+   "catch",
+   "pick up",
+   "obtain"
+  ],
+  "answer": 3,
+  "skills": [
+   "b2.vocab.nuance"
+  ]
+ },
+ {
+  "id": "pl-voc-b22-3",
+  "area": "vocabulary",
+  "level": "B2",
+  "sublevel": "B2.2",
+  "difficulty": 1.65,
+  "prompt_es": "Elige la palabra que completa la frase.",
+  "text_en": "The new policy had a ___ impact on sales: they doubled.",
+  "options": [
+   "meaningless",
+   "sensible",
+   "significant",
+   "signified"
+  ],
+  "answer": 2,
+  "skills": [
+   "b2.vocab.nuance"
+  ]
+ },
+ {
+  "id": "pl-voc-c11-1",
+  "area": "vocabulary",
+  "level": "C1",
+  "sublevel": "C1.1",
+  "difficulty": 1.95,
+  "prompt_es": "Elige la palabra que completa la frase.",
+  "text_en": "His argument doesn't hold ___; the data contradicts it.",
+  "options": [
+   "ground",
+   "water",
+   "air",
+   "fire"
+  ],
+  "answer": 1,
+  "skills": [
+   "c1.vocab.idioms_advanced"
+  ]
+ },
+ {
+  "id": "pl-voc-c11-2",
+  "area": "vocabulary",
+  "level": "C1",
+  "sublevel": "C1.1",
+  "difficulty": 2.1,
+  "prompt_es": "Elige la palabra que completa la frase.",
+  "text_en": "The study's findings were ___ by later research.",
+  "options": [
+   "coerced",
+   "corrupted",
+   "corroborated",
+   "correlated"
+  ],
+  "answer": 2,
+  "skills": [
+   "c1.vocab.academic"
+  ]
+ },
+ {
+  "id": "pl-voc-c11-3",
+  "area": "vocabulary",
+  "level": "C1",
+  "sublevel": "C1.1",
+  "difficulty": 2.25,
+  "prompt_es": "Elige la palabra que completa la frase.",
+  "text_en": "We need to ___ the risks before we decide.",
+  "options": [
+   "set off",
+   "turn down",
+   "weigh in",
+   "weigh up"
+  ],
+  "answer": 3,
+  "skills": [
+   "c1.vocab.academic"
+  ]
+ },
+ {
+  "id": "pl-voc-c12-1",
+  "area": "vocabulary",
+  "level": "C1",
+  "sublevel": "C1.2",
+  "difficulty": 2.55,
+  "prompt_es": "¿Cuál es la forma más adecuada para una carta formal?",
+  "options": [
+   "Sorry, but…",
+   "Just so you know…",
+   "We regret to inform you that…",
+   "Bad news:"
+  ],
+  "answer": 2,
+  "skills": [
+   "c1.vocab.register"
+  ]
+ },
+ {
+  "id": "pl-voc-c12-2",
+  "area": "vocabulary",
+  "level": "C1",
+  "sublevel": "C1.2",
+  "difficulty": 2.7,
+  "prompt_es": "Elige la palabra que completa la frase.",
+  "text_en": "The minister's ___ remarks offended nobody but said nothing.",
+  "options": [
+   "candid",
+   "incisive",
+   "anodyne",
+   "vitriolic"
+  ],
+  "answer": 2,
+  "skills": [
+   "c1.vocab.register"
+  ]
+ },
+ {
+  "id": "pl-voc-c12-3",
+  "area": "vocabulary",
+  "level": "C1",
+  "sublevel": "C1.2",
+  "difficulty": 2.85,
+  "prompt_es": "Elige la palabra que completa la frase.",
+  "text_en": "She was ___ about her plans, refusing to give any details.",
+  "options": [
+   "reticent",
+   "reluctance",
+   "verbose",
+   "forthright"
+  ],
+  "answer": 0,
+  "skills": [
+   "c1.vocab.register"
+  ]
+ },
+ {
+  "id": "pl-gra-a11-1",
+  "area": "grammar",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "difficulty": -2.85,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "My name ___ Ana.",
+  "options": [
+   "are",
+   "is",
+   "be",
+   "am"
+  ],
+  "answer": 1,
+  "skills": [
+   "a1.grammar.be_present"
+  ]
+ },
+ {
+  "id": "pl-gra-a11-2",
+  "area": "grammar",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "difficulty": -2.7,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "___ from Guatemala.",
+  "options": [
+   "I'm",
+   "Is",
+   "I",
+   "Am"
+  ],
+  "answer": 0,
+  "skills": [
+   "a1.grammar.be_present",
+   "a1.grammar.subject_pronouns"
+  ]
+ },
+ {
+  "id": "pl-gra-a11-3",
+  "area": "grammar",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "difficulty": -2.55,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "This is my sister. ___ name is Laura.",
+  "options": [
+   "Her",
+   "His",
+   "She",
+   "Their"
+  ],
+  "answer": 0,
+  "skills": [
+   "a1.grammar.possessive_adj"
+  ]
+ },
+ {
+  "id": "pl-gra-a11-4",
+  "area": "grammar",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "difficulty": -2.62,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "She is ___ nurse.",
+  "options": [
+   "an",
+   "—",
+   "a",
+   "the"
+  ],
+  "answer": 2,
+  "skills": [
+   "a1.grammar.articles_a_an"
+  ]
+ },
+ {
+  "id": "pl-gra-a12-1",
+  "area": "grammar",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "difficulty": -2.25,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "She ___ in a hospital.",
+  "options": [
+   "work",
+   "working",
+   "works",
+   "is work"
+  ],
+  "answer": 2,
+  "skills": [
+   "a1.grammar.present_simple_3rd"
+  ]
+ },
+ {
+  "id": "pl-gra-a12-2",
+  "area": "grammar",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "difficulty": -2.1,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "___ you like pizza?",
+  "options": [
+   "Are",
+   "Does",
+   "Is",
+   "Do"
+  ],
+  "answer": 3,
+  "skills": [
+   "a1.grammar.do_does"
+  ]
+ },
+ {
+  "id": "pl-gra-a12-3",
+  "area": "grammar",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "difficulty": -1.95,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "The meeting is ___ Monday.",
+  "options": [
+   "in",
+   "on",
+   "at",
+   "the"
+  ],
+  "answer": 1,
+  "skills": [
+   "a1.grammar.prep_time"
+  ]
+ },
+ {
+  "id": "pl-gra-a12-4",
+  "area": "grammar",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "difficulty": -2.02,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "___ two banks on this street.",
+  "options": [
+   "There are",
+   "They are",
+   "There is",
+   "Is"
+  ],
+  "answer": 0,
+  "skills": [
+   "a1.grammar.there_is_are"
+  ]
+ },
+ {
+  "id": "pl-gra-a21-1",
+  "area": "grammar",
+  "level": "A2",
+  "sublevel": "A2.1",
+  "difficulty": -1.65,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "Yesterday I ___ to the supermarket.",
+  "options": [
+   "go",
+   "went",
+   "gone",
+   "goed"
+  ],
+  "answer": 1,
+  "skills": [
+   "a2.grammar.past_simple_irregular"
+  ]
+ },
+ {
+  "id": "pl-gra-a21-2",
+  "area": "grammar",
+  "level": "A2",
+  "sublevel": "A2.1",
+  "difficulty": -1.5,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "___ you see the game last night?",
+  "options": [
+   "Have",
+   "Do",
+   "Were",
+   "Did"
+  ],
+  "answer": 3,
+  "skills": [
+   "a2.grammar.did_questions"
+  ]
+ },
+ {
+  "id": "pl-gra-a21-3",
+  "area": "grammar",
+  "level": "A2",
+  "sublevel": "A2.1",
+  "difficulty": -1.35,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "Look! The children ___ in the park.",
+  "options": [
+   "playing",
+   "play",
+   "are playing",
+   "plays"
+  ],
+  "answer": 2,
+  "skills": [
+   "a2.grammar.present_continuous"
+  ]
+ },
+ {
+  "id": "pl-gra-a21-4",
+  "area": "grammar",
+  "level": "A2",
+  "sublevel": "A2.1",
+  "difficulty": -1.42,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "My car is ___ than yours.",
+  "options": [
+   "oldest",
+   "more old",
+   "older",
+   "the older"
+  ],
+  "answer": 2,
+  "skills": [
+   "a2.grammar.comparatives"
+  ]
+ },
+ {
+  "id": "pl-gra-a22-1",
+  "area": "grammar",
+  "level": "A2",
+  "sublevel": "A2.2",
+  "difficulty": -1.05,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "___ is hard sometimes.",
+  "options": [
+   "Lifes",
+   "The life",
+   "A life",
+   "Life"
+  ],
+  "answer": 3,
+  "skills": [
+   "a2.grammar.articles_general"
+  ]
+ },
+ {
+  "id": "pl-gra-a22-2",
+  "area": "grammar",
+  "level": "A2",
+  "sublevel": "A2.2",
+  "difficulty": -0.9,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "It's the ___ day of the year.",
+  "options": [
+   "more hot",
+   "hottest",
+   "most hot",
+   "hotter"
+  ],
+  "answer": 1,
+  "skills": [
+   "a2.grammar.superlatives"
+  ]
+ },
+ {
+  "id": "pl-gra-a22-3",
+  "area": "grammar",
+  "level": "A2",
+  "sublevel": "A2.2",
+  "difficulty": -0.75,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "I ___ visit my aunt next weekend. I bought the tickets.",
+  "options": [
+   "will to",
+   "am going to",
+   "go to",
+   "going"
+  ],
+  "answer": 1,
+  "skills": [
+   "a2.grammar.going_to"
+  ]
+ },
+ {
+  "id": "pl-gra-a22-4",
+  "area": "grammar",
+  "level": "A2",
+  "sublevel": "A2.2",
+  "difficulty": -0.82,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "When you called, I ___ dinner.",
+  "options": [
+   "am cooking",
+   "was cooking",
+   "cook",
+   "cooked"
+  ],
+  "answer": 1,
+  "skills": [
+   "a2.grammar.past_continuous"
+  ]
+ },
+ {
+  "id": "pl-gra-b11-1",
+  "area": "grammar",
+  "level": "B1",
+  "sublevel": "B1.1",
+  "difficulty": -0.45,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "I ___ here since 2015.",
+  "options": [
+   "lived",
+   "live",
+   "am living",
+   "have lived"
+  ],
+  "answer": 3,
+  "skills": [
+   "b1.grammar.for_since",
+   "b1.grammar.present_perfect"
+  ]
+ },
+ {
+  "id": "pl-gra-b11-2",
+  "area": "grammar",
+  "level": "B1",
+  "sublevel": "B1.1",
+  "difficulty": -0.3,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "Have you ever ___ sushi?",
+  "options": [
+   "ate",
+   "eat",
+   "eaten",
+   "eating"
+  ],
+  "answer": 2,
+  "skills": [
+   "b1.grammar.present_perfect"
+  ]
+ },
+ {
+  "id": "pl-gra-b11-3",
+  "area": "grammar",
+  "level": "B1",
+  "sublevel": "B1.1",
+  "difficulty": -0.15,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "I enjoy ___ in the morning.",
+  "options": [
+   "to running",
+   "running",
+   "to run",
+   "run"
+  ],
+  "answer": 1,
+  "skills": [
+   "b1.grammar.gerund_infinitive"
+  ]
+ },
+ {
+  "id": "pl-gra-b11-4",
+  "area": "grammar",
+  "level": "B1",
+  "sublevel": "B1.1",
+  "difficulty": -0.22,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "If it ___ tomorrow, we'll stay home.",
+  "options": [
+   "will rain",
+   "rained",
+   "would rain",
+   "rains"
+  ],
+  "answer": 3,
+  "skills": [
+   "b1.grammar.first_conditional"
+  ]
+ },
+ {
+  "id": "pl-gra-b12-1",
+  "area": "grammar",
+  "level": "B1",
+  "sublevel": "B1.2",
+  "difficulty": 0.15,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "If I ___ more money, I would travel more.",
+  "options": [
+   "would have",
+   "have",
+   "will have",
+   "had"
+  ],
+  "answer": 3,
+  "skills": [
+   "b1.grammar.second_conditional"
+  ]
+ },
+ {
+  "id": "pl-gra-b12-2",
+  "area": "grammar",
+  "level": "B1",
+  "sublevel": "B1.2",
+  "difficulty": 0.3,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "This bridge ___ in 1950.",
+  "options": [
+   "built",
+   "is built",
+   "was build",
+   "was built"
+  ],
+  "answer": 3,
+  "skills": [
+   "b1.grammar.passive_present_past"
+  ]
+ },
+ {
+  "id": "pl-gra-b12-3",
+  "area": "grammar",
+  "level": "B1",
+  "sublevel": "B1.2",
+  "difficulty": 0.45,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "She said that she ___ tired.",
+  "options": [
+   "was",
+   "were",
+   "be",
+   "is being"
+  ],
+  "answer": 0,
+  "skills": [
+   "b1.grammar.reported_statements"
+  ]
+ },
+ {
+  "id": "pl-gra-b12-4",
+  "area": "grammar",
+  "level": "B1",
+  "sublevel": "B1.2",
+  "difficulty": 0.38,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "It depends ___ the weather.",
+  "options": [
+   "on",
+   "from",
+   "in",
+   "of"
+  ],
+  "answer": 0,
+  "skills": [
+   "b1.grammar.prep_verbs"
+  ]
+ },
+ {
+  "id": "pl-gra-b21-1",
+  "area": "grammar",
+  "level": "B2",
+  "sublevel": "B2.1",
+  "difficulty": 0.75,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "If I had known, I ___ you.",
+  "options": [
+   "will tell",
+   "would have told",
+   "had told",
+   "would tell"
+  ],
+  "answer": 1,
+  "skills": [
+   "b2.grammar.third_conditional"
+  ]
+ },
+ {
+  "id": "pl-gra-b21-2",
+  "area": "grammar",
+  "level": "B2",
+  "sublevel": "B2.1",
+  "difficulty": 0.9,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "I ___ for two hours and I'm exhausted.",
+  "options": [
+   "have been running",
+   "was run",
+   "run",
+   "am running"
+  ],
+  "answer": 0,
+  "skills": [
+   "b2.grammar.perfect_continuous"
+  ]
+ },
+ {
+  "id": "pl-gra-b21-3",
+  "area": "grammar",
+  "level": "B2",
+  "sublevel": "B2.1",
+  "difficulty": 1.05,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "I wish I ___ speak Japanese.",
+  "options": [
+   "could",
+   "can",
+   "will",
+   "would can"
+  ],
+  "answer": 0,
+  "skills": [
+   "b2.grammar.wish"
+  ]
+ },
+ {
+  "id": "pl-gra-b21-4",
+  "area": "grammar",
+  "level": "B2",
+  "sublevel": "B2.1",
+  "difficulty": 0.98,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "Can you tell me where ___?",
+  "options": [
+   "is the station",
+   "the station does",
+   "does the station",
+   "the station is"
+  ],
+  "answer": 3,
+  "skills": [
+   "b2.grammar.reported_questions"
+  ]
+ },
+ {
+  "id": "pl-gra-b22-1",
+  "area": "grammar",
+  "level": "B2",
+  "sublevel": "B2.2",
+  "difficulty": 1.35,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "You ___ told me earlier! Now it's too late.",
+  "options": [
+   "must",
+   "had to",
+   "should",
+   "should have"
+  ],
+  "answer": 3,
+  "skills": [
+   "b2.grammar.modals_past"
+  ]
+ },
+ {
+  "id": "pl-gra-b22-2",
+  "area": "grammar",
+  "level": "B2",
+  "sublevel": "B2.2",
+  "difficulty": 1.5,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "I'm going to have my hair ___ tomorrow.",
+  "options": [
+   "cuts",
+   "cut",
+   "to cut",
+   "cutting"
+  ],
+  "answer": 1,
+  "skills": [
+   "b2.grammar.causative"
+  ]
+ },
+ {
+  "id": "pl-gra-b22-3",
+  "area": "grammar",
+  "level": "B2",
+  "sublevel": "B2.2",
+  "difficulty": 1.65,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "If I had studied medicine, I ___ a doctor now.",
+  "options": [
+   "would have been",
+   "will be",
+   "had been",
+   "would be"
+  ],
+  "answer": 3,
+  "skills": [
+   "b2.grammar.mixed_conditionals"
+  ]
+ },
+ {
+  "id": "pl-gra-b22-4",
+  "area": "grammar",
+  "level": "B2",
+  "sublevel": "B2.2",
+  "difficulty": 1.58,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "___ by the noise, she couldn't sleep.",
+  "options": [
+   "Disturb",
+   "To disturb",
+   "Disturbed",
+   "Disturbing"
+  ],
+  "answer": 2,
+  "skills": [
+   "b2.grammar.participle_clauses"
+  ]
+ },
+ {
+  "id": "pl-gra-c11-1",
+  "area": "grammar",
+  "level": "C1",
+  "sublevel": "C1.1",
+  "difficulty": 1.95,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "Never ___ such a beautiful view.",
+  "options": [
+   "I have seen",
+   "seen I have",
+   "have I seen",
+   "I saw"
+  ],
+  "answer": 2,
+  "skills": [
+   "c1.grammar.inversion"
+  ]
+ },
+ {
+  "id": "pl-gra-c11-2",
+  "area": "grammar",
+  "level": "C1",
+  "sublevel": "C1.1",
+  "difficulty": 2.1,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "___ I need is a long holiday.",
+  "options": [
+   "What",
+   "That",
+   "It",
+   "Which"
+  ],
+  "answer": 0,
+  "skills": [
+   "c1.grammar.cleft_sentences"
+  ]
+ },
+ {
+  "id": "pl-gra-c11-3",
+  "area": "grammar",
+  "level": "C1",
+  "sublevel": "C1.1",
+  "difficulty": 2.25,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "Not only ___ late, but he also forgot the documents.",
+  "options": [
+   "he did arrive",
+   "did he arrive",
+   "arrived he",
+   "he arrived"
+  ],
+  "answer": 1,
+  "skills": [
+   "c1.grammar.inversion"
+  ]
+ },
+ {
+  "id": "pl-gra-c11-4",
+  "area": "grammar",
+  "level": "C1",
+  "sublevel": "C1.1",
+  "difficulty": 2.18,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "He ___ have left already; his coat is still here.",
+  "options": [
+   "shouldn't",
+   "mustn't",
+   "can't",
+   "needn't"
+  ],
+  "answer": 2,
+  "skills": [
+   "c1.grammar.advanced_modals"
+  ]
+ },
+ {
+  "id": "pl-gra-c12-1",
+  "area": "grammar",
+  "level": "C1",
+  "sublevel": "C1.2",
+  "difficulty": 2.55,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "It is essential that every employee ___ the training.",
+  "options": [
+   "completes",
+   "will complete",
+   "complete",
+   "completed"
+  ],
+  "answer": 2,
+  "skills": [
+   "c1.grammar.subjunctive_formal"
+  ]
+ },
+ {
+  "id": "pl-gra-c12-2",
+  "area": "grammar",
+  "level": "C1",
+  "sublevel": "C1.2",
+  "difficulty": 2.7,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "\"Are you coming?\" \"I hope ___.\"",
+  "options": [
+   "yes",
+   "it",
+   "that",
+   "so"
+  ],
+  "answer": 3,
+  "skills": [
+   "c1.grammar.ellipsis_substitution"
+  ]
+ },
+ {
+  "id": "pl-gra-c12-3",
+  "area": "grammar",
+  "level": "C1",
+  "sublevel": "C1.2",
+  "difficulty": 2.85,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "Had she ___ the truth, she would have acted differently.",
+  "options": [
+   "known",
+   "been knowing",
+   "knew",
+   "know"
+  ],
+  "answer": 0,
+  "skills": [
+   "c1.grammar.subjunctive_formal"
+  ]
+ },
+ {
+  "id": "pl-gra-c12-4",
+  "area": "grammar",
+  "level": "C1",
+  "sublevel": "C1.2",
+  "difficulty": 2.78,
+  "prompt_es": "Elige la opción correcta.",
+  "text_en": "She plays the piano better than her brother ___.",
+  "options": [
+   "plays it",
+   "does",
+   "is",
+   "do"
+  ],
+  "answer": 1,
+  "skills": [
+   "c1.grammar.ellipsis_substitution"
+  ]
+ },
+ {
+  "id": "pl-rea-a11-1",
+  "area": "reading",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "difficulty": -2.85,
+  "prompt_es": "Lee el letrero. ¿Qué no se puede hacer?",
+  "text_en": "NO PARKING",
+  "options": [
+   "fumar",
+   "entrar",
+   "comer",
+   "estacionarse"
+  ],
+  "answer": 3,
+  "skills": [
+   "a1.read.signs_forms"
+  ]
+ },
+ {
+  "id": "pl-rea-a11-2",
+  "area": "reading",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "difficulty": -2.7,
+  "prompt_es": "Lee. ¿De dónde es Ana?",
+  "text_en": "Hi! I'm Ana. I'm 29 and I'm from Guatemala. I'm a nurse.",
+  "options": [
+   "de México",
+   "no lo dice",
+   "de Guatemala",
+   "de Houston"
+  ],
+  "answer": 2,
+  "skills": [
+   "a1.read.signs_forms"
+  ]
+ },
+ {
+  "id": "pl-rea-a11-3",
+  "area": "reading",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "difficulty": -2.55,
+  "prompt_es": "Lee. ¿Qué trabajo tiene Leo?",
+  "text_en": "This is Leo. He is my brother. He is a cook in a restaurant.",
+  "options": [
+   "enfermero",
+   "doctor",
+   "cocinero",
+   "mesero"
+  ],
+  "answer": 2,
+  "skills": [
+   "a1.read.signs_forms"
+  ]
+ },
+ {
+  "id": "pl-rea-a12-1",
+  "area": "reading",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "difficulty": -2.25,
+  "prompt_es": "Lee el mensaje. ¿A qué hora es la cena?",
+  "text_en": "Hi Sam! Dinner at my place on Friday at 7:30. Bring a drink! – Helen",
+  "options": [
+   "a las 3:30 del viernes",
+   "a las 7:30 del viernes",
+   "no lo dice",
+   "a las 7:30 del sábado"
+  ],
+  "answer": 1,
+  "skills": [
+   "a1.read.short_messages"
+  ]
+ },
+ {
+  "id": "pl-rea-a12-2",
+  "area": "reading",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "difficulty": -2.1,
+  "prompt_es": "Lee el menú. ¿Cuánto cuestan dos cafés?",
+  "text_en": "MENU – Coffee $2 – Tea $1.50 – Sandwich $5",
+  "options": [
+   "$5",
+   "$4",
+   "$2",
+   "$3"
+  ],
+  "answer": 1,
+  "skills": [
+   "a1.read.menus_ads"
+  ]
+ },
+ {
+  "id": "pl-rea-a12-3",
+  "area": "reading",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "difficulty": -1.95,
+  "prompt_es": "Lee. ¿Qué hace Kim los domingos?",
+  "text_en": "Kim works from Monday to Friday. On Saturdays she goes shopping. On Sundays she visits her mother.",
+  "options": [
+   "va de compras",
+   "descansa en casa",
+   "trabaja",
+   "visita a su mamá"
+  ],
+  "answer": 3,
+  "skills": [
+   "a1.read.short_messages"
+  ]
+ },
+ {
+  "id": "pl-rea-a21-1",
+  "area": "reading",
+  "level": "A2",
+  "sublevel": "A2.1",
+  "difficulty": -1.65,
+  "prompt_es": "Read. Why was Ana late?",
+  "text_en": "Last Monday Ana missed the bus, so she walked to the hospital. She arrived 20 minutes late.",
+  "options": [
+   "She was sick.",
+   "She woke up late.",
+   "Her car broke down.",
+   "She missed the bus."
+  ],
+  "answer": 3,
+  "skills": [
+   "a2.read.simple_story"
+  ]
+ },
+ {
+  "id": "pl-rea-a21-2",
+  "area": "reading",
+  "level": "A2",
+  "sublevel": "A2.1",
+  "difficulty": -1.5,
+  "prompt_es": "Read. What did they do on Saturday?",
+  "text_en": "On Saturday we drove to the beach. It was sunny, so we swam all afternoon. In the evening we ate fish at a small restaurant.",
+  "options": [
+   "They went fishing.",
+   "They stayed at home.",
+   "They cooked fish.",
+   "They went swimming."
+  ],
+  "answer": 3,
+  "skills": [
+   "a2.read.simple_story"
+  ]
+ },
+ {
+  "id": "pl-rea-a21-3",
+  "area": "reading",
+  "level": "A2",
+  "sublevel": "A2.1",
+  "difficulty": -1.35,
+  "prompt_es": "Read. Where is the pharmacy?",
+  "text_en": "The pharmacy is on Main Street, next to the bank and opposite the post office.",
+  "options": [
+   "next to the bank",
+   "next to the post office",
+   "opposite the bank",
+   "behind the bank"
+  ],
+  "answer": 0,
+  "skills": [
+   "a2.read.simple_story"
+  ]
+ },
+ {
+  "id": "pl-rea-a22-1",
+  "area": "reading",
+  "level": "A2",
+  "sublevel": "A2.2",
+  "difficulty": -1.05,
+  "prompt_es": "Read the email. What does Sam want?",
+  "text_en": "Hi Ana, I'm moving to a new apartment on Saturday. Could you help me carry some boxes in the morning? I'll buy lunch! Sam",
+  "options": [
+   "to borrow some boxes",
+   "help with moving",
+   "to visit her apartment",
+   "to have lunch on Saturday"
+  ],
+  "answer": 1,
+  "skills": [
+   "a2.read.emails_personal"
+  ]
+ },
+ {
+  "id": "pl-rea-a22-2",
+  "area": "reading",
+  "level": "A2",
+  "sublevel": "A2.2",
+  "difficulty": -0.9,
+  "prompt_es": "Read the instructions. What should you do first?",
+  "text_en": "To start the machine, first close the door. Then choose the program and press START.",
+  "options": [
+   "choose the program",
+   "close the door",
+   "open the door",
+   "press START"
+  ],
+  "answer": 1,
+  "skills": [
+   "a2.read.instructions"
+  ]
+ },
+ {
+  "id": "pl-rea-a22-3",
+  "area": "reading",
+  "level": "A2",
+  "sublevel": "A2.2",
+  "difficulty": -0.75,
+  "prompt_es": "Read. How does Helen feel?",
+  "text_en": "Helen didn't get the job. She worked hard for the interview, so she is very disappointed.",
+  "options": [
+   "disappointed",
+   "embarrassed",
+   "excited",
+   "relaxed"
+  ],
+  "answer": 0,
+  "skills": [
+   "a2.read.emails_personal"
+  ]
+ },
+ {
+  "id": "pl-rea-b11-1",
+  "area": "reading",
+  "level": "B1",
+  "sublevel": "B1.1",
+  "difficulty": -0.45,
+  "prompt_es": "Read. What is the main idea?",
+  "text_en": "More people in the city are cycling to work. It is cheaper than driving, it is good for their health and, in rush hour, it is often faster.",
+  "options": [
+   "Cycling to work is becoming popular.",
+   "Cycling is dangerous in the city.",
+   "Driving is cheaper than cycling.",
+   "Rush hour is getting worse."
+  ],
+  "answer": 0,
+  "skills": [
+   "b1.read.articles_simple"
+  ]
+ },
+ {
+  "id": "pl-rea-b11-2",
+  "area": "reading",
+  "level": "B1",
+  "sublevel": "B1.1",
+  "difficulty": -0.3,
+  "prompt_es": "Read. What problem did the guest have?",
+  "text_en": "Dear Manager, my room was clean, but the air conditioning didn't work and it was too hot to sleep. I'd like a partial refund.",
+  "options": [
+   "The room was too cold.",
+   "He couldn't get a refund.",
+   "The air conditioning was broken.",
+   "The room was dirty."
+  ],
+  "answer": 2,
+  "skills": [
+   "b1.read.articles_simple"
+  ]
+ },
+ {
+  "id": "pl-rea-b11-3",
+  "area": "reading",
+  "level": "B1",
+  "sublevel": "B1.1",
+  "difficulty": -0.15,
+  "prompt_es": "Read. Which statement is true?",
+  "text_en": "Maria has worked at the bank for ten years. Before that, she was a teacher for three years.",
+  "options": [
+   "She still works as a teacher.",
+   "She worked at the bank for three years.",
+   "She was a teacher before working at the bank.",
+   "She has been a teacher for ten years."
+  ],
+  "answer": 2,
+  "skills": [
+   "b1.read.articles_simple"
+  ]
+ },
+ {
+  "id": "pl-rea-b12-1",
+  "area": "reading",
+  "level": "B1",
+  "sublevel": "B1.2",
+  "difficulty": 0.15,
+  "prompt_es": "Read. What is the writer's opinion?",
+  "text_en": "Some people say homework is a waste of time. I don't completely agree: a little homework helps students practice, but too much causes stress.",
+  "options": [
+   "Homework is a waste of time.",
+   "Homework never causes stress.",
+   "A small amount of homework is useful.",
+   "Students need more homework."
+  ],
+  "answer": 2,
+  "skills": [
+   "b1.read.opinion_texts"
+  ]
+ },
+ {
+  "id": "pl-rea-b12-2",
+  "area": "reading",
+  "level": "B1",
+  "sublevel": "B1.2",
+  "difficulty": 0.3,
+  "prompt_es": "Read. Why did the company change its policy?",
+  "text_en": "After customers complained about long waiting times, the company hired more staff and now answers calls within five minutes.",
+  "options": [
+   "Staff wanted more holidays.",
+   "Customers were unhappy with waiting times.",
+   "Calls were too short.",
+   "The company had too many workers."
+  ],
+  "answer": 1,
+  "skills": [
+   "b1.read.opinion_texts"
+  ]
+ },
+ {
+  "id": "pl-rea-b12-3",
+  "area": "reading",
+  "level": "B1",
+  "sublevel": "B1.2",
+  "difficulty": 0.45,
+  "prompt_es": "Read. What does \"it\" refer to?",
+  "text_en": "I bought a new phone last month, but it stopped working after a week.",
+  "options": [
+   "the month",
+   "the shop",
+   "the week",
+   "the phone"
+  ],
+  "answer": 3,
+  "skills": [
+   "b1.read.opinion_texts"
+  ]
+ },
+ {
+  "id": "pl-rea-b21-1",
+  "area": "reading",
+  "level": "B2",
+  "sublevel": "B2.1",
+  "difficulty": 0.75,
+  "prompt_es": "Read. What can be inferred?",
+  "text_en": "Although the new metro line was expected to open in March, engineers have found problems with the tunnels, and officials now refuse to give a new date.",
+  "options": [
+   "Officials announced a new date.",
+   "The tunnels are now safe.",
+   "The opening will probably be delayed.",
+   "The line opened in March."
+  ],
+  "answer": 2,
+  "skills": [
+   "b2.read.news_articles"
+  ]
+ },
+ {
+  "id": "pl-rea-b21-2",
+  "area": "reading",
+  "level": "B2",
+  "sublevel": "B2.1",
+  "difficulty": 0.9,
+  "prompt_es": "Read. What is the purpose of the text?",
+  "text_en": "Join us this Saturday to plant 500 trees in Riverside Park. No experience needed – just bring gloves and water!",
+  "options": [
+   "to report news",
+   "to invite volunteers",
+   "to complain about the park",
+   "to sell trees"
+  ],
+  "answer": 1,
+  "skills": [
+   "b2.read.news_articles"
+  ]
+ },
+ {
+  "id": "pl-rea-b21-3",
+  "area": "reading",
+  "level": "B2",
+  "sublevel": "B2.1",
+  "difficulty": 1.05,
+  "prompt_es": "Read. What is the author's attitude?",
+  "text_en": "The government claims the new tax will help families. Yet, as the figures show, it is low-income households that will pay the most.",
+  "options": [
+   "grateful",
+   "critical",
+   "neutral",
+   "enthusiastic"
+  ],
+  "answer": 1,
+  "skills": [
+   "b2.read.news_articles"
+  ]
+ },
+ {
+  "id": "pl-rea-b22-1",
+  "area": "reading",
+  "level": "B2",
+  "sublevel": "B2.2",
+  "difficulty": 1.35,
+  "prompt_es": "Read. What does the writer suggest?",
+  "text_en": "Remote work clearly saves commuting time. However, companies that ignore its effect on team relationships may find that collaboration suffers in the long run.",
+  "options": [
+   "Collaboration always improves with remote work.",
+   "Commuting is good for teams.",
+   "Remote work should be banned.",
+   "Companies should consider the social effects of remote work."
+  ],
+  "answer": 3,
+  "skills": [
+   "b2.read.long_texts"
+  ]
+ },
+ {
+  "id": "pl-rea-b22-2",
+  "area": "reading",
+  "level": "B2",
+  "sublevel": "B2.2",
+  "difficulty": 1.5,
+  "prompt_es": "Read. \"Scarcely\" in this text means…",
+  "text_en": "Scarcely anyone attended the lecture, so it was cancelled halfway through.",
+  "options": [
+   "everyone",
+   "many people",
+   "almost no one",
+   "only experts"
+  ],
+  "answer": 2,
+  "skills": [
+   "b2.read.long_texts"
+  ]
+ },
+ {
+  "id": "pl-rea-b22-3",
+  "area": "reading",
+  "level": "B2",
+  "sublevel": "B2.2",
+  "difficulty": 1.65,
+  "prompt_es": "Read. Which statement best summarizes the text?",
+  "text_en": "While tourism brings jobs to the island, residents complain of rising rents and crowded beaches. Local authorities are now debating a limit on visitor numbers.",
+  "options": [
+   "Tourism has both benefits and costs for the island.",
+   "Residents want more tourists.",
+   "A visitor limit has already been approved.",
+   "Tourism has destroyed the island's economy."
+  ],
+  "answer": 0,
+  "skills": [
+   "b2.read.long_texts"
+  ]
+ },
+ {
+  "id": "pl-rea-c11-1",
+  "area": "reading",
+  "level": "C1",
+  "sublevel": "C1.1",
+  "difficulty": 1.95,
+  "prompt_es": "Read. What is implied about the author?",
+  "text_en": "I had been warned that the job would be demanding. What nobody had mentioned was that \"demanding\" meant being on call every weekend.",
+  "options": [
+   "The author felt misled about the job.",
+   "The job turned out to be easy.",
+   "Nobody warned the author.",
+   "The author enjoys working weekends."
+  ],
+  "answer": 0,
+  "skills": [
+   "c1.read.complex_texts"
+  ]
+ },
+ {
+  "id": "pl-rea-c11-2",
+  "area": "reading",
+  "level": "C1",
+  "sublevel": "C1.1",
+  "difficulty": 2.1,
+  "prompt_es": "Read. What is the tone?",
+  "text_en": "Oh, wonderful – another meeting that could have been an email.",
+  "options": [
+   "enthusiastic",
+   "sarcastic",
+   "sincere",
+   "apologetic"
+  ],
+  "answer": 1,
+  "skills": [
+   "c1.read.complex_texts"
+  ]
+ },
+ {
+  "id": "pl-rea-c11-3",
+  "area": "reading",
+  "level": "C1",
+  "sublevel": "C1.1",
+  "difficulty": 2.25,
+  "prompt_es": "Read. What does the writer argue?",
+  "text_en": "It is tempting to blame technology for our shrinking attention spans, but this overlooks the economic incentives that reward content designed to be consumed quickly.",
+  "options": [
+   "Attention spans are not shrinking.",
+   "Quick content is always harmful.",
+   "Technology alone is to blame.",
+   "Economic incentives play a key role in the problem."
+  ],
+  "answer": 3,
+  "skills": [
+   "c1.read.complex_texts"
+  ]
+ },
+ {
+  "id": "pl-rea-c12-1",
+  "area": "reading",
+  "level": "C1",
+  "sublevel": "C1.2",
+  "difficulty": 2.55,
+  "prompt_es": "Read. What is the effect of the final sentence?",
+  "text_en": "The house stood exactly as she had left it twenty years before: the same chipped cups, the same clock on the wall. Only the clock had stopped.",
+  "options": [
+   "It shows that the house was sold.",
+   "It describes a new clock.",
+   "It means she forgot the clock.",
+   "It suggests that time has stood still."
+  ],
+  "answer": 3,
+  "skills": [
+   "c1.read.literary"
+  ]
+ },
+ {
+  "id": "pl-rea-c12-2",
+  "area": "reading",
+  "level": "C1",
+  "sublevel": "C1.2",
+  "difficulty": 2.7,
+  "prompt_es": "Read. What does the writer concede?",
+  "text_en": "Admittedly, the reform has reduced waiting lists. It does not follow, however, that patients receive better care.",
+  "options": [
+   "that patients are satisfied",
+   "that care has improved",
+   "that waiting lists are shorter",
+   "that the reform failed"
+  ],
+  "answer": 2,
+  "skills": [
+   "c1.read.literary"
+  ]
+ },
+ {
+  "id": "pl-rea-c12-3",
+  "area": "reading",
+  "level": "C1",
+  "sublevel": "C1.2",
+  "difficulty": 2.85,
+  "prompt_es": "Read. \"To pay lip service to\" an idea means…",
+  "text_en": "The company pays lip service to sustainability while expanding its use of plastic.",
+  "options": [
+   "to invest money in it",
+   "to criticize it publicly",
+   "to fully commit to it",
+   "to support it in words but not in actions"
+  ],
+  "answer": 3,
+  "skills": [
+   "c1.read.literary"
+  ]
+ },
+ {
+  "id": "pl-lis-a11-1",
+  "area": "listening",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "difficulty": -2.85,
+  "prompt_es": "Escucha. ¿Cuántos años tiene ella?",
+  "say_en": "Hello, my name is Kim. I'm twenty-four years old.",
+  "options": [
+   "42",
+   "14",
+   "24",
+   "34"
+  ],
+  "answer": 2,
+  "skills": [
+   "a1.listen.personal_info"
+  ]
+ },
+ {
+  "id": "pl-lis-a11-2",
+  "area": "listening",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "difficulty": -2.7,
+  "prompt_es": "Escucha. ¿Cómo se escribe su apellido?",
+  "say_en": "My last name is Brooks. B-R-O-O-K-S.",
+  "options": [
+   "Bruks",
+   "Brooks",
+   "Brooke",
+   "Brocks"
+  ],
+  "answer": 1,
+  "skills": [
+   "a1.listen.numbers_spelling"
+  ]
+ },
+ {
+  "id": "pl-lis-a11-3",
+  "area": "listening",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "difficulty": -2.55,
+  "prompt_es": "Escucha. ¿De dónde es él?",
+  "say_en": "Hi, I'm Sam. I'm from Canada.",
+  "options": [
+   "de Estados Unidos",
+   "de Canadá",
+   "de Australia",
+   "de Inglaterra"
+  ],
+  "answer": 1,
+  "skills": [
+   "a1.listen.personal_info"
+  ]
+ },
+ {
+  "id": "pl-lis-a12-1",
+  "area": "listening",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "difficulty": -2.25,
+  "prompt_es": "Escucha. ¿Cuánto cuesta?",
+  "say_en": "That's twelve dollars and fifty cents, please.",
+  "options": [
+   "$12.15",
+   "$12.50",
+   "$2.50",
+   "$20.50"
+  ],
+  "answer": 1,
+  "skills": [
+   "a1.listen.prices_times"
+  ]
+ },
+ {
+  "id": "pl-lis-a12-2",
+  "area": "listening",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "difficulty": -2.1,
+  "prompt_es": "Escucha. ¿A qué hora se levanta?",
+  "say_en": "I get up at a quarter past six every day.",
+  "options": [
+   "6:45",
+   "6:30",
+   "5:45",
+   "6:15"
+  ],
+  "answer": 3,
+  "skills": [
+   "a1.listen.routines"
+  ]
+ },
+ {
+  "id": "pl-lis-a12-3",
+  "area": "listening",
+  "level": "A1",
+  "sublevel": "A1.2",
+  "difficulty": -1.95,
+  "prompt_es": "Escucha. ¿Qué hace los sábados?",
+  "say_en": "On Saturdays I play soccer with my friends in the park.",
+  "options": [
+   "visita a sus amigos en casa",
+   "juega fútbol",
+   "va al parque a correr",
+   "trabaja"
+  ],
+  "answer": 1,
+  "skills": [
+   "a1.listen.routines"
+  ]
+ },
+ {
+  "id": "pl-lis-a21-1",
+  "area": "listening",
+  "level": "A2",
+  "sublevel": "A2.1",
+  "difficulty": -1.65,
+  "prompt_es": "Escucha. ¿Dónde está el banco?",
+  "say_en": "Go straight on, take the second street on the right, and the bank is on your left.",
+  "options": [
+   "straight on, at the end",
+   "first street on the left",
+   "second street on the right, then on the left",
+   "second street on the left, then on the right"
+  ],
+  "answer": 2,
+  "skills": [
+   "a2.listen.directions"
+  ]
+ },
+ {
+  "id": "pl-lis-a21-2",
+  "area": "listening",
+  "level": "A2",
+  "sublevel": "A2.1",
+  "difficulty": -1.5,
+  "prompt_es": "Escucha. ¿Qué pasó ayer?",
+  "say_en": "Yesterday I lost my keys, so I couldn't get into my house for two hours.",
+  "options": [
+   "olvidó su teléfono",
+   "perdió sus llaves",
+   "perdió su casa",
+   "llegó dos horas tarde al trabajo"
+  ],
+  "answer": 1,
+  "skills": [
+   "a2.listen.past_story"
+  ]
+ },
+ {
+  "id": "pl-lis-a21-3",
+  "area": "listening",
+  "level": "A2",
+  "sublevel": "A2.1",
+  "difficulty": -1.35,
+  "prompt_es": "Escucha. ¿Cómo estaba el clima?",
+  "say_en": "It was cloudy in the morning, but in the afternoon it got really hot.",
+  "options": [
+   "caluroso y después nublado",
+   "soleado todo el día",
+   "lluvioso y frío",
+   "nublado y después caluroso"
+  ],
+  "answer": 3,
+  "skills": [
+   "a2.listen.past_story"
+  ]
+ },
+ {
+  "id": "pl-lis-a22-1",
+  "area": "listening",
+  "level": "A2",
+  "sublevel": "A2.2",
+  "difficulty": -1.05,
+  "prompt_es": "Listen. Which platform does the train leave from?",
+  "say_en": "The train to Boston will now depart from platform nine, not platform five.",
+  "options": [
+   "5",
+   "15",
+   "9",
+   "19"
+  ],
+  "answer": 2,
+  "skills": [
+   "a2.listen.announcements"
+  ]
+ },
+ {
+  "id": "pl-lis-a22-2",
+  "area": "listening",
+  "level": "A2",
+  "sublevel": "A2.2",
+  "difficulty": -0.9,
+  "prompt_es": "Listen. Why is she calling?",
+  "say_en": "Hi, this is Helen. I'm calling to change my appointment from Tuesday to Thursday.",
+  "options": [
+   "to ask about Tuesday",
+   "to cancel an appointment",
+   "to change an appointment",
+   "to make a new appointment"
+  ],
+  "answer": 2,
+  "skills": [
+   "a2.listen.phone_calls"
+  ]
+ },
+ {
+  "id": "pl-lis-a22-3",
+  "area": "listening",
+  "level": "A2",
+  "sublevel": "A2.2",
+  "difficulty": -0.75,
+  "prompt_es": "Listen. What will he do tonight?",
+  "say_en": "I'm too tired to go out. I think I'll stay in and watch a movie tonight.",
+  "options": [
+   "stay home and watch a movie",
+   "sleep early",
+   "go out with friends",
+   "go to the cinema"
+  ],
+  "answer": 0,
+  "skills": [
+   "a2.listen.phone_calls"
+  ]
+ },
+ {
+  "id": "pl-lis-b11-1",
+  "area": "listening",
+  "level": "B1",
+  "sublevel": "B1.1",
+  "difficulty": -0.45,
+  "prompt_es": "Listen. What does the woman suggest?",
+  "say_en": "Woman: Why don't we take the bus? Parking downtown is so expensive. Man: Good idea.",
+  "options": [
+   "parking downtown",
+   "taking the bus",
+   "driving",
+   "walking"
+  ],
+  "answer": 1,
+  "skills": [
+   "b1.listen.conversations"
+  ]
+ },
+ {
+  "id": "pl-lis-b11-2",
+  "area": "listening",
+  "level": "B1",
+  "sublevel": "B1.1",
+  "difficulty": -0.3,
+  "prompt_es": "Listen. Has he been to Mexico?",
+  "say_en": "I've never been to Mexico, but my sister has been there three times.",
+  "options": [
+   "Yes, three times.",
+   "Yes, with his sister.",
+   "He is going next year.",
+   "No, but his sister has."
+  ],
+  "answer": 3,
+  "skills": [
+   "b1.listen.conversations"
+  ]
+ },
+ {
+  "id": "pl-lis-b11-3",
+  "area": "listening",
+  "level": "B1",
+  "sublevel": "B1.1",
+  "difficulty": -0.15,
+  "prompt_es": "Listen. What is the main point?",
+  "say_en": "Experts say that sleeping less than six hours a night can affect your memory and your mood.",
+  "options": [
+   "Experts sleep very little.",
+   "Memory improves with age.",
+   "People should sleep six hours.",
+   "Lack of sleep affects memory and mood."
+  ],
+  "answer": 3,
+  "skills": [
+   "b1.listen.radio_simple"
+  ]
+ },
+ {
+  "id": "pl-lis-b12-1",
+  "area": "listening",
+  "level": "B1",
+  "sublevel": "B1.2",
+  "difficulty": 0.15,
+  "prompt_es": "Listen. What is the man's opinion?",
+  "say_en": "I see why people like living in the city, but personally I'd rather have a garden and some peace and quiet.",
+  "options": [
+   "He loves city life.",
+   "He has a garden in the city.",
+   "He prefers a quieter place.",
+   "He doesn't like gardens."
+  ],
+  "answer": 2,
+  "skills": [
+   "b1.listen.opinions"
+  ]
+ },
+ {
+  "id": "pl-lis-b12-2",
+  "area": "listening",
+  "level": "B1",
+  "sublevel": "B1.2",
+  "difficulty": 0.3,
+  "prompt_es": "Listen. Why was the flight cancelled?",
+  "say_en": "We regret to announce that flight 207 has been cancelled due to a technical problem with the aircraft.",
+  "options": [
+   "too few passengers",
+   "a technical problem",
+   "bad weather",
+   "a strike"
+  ],
+  "answer": 1,
+  "skills": [
+   "b1.listen.opinions"
+  ]
+ },
+ {
+  "id": "pl-lis-b12-3",
+  "area": "listening",
+  "level": "B1",
+  "sublevel": "B1.2",
+  "difficulty": 0.45,
+  "prompt_es": "Listen. What does she mean?",
+  "say_en": "I wouldn't say the film was bad, exactly. It just wasn't what I expected.",
+  "options": [
+   "She loved the film.",
+   "She didn't watch the film.",
+   "The film surprised her, not in a good way.",
+   "She thinks the film was terrible."
+  ],
+  "answer": 2,
+  "skills": [
+   "b1.listen.opinions"
+  ]
+ },
+ {
+  "id": "pl-lis-b21-1",
+  "area": "listening",
+  "level": "B2",
+  "sublevel": "B2.1",
+  "difficulty": 0.75,
+  "prompt_es": "Listen. What is the speaker's main concern?",
+  "say_en": "The plan sounds great on paper, but I'm worried we haven't thought about how we're going to pay for it.",
+  "options": [
+   "who wrote the plan",
+   "the timing of the plan",
+   "the design of the plan",
+   "the cost of the plan"
+  ],
+  "answer": 3,
+  "skills": [
+   "b2.listen.natural_speed"
+  ]
+ },
+ {
+  "id": "pl-lis-b21-2",
+  "area": "listening",
+  "level": "B2",
+  "sublevel": "B2.1",
+  "difficulty": 0.9,
+  "prompt_es": "Listen. What happened according to the news?",
+  "say_en": "Heavy rain overnight caused flooding in several neighborhoods, and authorities have advised residents to avoid unnecessary travel.",
+  "options": [
+   "Authorities caused the flooding.",
+   "Residents must leave their homes.",
+   "Flooding has affected several areas.",
+   "The rain has stopped all travel."
+  ],
+  "answer": 2,
+  "skills": [
+   "b2.listen.news"
+  ]
+ },
+ {
+  "id": "pl-lis-b21-3",
+  "area": "listening",
+  "level": "B2",
+  "sublevel": "B2.1",
+  "difficulty": 1.05,
+  "prompt_es": "Listen. What will they probably do?",
+  "say_en": "A: We're gonna miss the start of the show. B: Let's just grab a taxi, then.",
+  "options": [
+   "walk faster",
+   "take a taxi",
+   "go home",
+   "miss the show"
+  ],
+  "answer": 1,
+  "skills": [
+   "b2.listen.natural_speed"
+  ]
+ },
+ {
+  "id": "pl-lis-b22-1",
+  "area": "listening",
+  "level": "B2",
+  "sublevel": "B2.2",
+  "difficulty": 1.35,
+  "prompt_es": "Listen. How does the woman feel?",
+  "say_en": "Honestly, after all the effort I put into that project, to see someone else take the credit… I don't even know what to say.",
+  "options": [
+   "resentful",
+   "amused",
+   "indifferent",
+   "grateful"
+  ],
+  "answer": 0,
+  "skills": [
+   "b2.listen.series_films"
+  ]
+ },
+ {
+  "id": "pl-lis-b22-2",
+  "area": "listening",
+  "level": "B2",
+  "sublevel": "B2.2",
+  "difficulty": 1.5,
+  "prompt_es": "Listen. What does he imply?",
+  "say_en": "Sure, the new manager is very… organized. Everything has to be done her way, down to the font in our emails.",
+  "options": [
+   "The manager is disorganized.",
+   "The manager is too controlling.",
+   "He admires the new manager.",
+   "The emails look better now."
+  ],
+  "answer": 1,
+  "skills": [
+   "b2.listen.series_films"
+  ]
+ },
+ {
+  "id": "pl-lis-b22-3",
+  "area": "listening",
+  "level": "B2",
+  "sublevel": "B2.2",
+  "difficulty": 1.65,
+  "prompt_es": "Listen. What is the speaker doing?",
+  "say_en": "I take your point about the costs, but I'd argue that the long-term savings more than make up for them.",
+  "options": [
+   "agreeing completely",
+   "apologizing",
+   "disagreeing politely",
+   "changing the subject"
+  ],
+  "answer": 2,
+  "skills": [
+   "b2.listen.series_films"
+  ]
+ },
+ {
+  "id": "pl-lis-c11-1",
+  "area": "listening",
+  "level": "C1",
+  "sublevel": "C1.1",
+  "difficulty": 1.95,
+  "prompt_es": "Listen. What is implied?",
+  "say_en": "Well, it's certainly an ambitious proposal. I'd just want to see the numbers before I commit to anything.",
+  "options": [
+   "The speaker has seen the numbers.",
+   "The speaker fully supports it.",
+   "The speaker has doubts.",
+   "The speaker rejects it completely."
+  ],
+  "answer": 2,
+  "skills": [
+   "c1.listen.implicit_meaning"
+  ]
+ },
+ {
+  "id": "pl-lis-c11-2",
+  "area": "listening",
+  "level": "C1",
+  "sublevel": "C1.1",
+  "difficulty": 2.1,
+  "prompt_es": "Listen. What is the speaker's attitude?",
+  "say_en": "Of course the train was late. It's only been late every single day this month.",
+  "options": [
+   "pleased",
+   "worried",
+   "irritated and ironic",
+   "surprised"
+  ],
+  "answer": 2,
+  "skills": [
+   "c1.listen.implicit_meaning"
+  ]
+ },
+ {
+  "id": "pl-lis-c11-3",
+  "area": "listening",
+  "level": "C1",
+  "sublevel": "C1.1",
+  "difficulty": 2.25,
+  "prompt_es": "Listen. What does the speaker conclude?",
+  "say_en": "The evidence is mixed at best, so it would be premature to change the policy on the basis of a single study.",
+  "options": [
+   "There is no evidence at all.",
+   "It is too early to change the policy.",
+   "The policy must change now.",
+   "The study proves the policy works."
+  ],
+  "answer": 1,
+  "skills": [
+   "c1.listen.implicit_meaning"
+  ]
+ },
+ {
+  "id": "pl-lis-c12-1",
+  "area": "listening",
+  "level": "C1",
+  "sublevel": "C1.2",
+  "difficulty": 2.55,
+  "prompt_es": "Listen. What does the speaker mean?",
+  "say_en": "Let's not throw the baby out with the bathwater: the system has flaws, but much of it works well.",
+  "options": [
+   "Ignore the problems.",
+   "The system has no flaws.",
+   "Keep the good parts while fixing the problems.",
+   "Replace the whole system."
+  ],
+  "answer": 2,
+  "skills": [
+   "c1.listen.accents"
+  ]
+ },
+ {
+  "id": "pl-lis-c12-2",
+  "area": "listening",
+  "level": "C1",
+  "sublevel": "C1.2",
+  "difficulty": 2.7,
+  "prompt_es": "Listen. Why does the speaker hesitate?",
+  "say_en": "I mean, I could take the job… it's just that moving the whole family across the country isn't something you decide over coffee.",
+  "options": [
+   "The decision affects the whole family.",
+   "He has already refused the job.",
+   "He doesn't like coffee.",
+   "The job pays too little."
+  ],
+  "answer": 0,
+  "skills": [
+   "c1.listen.accents"
+  ]
+ },
+ {
+  "id": "pl-lis-c12-3",
+  "area": "listening",
+  "level": "C1",
+  "sublevel": "C1.2",
+  "difficulty": 2.85,
+  "prompt_es": "Listen. What is the speaker doing?",
+  "say_en": "Far be it from me to tell you how to run your business, but you might want to reconsider that price.",
+  "options": [
+   "asking for a discount",
+   "praising the price",
+   "refusing to help",
+   "giving advice tactfully"
+  ],
+  "answer": 3,
+  "skills": [
+   "c1.listen.accents"
+  ]
+ }
+]
