@@ -1,0 +1,164 @@
+{
+ "rubric": {
+  "scale_es": "Cada criterio se califica de 0 a 4. 0 = no lo logra, 1 = A1, 2 = A2, 3 = B1, 4 = B2 o más para la tarea de ese nivel.",
+  "criteria": [
+   {
+    "code": "task",
+    "name_es": "Cumple la tarea",
+    "applies_to": [
+     "writing",
+     "speaking"
+    ]
+   },
+   {
+    "code": "grammar",
+    "name_es": "Gramática",
+    "applies_to": [
+     "writing",
+     "speaking"
+    ]
+   },
+   {
+    "code": "vocabulary",
+    "name_es": "Vocabulario",
+    "applies_to": [
+     "writing",
+     "speaking"
+    ]
+   },
+   {
+    "code": "coherence",
+    "name_es": "Coherencia y fluidez",
+    "applies_to": [
+     "writing",
+     "speaking"
+    ]
+   },
+   {
+    "code": "pronunciation",
+    "name_es": "Pronunciación",
+    "applies_to": [
+     "speaking",
+     "read_aloud"
+    ]
+   }
+  ],
+  "rules_es": [
+   "La IA devuelve un JSON {task, grammar, vocabulary, coherence, pronunciation?, errors:[{tag, span, correction}]} usando solo etiquetas de errors.json.",
+   "El alumno hace la tarea de su nivel estimado (resultado de opción múltiple). Si saca 3 o más de promedio, se le ofrece la del nivel siguiente.",
+   "En la versión 1 estas tareas no cambian el nivel; sus errores alimentan error_log y el área más débil.",
+   "read_aloud se califica por sonido con el servicio de pronunciación; los sonidos con peor puntaje se marcan como débiles (th, vocales largas/cortas, b/v, e inicial)."
+  ]
+ },
+ "tasks": [
+  {
+   "id": "wr-a1",
+   "kind": "writing",
+   "level": "A1",
+   "prompt_es": "Escribe 3 o 4 frases sobre ti: tu nombre, de dónde eres, tu trabajo y tu familia.",
+   "min_words": 20
+  },
+  {
+   "id": "wr-a2",
+   "kind": "writing",
+   "level": "A2",
+   "prompt_es": "Escribe un mensaje a un amigo contando qué hiciste el fin de semana pasado (40 a 60 palabras).",
+   "min_words": 40
+  },
+  {
+   "id": "wr-b1",
+   "kind": "writing",
+   "level": "B1",
+   "prompt_es": "¿Es mejor vivir en la ciudad o en el campo? Da tu opinión con dos razones (80 a 100 palabras).",
+   "min_words": 80
+  },
+  {
+   "id": "wr-b2",
+   "kind": "writing",
+   "level": "B2",
+   "prompt_es": "Escribe un correo formal a una empresa quejándote de un producto defectuoso y pidiendo una solución (120 a 150 palabras).",
+   "min_words": 120
+  },
+  {
+   "id": "wr-c1",
+   "kind": "writing",
+   "level": "C1",
+   "prompt_es": "\"La tecnología nos hace más productivos, pero menos felices.\" Discute esta afirmación (150 a 200 palabras).",
+   "min_words": 150
+  },
+  {
+   "id": "sp-a1",
+   "kind": "speaking",
+   "level": "A1",
+   "prompt_es": "Responde en voz alta a las preguntas del tutor.",
+   "text_en": [
+    "What's your name?",
+    "Where are you from?",
+    "What do you do?"
+   ],
+   "max_seconds": 60
+  },
+  {
+   "id": "sp-a2",
+   "kind": "speaking",
+   "level": "A2",
+   "prompt_es": "Responde en voz alta a las preguntas del tutor.",
+   "text_en": [
+    "What did you do last weekend?",
+    "What do you usually do after work?"
+   ],
+   "max_seconds": 90
+  },
+  {
+   "id": "sp-b1",
+   "kind": "speaking",
+   "level": "B1",
+   "prompt_es": "Responde en voz alta a las preguntas del tutor.",
+   "text_en": [
+    "Tell me about a trip you really enjoyed.",
+    "What are your plans for next year?"
+   ],
+   "max_seconds": 120
+  },
+  {
+   "id": "sp-b2",
+   "kind": "speaking",
+   "level": "B2",
+   "prompt_es": "Responde en voz alta a las preguntas del tutor.",
+   "text_en": [
+    "Do you think people work too much nowadays? Why?",
+    "How has technology changed the way families communicate?"
+   ],
+   "max_seconds": 120
+  },
+  {
+   "id": "sp-c1",
+   "kind": "speaking",
+   "level": "C1",
+   "prompt_es": "Responde en voz alta a las preguntas del tutor.",
+   "text_en": [
+    "Some say governments should limit social media for teenagers. What's your view?",
+    "What would you change about the education system in your country?"
+   ],
+   "max_seconds": 150
+  },
+  {
+   "id": "ra-1",
+   "kind": "read_aloud",
+   "level": "A1",
+   "prompt_es": "Lee en voz alta esta frase.",
+   "text_en": [
+    "I think this is a very good street."
+   ]
+  },
+  {
+   "id": "ra-2",
+   "kind": "read_aloud",
+   "level": "A2",
+   "prompt_es": "Lee en voz alta esta frase.",
+   "text_en": [
+    "She walked to school and watched the ship leave."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,243 @@
+[
+ {
+  "tag": "PRON_VOWEL_LENGTH",
+  "area": "pronunciation",
+  "name_es": "Vocales largas y cortas iguales",
+  "example": "ship / sheep suenan igual",
+  "skills": [
+   "a1.pron.vowel_length",
+   "b1.pron.schwa"
+  ]
+ },
+ {
+  "tag": "PRON_B_V",
+  "area": "pronunciation",
+  "name_es": "B y V iguales",
+  "example": "very suena berry",
+  "skills": [
+   "a1.pron.b_v"
+  ]
+ },
+ {
+  "tag": "PRON_TH",
+  "area": "pronunciation",
+  "name_es": "Th como t o d",
+  "example": "think suena tink",
+  "skills": [
+   "a1.pron.th"
+  ]
+ },
+ {
+  "tag": "PRON_EPENTHETIC_E",
+  "area": "pronunciation",
+  "name_es": "E antes de s inicial",
+  "example": "estudent, espeak",
+  "skills": [
+   "a1.pron.s_clusters"
+  ]
+ },
+ {
+  "tag": "PRON_STRESS_RHYTHM",
+  "area": "pronunciation",
+  "name_es": "Acento o ritmo plano",
+  "example": "acento en la sílaba equivocada",
+  "skills": [
+   "a1.pron.word_stress_numbers",
+   "a1.pron.question_intonation",
+   "a2.pron.word_stress",
+   "a2.pron.sentence_rhythm",
+   "b1.pron.linking",
+   "b1.pron.intonation"
+  ]
+ },
+ {
+  "tag": "PRON_ED_ENDING",
+  "area": "pronunciation",
+  "name_es": "-ed pronunciado siempre como \"ed\"",
+  "example": "walk-ed",
+  "skills": [
+   "a2.pron.ed_endings"
+  ]
+ },
+ {
+  "tag": "GRAM_SUBJECT_OMISSION",
+  "area": "grammar",
+  "name_es": "Falta el sujeto",
+  "example": "Is raining",
+  "skills": [
+   "a1.grammar.be_present",
+   "a1.grammar.subject_pronouns",
+   "a1.grammar.have_has",
+   "a1.speak.introduce_self",
+   "a1.grammar.present_simple",
+   "a1.grammar.there_is_are",
+   "a1.speak.describe_routine"
+  ]
+ },
+ {
+  "tag": "GRAM_ADJ_ORDER",
+  "area": "grammar",
+  "name_es": "Adjetivo después del sustantivo",
+  "example": "a car red",
+  "skills": [
+   "a1.vocab.adjectives_basic",
+   "a1.grammar.adj_order_basic",
+   "b1.grammar.too_enough"
+  ]
+ },
+ {
+  "tag": "GRAM_AUX_QUESTION_NEG",
+  "area": "grammar",
+  "name_es": "Pregunta o negación sin auxiliar",
+  "example": "You like pizza? / I no like",
+  "skills": [
+   "a1.grammar.be_questions",
+   "a1.grammar.wh_basic",
+   "a1.speak.ask_personal",
+   "a1.grammar.do_does",
+   "a2.grammar.did_questions",
+   "b2.grammar.reported_questions"
+  ]
+ },
+ {
+  "tag": "GRAM_ARTICLE",
+  "area": "grammar",
+  "name_es": "Artículo de más o de menos",
+  "example": "The life is hard",
+  "skills": [
+   "a1.grammar.articles_a_an",
+   "a1.grammar.countable_some_any",
+   "a2.grammar.superlatives",
+   "a2.grammar.articles_general",
+   "b2.grammar.articles_advanced"
+  ]
+ },
+ {
+  "tag": "GRAM_PREPOSITION",
+  "area": "grammar",
+  "name_es": "Preposición equivocada",
+  "example": "in Monday, at the morning",
+  "skills": [
+   "a1.vocab.time_clock",
+   "a1.grammar.prep_time",
+   "a1.grammar.prep_place",
+   "b1.grammar.prep_verbs"
+  ]
+ },
+ {
+  "tag": "GRAM_PRONOUN_GENDER",
+  "area": "grammar",
+  "name_es": "He/she o his/her confundidos",
+  "example": "My mother, his name is…",
+  "skills": [
+   "a1.grammar.subject_pronouns",
+   "a1.grammar.possessive_adj",
+   "a1.grammar.object_pronouns"
+  ]
+ },
+ {
+  "tag": "GRAM_TENSE_CHOICE",
+  "area": "grammar",
+  "name_es": "Tiempo verbal mal elegido",
+  "example": "I live here since 2010",
+  "skills": [
+   "a2.grammar.past_simple_regular",
+   "a2.grammar.past_simple_irregular",
+   "a2.grammar.simple_vs_continuous",
+   "a2.write.postcard",
+   "a2.speak.past_weekend",
+   "b1.grammar.present_perfect",
+   "b1.grammar.perfect_vs_past",
+   "b1.grammar.for_since",
+   "b1.write.experience",
+   "b1.speak.experiences",
+   "b1.grammar.past_perfect",
+   "b2.grammar.perfect_continuous"
+  ]
+ },
+ {
+  "tag": "GRAM_VERB_PATTERN",
+  "area": "grammar",
+  "name_es": "Infinitivo, gerundio o patrón verbal equivocado",
+  "example": "I'm thinking in to go",
+  "skills": [
+   "a1.grammar.like_ing",
+   "a2.grammar.want_to",
+   "b1.grammar.gerund_infinitive",
+   "b1.grammar.prep_verbs"
+  ]
+ },
+ {
+  "tag": "GRAM_OTHER",
+  "area": "grammar",
+  "name_es": "Otro error gramatical",
+  "example": "",
+  "skills": []
+ },
+ {
+  "tag": "VOC_FALSE_FRIEND",
+  "area": "vocabulary",
+  "name_es": "Falso amigo",
+  "example": "actually = en realidad",
+  "skills": [
+   "a2.vocab.feelings",
+   "a2.vocab.false_friends_basic",
+   "b1.vocab.false_friends"
+  ]
+ },
+ {
+  "tag": "VOC_CONFUSED_VERB",
+  "area": "vocabulary",
+  "name_es": "Verbos confundidos",
+  "example": "make/do, say/tell, borrow/lend",
+  "skills": [
+   "a2.vocab.make_do",
+   "a2.vocab.say_tell",
+   "b1.vocab.money",
+   "b1.vocab.borrow_lend",
+   "b1.grammar.reported_statements"
+  ]
+ },
+ {
+  "tag": "VOC_LITERAL_TRANSLATION",
+  "area": "vocabulary",
+  "name_es": "Calco del español",
+  "example": "I have 30 years",
+  "skills": [
+   "a1.grammar.age_with_be",
+   "b1.vocab.collocations_basic",
+   "b2.vocab.idioms_common",
+   "b2.vocab.collocations_advanced",
+   "c1.vocab.idioms_advanced"
+  ]
+ },
+ {
+  "tag": "VOC_WRONG_WORD",
+  "area": "vocabulary",
+  "name_es": "Otra palabra mal elegida",
+  "example": "",
+  "skills": []
+ },
+ {
+  "tag": "SPELL_ORTHOGRAPHY",
+  "area": "spelling",
+  "name_es": "Ortografía",
+  "example": "recomend, confortable",
+  "skills": [
+   "a1.write.short_message",
+   "a2.write.personal_email",
+   "b1.vocab.word_formation"
+  ]
+ },
+ {
+  "tag": "SPELL_CAPITALIZATION",
+  "area": "spelling",
+  "name_es": "Mayúsculas en días, meses, idiomas",
+  "example": "monday, english",
+  "skills": [
+   "a1.vocab.countries",
+   "a1.vocab.days_months",
+   "a1.write.personal_form"
+  ]
+ }
+]
