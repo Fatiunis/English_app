@@ -1,0 +1,20 @@
+{"id": "pasado", "level": "A2", "text": "Yesterday I go to the market with my mother.", "expected": ["GRAM_TENSE_CHOICE"]}
+{"id": "edad", "level": "A1", "text": "I have 30 years and I live in Guatemala.", "expected": ["VOC_LITERAL_TRANSLATION"]}
+{"id": "since", "level": "B1", "text": "I live here since 2010 and I love it.", "expected": ["GRAM_TENSE_CHOICE"]}
+{"id": "sujeto", "level": "A1", "text": "Is raining today, what can I do?", "expected": ["GRAM_SUBJECT_OMISSION"]}
+{"id": "pregunta", "level": "A2", "text": "What you do on weekends? I like football.", "expected": ["GRAM_AUX_QUESTION_NEG"]}
+{"id": "negacion", "level": "A2", "text": "She don't like the red car.", "expected": ["GRAM_AUX_QUESTION_NEG", "GRAM_TENSE_CHOICE"]}
+{"id": "adjetivo", "level": "A1", "text": "I have a car red and a house big.", "expected": ["GRAM_ADJ_ORDER"]}
+{"id": "articulo", "level": "B1", "text": "The life is difficult but the people are kind.", "expected": ["GRAM_ARTICLE"]}
+{"id": "preposicion", "level": "A2", "text": "I was born on 1990 in a small town.", "expected": ["GRAM_PREPOSITION"]}
+{"id": "pronombre", "level": "A2", "text": "My sister is a doctor. He works in a hospital.", "expected": ["GRAM_PRONOUN_GENDER"]}
+{"id": "gerundio", "level": "B1", "text": "I enjoy to cook for my family.", "expected": ["GRAM_VERB_PATTERN"]}
+{"id": "falso_amigo", "level": "B1", "text": "I was very embarrassed because I am going to have a baby.", "expected": ["VOC_FALSE_FRIEND"]}
+{"id": "actually", "level": "B1", "text": "Actually I work in a bank, but before I was a teacher.", "expected": ["VOC_FALSE_FRIEND"]}
+{"id": "make_do", "level": "A2", "text": "Every morning I make my homework before breakfast.", "expected": ["VOC_CONFUSED_VERB"]}
+{"id": "explain_me", "level": "A2", "text": "Can you explain me the difference between say and tell?", "expected": ["GRAM_VERB_PATTERN"]}
+{"id": "ortografia", "level": "B1", "text": "I recomend this restaurant, it is very confortable.", "expected": ["SPELL_ORTHOGRAPHY"]}
+{"id": "mayusculas", "level": "A1", "text": "I speak spanish and my birthday is in july.", "expected": ["SPELL_CAPITALIZATION"]}
+{"id": "correcto", "level": "A2", "text": "I went to the beach last weekend with my friends.", "expected": []}
+{"id": "correcto_b2", "level": "B2", "text": "I've been working from home since the pandemic started.", "expected": []}
+{"id": "ayuda", "level": "A1", "text": "No entiendo, ¿qué significa weekend?", "expected": []}
