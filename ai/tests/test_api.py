@@ -65,7 +65,9 @@ def test_tutor_returns_reply_and_corrections(client):
     assert res.status_code == 200
     body = res.json()
     assert body["reply"].startswith("Nice!")
-    assert body["corrections"][0]["tag"] == "verb-tense"
+    # Las etiquetas libres se traducen a la lista cerrada.
+    assert body["corrections"][0]["tag"] == "GRAM_TENSE_CHOICE"
+    assert body["corrections"][0]["area"] == "grammar"
     sent = json.loads(route.calls[0].request.content)
     assert sent["model"] == "m1"
     assert "A2" in sent["messages"][0]["content"]
@@ -97,7 +99,7 @@ def test_tutor_tolerates_plain_text(client):
     respx.post(f"{PRIMARY}/chat/completions").mock(return_value=llm_answer("Great, tell me more!"))
     res = client.post("/v1/tutor/reply", json=TUTOR_BODY)
     assert res.status_code == 200
-    assert res.json() == {"reply": "Great, tell me more!", "corrections": []}
+    assert res.json() == {"reply": "Great, tell me more!", "corrections": [], "goals_met": []}
 
 
 @respx.mock
