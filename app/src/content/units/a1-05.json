@@ -1,0 +1,1461 @@
+{
+  "code": "a1-05",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "order": 5,
+  "title_en": "My day",
+  "title_es": "Mi día",
+  "summary_es": "Ana cuenta su rutina de enfermera, aprende a decir la hora y queda con Helen para un café.",
+  "can_do": [
+    "Puedo decir y preguntar la hora",
+    "Puedo contar mi rutina con verbos en presente",
+    "Puedo decir qué días trabajo",
+    "Puedo quedar con alguien en un día y una hora"
+  ],
+  "cast": [
+    {
+      "name": "Ana",
+      "role_es": "Trabaja turnos en el hospital"
+    },
+    {
+      "name": "Helen",
+      "role_es": "Vecina de Ana"
+    },
+    {
+      "name": "Sam",
+      "role_es": "Compañero de Ana"
+    }
+  ],
+  "vocab": [
+    {
+      "term": "what time is it?",
+      "es": "¿qué hora es?",
+      "example": "What time is it?",
+      "emoji": "⏰"
+    },
+    {
+      "term": "o'clock",
+      "es": "en punto",
+      "example": "It's seven o'clock.",
+      "emoji": "🕖"
+    },
+    {
+      "term": "half past",
+      "es": "y media",
+      "example": "It's half past six.",
+      "emoji": "🕡"
+    },
+    {
+      "term": "at",
+      "es": "a (la hora)",
+      "example": "I start work at six.",
+      "emoji": "🕕"
+    },
+    {
+      "term": "get up",
+      "es": "levantarse",
+      "example": "I get up at five.",
+      "emoji": "🛏️"
+    },
+    {
+      "term": "have breakfast",
+      "es": "desayunar",
+      "example": "I have breakfast at half past five.",
+      "emoji": "🍳"
+    },
+    {
+      "term": "go to work",
+      "es": "ir al trabajo",
+      "example": "I go to work by bus.",
+      "emoji": "🚌"
+    },
+    {
+      "term": "start",
+      "es": "empezar",
+      "example": "I start work at seven.",
+      "emoji": "▶️"
+    },
+    {
+      "term": "finish",
+      "es": "terminar",
+      "example": "I finish at three.",
+      "emoji": "⏹️"
+    },
+    {
+      "term": "go home",
+      "es": "ir a casa",
+      "example": "I go home at four.",
+      "emoji": "🏠"
+    },
+    {
+      "term": "have dinner",
+      "es": "cenar",
+      "example": "I have dinner at seven.",
+      "emoji": "🍽️"
+    },
+    {
+      "term": "go to bed",
+      "es": "acostarse",
+      "example": "I go to bed at ten.",
+      "emoji": "😴"
+    },
+    {
+      "term": "every day",
+      "es": "todos los días",
+      "example": "I get up early every day.",
+      "emoji": "📅"
+    },
+    {
+      "term": "early",
+      "es": "temprano",
+      "example": "Five is early!",
+      "emoji": "🌅"
+    },
+    {
+      "term": "late",
+      "es": "tarde",
+      "example": "I get up late on Sunday.",
+      "emoji": "🌙"
+    },
+    {
+      "term": "Monday",
+      "es": "lunes",
+      "emoji": "📅"
+    },
+    {
+      "term": "Tuesday",
+      "es": "martes",
+      "emoji": "📅"
+    },
+    {
+      "term": "Wednesday",
+      "es": "miércoles",
+      "emoji": "📅"
+    },
+    {
+      "term": "Thursday",
+      "es": "jueves",
+      "emoji": "📅"
+    },
+    {
+      "term": "Friday",
+      "es": "viernes",
+      "emoji": "📅"
+    },
+    {
+      "term": "Saturday",
+      "es": "sábado",
+      "emoji": "📅"
+    },
+    {
+      "term": "Sunday",
+      "es": "domingo",
+      "emoji": "📅"
+    },
+    {
+      "term": "weekend",
+      "es": "fin de semana",
+      "example": "On the weekend I'm free.",
+      "emoji": "🎉"
+    },
+    {
+      "term": "free",
+      "es": "libre",
+      "example": "Are you free on Saturday?",
+      "emoji": "🙌"
+    },
+    {
+      "term": "coffee",
+      "es": "café",
+      "example": "Coffee on Saturday?",
+      "emoji": "☕"
+    },
+    {
+      "term": "school",
+      "es": "escuela",
+      "example": "Sofi goes to school.",
+      "emoji": "🏫"
+    }
+  ],
+  "roleplay": {
+    "scenario_es": "Helen quiere invitarte a tomar café esta semana. Cuéntale cuándo trabajas y pónganse de acuerdo en un día y una hora.",
+    "persona": "Helen Brooks, the kind neighbor. She is free every day except Wednesday. She asks what days the learner works and what time they finish, proposes a day, and if the learner works that day she proposes another. She confirms the final day and time at the end.",
+    "opening": "Ana says you work a lot! Are you free on Saturday?",
+    "goals": [
+      "Di qué días trabajas",
+      "Di a qué hora terminas o te levantas",
+      "Quedan en un día y una hora (on Saturday at ten)"
+    ],
+    "hint_es": "Puedes decir: I work Monday to Friday. / I finish at three. / Saturday at ten? / Great, see you!",
+    "allowed_vocab": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday",
+      "weekend",
+      "free",
+      "at",
+      "o'clock",
+      "half past",
+      "work",
+      "finish",
+      "coffee",
+      "see you"
+    ],
+    "max_turns": 10
+  },
+  "lessons": [
+    {
+      "n": 1,
+      "title_es": "¿Qué hora es?",
+      "activities": [
+        {
+          "type": "vocab_intro",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.time_clock"
+          ],
+          "terms": [
+            "what time is it?",
+            "o'clock",
+            "half past",
+            "at",
+            "early",
+            "late"
+          ]
+        },
+        {
+          "type": "story",
+          "strand": "input",
+          "skills": [
+            "a1.listen.prices_times",
+            "a1.vocab.time_clock"
+          ],
+          "title_es": "Episodio 17: ¡Tarde!",
+          "intro_es": "Es temprano en la mañana. Ana sale corriendo y se encuentra a Helen.",
+          "lines": [
+            {
+              "speaker": "Ana",
+              "en": "Good morning, Helen! What time is it?",
+              "es": "¡Buenos días, Helen! ¿Qué hora es?"
+            },
+            {
+              "speaker": "Helen",
+              "en": "It's six o'clock.",
+              "es": "Son las seis en punto."
+            },
+            {
+              "speaker": "Ana",
+              "en": "Six o'clock? Oh no! I start work at half past six!",
+              "es": "¿Las seis? ¡Ay, no! ¡Entro a trabajar a las seis y media!"
+            },
+            {
+              "speaker": "Helen",
+              "en": "Half past six? That's early!",
+              "es": "¿Seis y media? ¡Qué temprano!"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Yes. Bye, Helen!",
+              "es": "Sí. ¡Adiós, Helen!"
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-05/e1-p1.svg",
+              "alt_es": "En el pasillo, Helen mira su reloj; un reloj grande marca las 6:00.",
+              "from_line": 0,
+              "to_line": 1
+            },
+            {
+              "img": "a1-05/e1-p2.svg",
+              "alt_es": "Ana corre con su bolso mientras Helen se despide.",
+              "from_line": 2,
+              "to_line": 4
+            }
+          ]
+        },
+        {
+          "type": "grammar_tip",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.time_clock",
+            "a1.grammar.prep_time"
+          ],
+          "title_es": "It's six o'clock",
+          "body_es": "La hora se dice con It's: It's six o'clock (las seis en punto), It's half past six (las seis y media). También se puede decir solo los números: It's six thirty. Para decir a qué hora pasa algo se usa at: at six.",
+          "examples": [
+            {
+              "en": "What time is it?",
+              "es": "¿Qué hora es?"
+            },
+            {
+              "en": "It's seven o'clock.",
+              "es": "Son las siete."
+            },
+            {
+              "en": "It's half past seven. / It's seven thirty.",
+              "es": "Son las siete y media."
+            },
+            {
+              "en": "I start work at seven.",
+              "es": "Entro a trabajar a las siete."
+            }
+          ]
+        },
+        {
+          "type": "listen_tap",
+          "strand": "input",
+          "skills": [
+            "a1.listen.prices_times",
+            "a1.vocab.time_clock"
+          ],
+          "items": [
+            {
+              "say": "It's six o'clock.",
+              "options": [
+                "6:00",
+                "6:30",
+                "7:00",
+                "12:06"
+              ],
+              "answer": 0
+            },
+            {
+              "say": "It's half past six.",
+              "options": [
+                "6:00",
+                "6:30",
+                "5:30",
+                "6:15"
+              ],
+              "answer": 1
+            },
+            {
+              "say": "It's nine thirty.",
+              "options": [
+                "9:13",
+                "3:09",
+                "9:30",
+                "9:00"
+              ],
+              "answer": 2
+            },
+            {
+              "say": "It's twelve o'clock.",
+              "options": [
+                "2:00",
+                "11:00",
+                "12:30",
+                "12:00"
+              ],
+              "answer": 3
+            },
+            {
+              "say": "It's half past ten.",
+              "options": [
+                "10:30",
+                "11:30",
+                "10:00",
+                "2:30"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "type": "dictation",
+          "strand": "input",
+          "skills": [
+            "a1.vocab.time_clock"
+          ],
+          "items": [
+            {
+              "en": "seven o'clock",
+              "es": "las siete en punto",
+              "accept": [
+                "7 o'clock"
+              ]
+            },
+            {
+              "en": "half past six",
+              "es": "las seis y media"
+            },
+            {
+              "en": "What time is it?",
+              "es": "¿Qué hora es?"
+            },
+            {
+              "en": "early",
+              "es": "temprano"
+            }
+          ]
+        },
+        {
+          "type": "repeat",
+          "strand": "output",
+          "skills": [
+            "a1.vocab.time_clock",
+            "a1.pron.question_intonation"
+          ],
+          "items": [
+            {
+              "en": "What time is it?",
+              "es": "¿Qué hora es?"
+            },
+            {
+              "en": "It's six o'clock.",
+              "es": "Son las seis."
+            },
+            {
+              "en": "I start work at half past six.",
+              "es": "Entro a las seis y media."
+            }
+          ]
+        },
+        {
+          "type": "roleplay",
+          "strand": "output",
+          "skills": [
+            "a1.vocab.time_clock",
+            "a1.listen.prices_times"
+          ],
+          "scenario_es": "En el hospital, Sam no trae reloj y te pregunta la hora varias veces durante el turno.",
+          "persona": "Sam Reyes, the nurse. He asks 'What time is it?' three times. Tell the learner the time to say inside brackets in Spanish before each question, for example [Tu reloj marca 7:00]. Use 7:00, 9:30 and 12:00. If the learner says it wrong, Sam asks again gently.",
+          "opening": "[Tu reloj marca 7:00] Hey, Ana, what time is it?",
+          "goals": [
+            "Di una hora en punto con o'clock",
+            "Di una hora y media con half past o thirty",
+            "Pregúntale a Sam a qué hora termina"
+          ],
+          "hint_es": "Puedes decir: It's seven o'clock. / It's half past nine. / What time do you finish?",
+          "allowed_vocab": [
+            "what time is it",
+            "o'clock",
+            "half past",
+            "thirty",
+            "at",
+            "start",
+            "finish",
+            "early",
+            "late"
+          ],
+          "max_turns": 8
+        },
+        {
+          "type": "write",
+          "strand": "output",
+          "skills": [
+            "a1.vocab.time_clock",
+            "a1.write.short_message"
+          ],
+          "prompt_es": "Escribe en inglés, con letras, 3 horas importantes de tu día. Ejemplo: I get up at six o'clock.",
+          "min_words": 15,
+          "model_en": "I get up at six o'clock. I start work at eight. I go to bed at half past ten."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title_es": "Mi rutina",
+      "activities": [
+        {
+          "type": "vocab_intro",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.daily_routine"
+          ],
+          "terms": [
+            "get up",
+            "have breakfast",
+            "go to work",
+            "start",
+            "finish",
+            "go home",
+            "have dinner",
+            "go to bed"
+          ]
+        },
+        {
+          "type": "story",
+          "strand": "input",
+          "skills": [
+            "a1.listen.routines",
+            "a1.grammar.present_simple"
+          ],
+          "title_es": "Episodio 18: El día de Ana",
+          "intro_es": "En el descanso, Sam le pregunta a Ana cómo es su día. Ana le cuenta.",
+          "lines": [
+            {
+              "speaker": "Sam",
+              "en": "You get up very early, Ana!",
+              "es": "¡Te levantas muy temprano, Ana!"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Yes. I get up at five every day.",
+              "es": "Sí. Me levanto a las cinco todos los días."
+            },
+            {
+              "speaker": "Ana",
+              "en": "I have breakfast at half past five, and I go to work by bus.",
+              "es": "Desayuno a las cinco y media, y voy al trabajo en bus."
+            },
+            {
+              "speaker": "Ana",
+              "en": "I start at half past six and I finish at three.",
+              "es": "Empiezo a las seis y media y termino a las tres."
+            },
+            {
+              "speaker": "Sam",
+              "en": "And then?",
+              "es": "¿Y después?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "I go home, I have dinner at seven, and I go to bed at ten. I'm tired!",
+              "es": "Me voy a casa, ceno a las siete y me acuesto a las diez. ¡Estoy cansada!"
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-05/e2-p1.svg",
+              "alt_es": "Ana desayuna en su cocina; el reloj marca las 5:30.",
+              "from_line": 0,
+              "to_line": 2
+            },
+            {
+              "img": "a1-05/e2-p2.svg",
+              "alt_es": "Ana trabaja en el hospital con Sam; el reloj marca las 3:00.",
+              "from_line": 3,
+              "to_line": 4
+            },
+            {
+              "img": "a1-05/e2-p3.svg",
+              "alt_es": "De noche, Ana bosteza junto a su cama; el reloj marca las 10:00.",
+              "from_line": 5,
+              "to_line": 5
+            }
+          ]
+        },
+        {
+          "type": "grammar_tip",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.present_simple"
+          ],
+          "title_es": "I get up, you finish: el presente para la rutina",
+          "body_es": "Para cosas que haces siempre se usa el presente simple: I get up, I go, I finish. Con I y you el verbo no cambia. Y no se olvida el sujeto: I go to work, no \"go to work\".",
+          "examples": [
+            {
+              "en": "I get up at five.",
+              "es": "Me levanto a las cinco."
+            },
+            {
+              "en": "You start at seven.",
+              "es": "Tú empiezas a las siete."
+            },
+            {
+              "en": "I go to bed at ten.",
+              "es": "Me acuesto a las diez."
+            }
+          ]
+        },
+        {
+          "type": "order_sentence",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.present_simple",
+            "a1.grammar.prep_time"
+          ],
+          "items": [
+            {
+              "en": "I get up at five.",
+              "es": "Me levanto a las cinco."
+            },
+            {
+              "en": "I go to work by bus.",
+              "es": "Voy al trabajo en bus."
+            },
+            {
+              "en": "I finish at three.",
+              "es": "Termino a las tres."
+            },
+            {
+              "en": "I have dinner at seven.",
+              "es": "Ceno a las siete."
+            }
+          ]
+        },
+        {
+          "type": "memory",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.daily_routine"
+          ],
+          "pairs": [
+            {
+              "en": "get up",
+              "es": "levantarse"
+            },
+            {
+              "en": "have breakfast",
+              "es": "desayunar"
+            },
+            {
+              "en": "go to work",
+              "es": "ir al trabajo"
+            },
+            {
+              "en": "finish",
+              "es": "terminar"
+            },
+            {
+              "en": "have dinner",
+              "es": "cenar"
+            },
+            {
+              "en": "go to bed",
+              "es": "acostarse"
+            }
+          ]
+        },
+        {
+          "type": "roleplay",
+          "strand": "output",
+          "skills": [
+            "a1.speak.describe_routine",
+            "a1.grammar.present_simple"
+          ],
+          "scenario_es": "Sam te pregunta cómo es tu día normal. Cuéntale tu rutina con horas.",
+          "persona": "Sam Reyes, the nurse. He asks about the learner's typical day step by step: 'What time do you get up?', 'And breakfast?', 'What time do you go to bed?'. He shares one thing about his day after each answer (he gets up at six, goes to bed at eleven).",
+          "opening": "So, tell me about your day. What time do you get up?",
+          "goals": [
+            "Di a qué hora te levantas",
+            "Di dos cosas más de tu rutina con hora",
+            "Di a qué hora te acuestas"
+          ],
+          "hint_es": "Puedes decir: I get up at… / I have breakfast at… / I go to bed at…",
+          "allowed_vocab": [
+            "get up",
+            "have breakfast",
+            "go to work",
+            "start",
+            "finish",
+            "go home",
+            "have dinner",
+            "go to bed",
+            "at",
+            "o'clock",
+            "half past",
+            "every day"
+          ],
+          "max_turns": 10
+        },
+        {
+          "type": "write",
+          "strand": "output",
+          "skills": [
+            "a1.write.short_message",
+            "a1.grammar.present_simple"
+          ],
+          "prompt_es": "Escribe tu rutina de un día normal en 4 frases con horas.",
+          "min_words": 20,
+          "model_en": "I get up at six. I have breakfast at half past six. I start work at eight. I go to bed at eleven."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title_es": "Los días de la semana",
+      "activities": [
+        {
+          "type": "vocab_intro",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.days_months"
+          ],
+          "terms": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday",
+            "weekend",
+            "school"
+          ]
+        },
+        {
+          "type": "story",
+          "strand": "input",
+          "skills": [
+            "a1.listen.routines",
+            "a1.vocab.days_months"
+          ],
+          "title_es": "Episodio 19: El horario",
+          "intro_es": "Ana mira su horario de turnos en el tablero del hospital con Sam.",
+          "lines": [
+            {
+              "speaker": "Sam",
+              "en": "Look, it's our schedule. I work Monday, Tuesday and Wednesday.",
+              "es": "Mira, es nuestro horario. Yo trabajo lunes, martes y miércoles."
+            },
+            {
+              "speaker": "Ana",
+              "en": "I work Monday to Friday.",
+              "es": "Yo trabajo de lunes a viernes."
+            },
+            {
+              "speaker": "Sam",
+              "en": "And on the weekend?",
+              "es": "¿Y el fin de semana?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "On Saturday and Sunday I'm free!",
+              "es": "¡El sábado y el domingo estoy libre!"
+            },
+            {
+              "speaker": "Sam",
+              "en": "Lucky! On Thursday I take my daughter to school.",
+              "es": "¡Qué suerte! Los jueves llevo a mi hija a la escuela."
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-05/e3-p1.svg",
+              "alt_es": "Un tablero con los días de la semana; Ana y Sam lo miran.",
+              "from_line": 0,
+              "to_line": 2
+            },
+            {
+              "img": "a1-05/e3-p2.svg",
+              "alt_es": "Ana sonríe con los brazos arriba; en el tablero, Saturday y Sunday están libres.",
+              "from_line": 3,
+              "to_line": 4
+            }
+          ]
+        },
+        {
+          "type": "grammar_tip",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.days_months",
+            "a1.grammar.prep_time",
+            "a1.pron.s_clusters"
+          ],
+          "title_es": "On Monday, at seven",
+          "body_es": "Los días se escriben con mayúscula y llevan on: on Monday, on the weekend. Las horas llevan at: at seven. Cuidado con school, Spanish y start: empiezan con s, sin \"e\" antes.",
+          "examples": [
+            {
+              "en": "I work on Monday.",
+              "es": "Trabajo el lunes."
+            },
+            {
+              "en": "On Saturday at ten.",
+              "es": "El sábado a las diez."
+            },
+            {
+              "en": "Sofi goes to school.",
+              "es": "Sofi va a la escuela. (school, no \"eschool\")"
+            }
+          ]
+        },
+        {
+          "type": "listen_tap",
+          "strand": "input",
+          "skills": [
+            "a1.vocab.days_months"
+          ],
+          "items": [
+            {
+              "say": "Wednesday",
+              "options": [
+                "Wednesday",
+                "Monday",
+                "Tuesday",
+                "Thursday"
+              ],
+              "answer": 0
+            },
+            {
+              "say": "Thursday",
+              "options": [
+                "Tuesday",
+                "Thursday",
+                "Saturday",
+                "Sunday"
+              ],
+              "answer": 1
+            },
+            {
+              "say": "Saturday",
+              "options": [
+                "Sunday",
+                "Monday",
+                "Saturday",
+                "Friday"
+              ],
+              "answer": 2
+            },
+            {
+              "say": "Tuesday",
+              "options": [
+                "Thursday",
+                "Wednesday",
+                "Friday",
+                "Tuesday"
+              ],
+              "answer": 3
+            },
+            {
+              "say": "weekend",
+              "options": [
+                "weekend",
+                "Wednesday",
+                "week",
+                "Monday"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "type": "error_detective",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.days_months",
+            "a1.grammar.prep_time"
+          ],
+          "items": [
+            {
+              "sentence": "I work on monday.",
+              "wrong": "monday",
+              "right": "Monday",
+              "explanation_es": "Los días se escriben con mayúscula en inglés.",
+              "error_tag": "SPELL_CAPITALIZATION"
+            },
+            {
+              "sentence": "I start at Monday.",
+              "wrong": "at",
+              "right": "on",
+              "explanation_es": "Con días se usa on: on Monday.",
+              "error_tag": "GRAM_PREPOSITION"
+            },
+            {
+              "sentence": "Sofi goes to eschool.",
+              "wrong": "eschool",
+              "right": "school",
+              "explanation_es": "School empieza con s, sin e.",
+              "error_tag": "PRON_EPENTHETIC_E"
+            },
+            {
+              "sentence": "I finish in three o'clock.",
+              "wrong": "in",
+              "right": "at",
+              "explanation_es": "Con horas se usa at: at three o'clock.",
+              "error_tag": "GRAM_PREPOSITION"
+            }
+          ]
+        },
+        {
+          "type": "repeat",
+          "strand": "output",
+          "skills": [
+            "a1.pron.s_clusters",
+            "a1.vocab.days_months"
+          ],
+          "items": [
+            {
+              "en": "school, Spanish, start",
+              "es": "escuela, español, empezar (sin e al inicio)"
+            },
+            {
+              "en": "I work Monday to Friday.",
+              "es": "Trabajo de lunes a viernes."
+            },
+            {
+              "en": "On Saturday and Sunday I'm free.",
+              "es": "El sábado y el domingo estoy libre."
+            }
+          ]
+        },
+        {
+          "type": "write",
+          "strand": "output",
+          "skills": [
+            "a1.write.short_message",
+            "a1.vocab.days_months"
+          ],
+          "prompt_es": "Escribe tu semana: qué días trabajas o estudias y qué días estás libre.",
+          "min_words": 15,
+          "model_en": "I work Monday to Friday. On Saturday I go to the market. On Sunday I'm free."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title_es": "¿Un café el sábado?",
+      "activities": [
+        {
+          "type": "vocab_intro",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.days_months",
+            "a1.vocab.time_clock"
+          ],
+          "terms": [
+            "free",
+            "coffee",
+            "every day",
+            "late"
+          ]
+        },
+        {
+          "type": "story",
+          "strand": "input",
+          "skills": [
+            "a1.listen.prices_times",
+            "a1.grammar.prep_time"
+          ],
+          "title_es": "Episodio 20: Una cita con Helen",
+          "intro_es": "Helen invita a Ana a tomar café. Tienen que encontrar un día.",
+          "lines": [
+            {
+              "speaker": "Helen",
+              "en": "Ana, coffee at my place? Are you free on Friday?",
+              "es": "Ana, ¿un café en mi casa? ¿Estás libre el viernes?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Sorry, I work on Friday. I finish at three.",
+              "es": "Perdón, trabajo el viernes. Termino a las tres."
+            },
+            {
+              "speaker": "Helen",
+              "en": "And on Saturday?",
+              "es": "¿Y el sábado?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Saturday is good! What time?",
+              "es": "¡El sábado está bien! ¿A qué hora?"
+            },
+            {
+              "speaker": "Helen",
+              "en": "At ten o'clock?",
+              "es": "¿A las diez?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Ten is perfect. I get up late on Saturday! See you!",
+              "es": "Las diez es perfecto. ¡El sábado me levanto tarde! ¡Nos vemos!"
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-05/e4-p1.svg",
+              "alt_es": "Helen invita a Ana en el pasillo con una taza de café.",
+              "from_line": 0,
+              "to_line": 2
+            },
+            {
+              "img": "a1-05/e4-p2.svg",
+              "alt_es": "Un calendario con el sábado marcado a las 10:00; Ana y Helen sonríen.",
+              "from_line": 3,
+              "to_line": 5
+            }
+          ]
+        },
+        {
+          "type": "grammar_tip",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.prep_time"
+          ],
+          "title_es": "Para quedar: día + hora",
+          "body_es": "Para invitar se pregunta Are you free on…? Para la hora, What time? La respuesta junta día y hora: on Saturday at ten. Para despedirse hasta la cita: See you!",
+          "examples": [
+            {
+              "en": "Are you free on Saturday?",
+              "es": "¿Estás libre el sábado?"
+            },
+            {
+              "en": "What time?",
+              "es": "¿A qué hora?"
+            },
+            {
+              "en": "On Saturday at ten.",
+              "es": "El sábado a las diez."
+            },
+            {
+              "en": "See you!",
+              "es": "¡Nos vemos!"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.prep_time"
+          ],
+          "items": [
+            {
+              "prompt_es": "Completa: ___ Saturday",
+              "options": [
+                "on",
+                "at",
+                "in"
+              ],
+              "answer": 0
+            },
+            {
+              "prompt_es": "Completa: ___ ten o'clock",
+              "options": [
+                "on",
+                "at",
+                "in"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "Invitas a alguien:",
+              "options": [
+                "You are free Saturday?",
+                "Are you free on Saturday?",
+                "Is free Saturday?"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "No puedes el viernes:",
+              "options": [
+                "Sorry, I work on Friday.",
+                "Sorry, I am work Friday.",
+                "No, Friday I not."
+              ],
+              "answer": 0
+            },
+            {
+              "prompt_es": "Te despides hasta la cita:",
+              "options": [
+                "See you!",
+                "Good night!",
+                "Nice to meet you!"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "type": "listen_tap",
+          "strand": "input",
+          "skills": [
+            "a1.listen.prices_times"
+          ],
+          "items": [
+            {
+              "say": "On Saturday at ten.",
+              "options": [
+                "sábado 10:00",
+                "domingo 10:00",
+                "sábado 2:00",
+                "lunes 10:00"
+              ],
+              "answer": 0
+            },
+            {
+              "say": "On Friday at three.",
+              "options": [
+                "jueves 3:00",
+                "viernes 3:00",
+                "viernes 13:00",
+                "sábado 3:00"
+              ],
+              "answer": 1
+            },
+            {
+              "say": "On Monday at half past seven.",
+              "options": [
+                "lunes 7:00",
+                "martes 7:30",
+                "lunes 7:30",
+                "lunes 6:30"
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "type": "repeat",
+          "strand": "output",
+          "skills": [
+            "a1.pron.question_intonation"
+          ],
+          "items": [
+            {
+              "en": "Are you free on Saturday?",
+              "es": "¿Estás libre el sábado?"
+            },
+            {
+              "en": "What time?",
+              "es": "¿A qué hora?"
+            },
+            {
+              "en": "Ten is perfect. See you!",
+              "es": "Las diez es perfecto. ¡Nos vemos!"
+            }
+          ]
+        },
+        {
+          "type": "write",
+          "strand": "output",
+          "skills": [
+            "a1.write.short_message"
+          ],
+          "prompt_es": "Escribe un mensaje para invitar a un amigo a tomar café: el día, la hora y una despedida.",
+          "min_words": 12,
+          "model_en": "Hi Rosa! Are you free on Sunday? Coffee at four o'clock? See you!"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title_es": "Fluidez: un día de Ana",
+      "activities": [
+        {
+          "type": "story",
+          "strand": "fluency",
+          "skills": [
+            "a1.listen.routines"
+          ],
+          "title_es": "Ana's week (completo)",
+          "intro_es": "Escucha de corrido la semana de Ana.",
+          "continuous": true,
+          "lines": [
+            {
+              "speaker": "Helen",
+              "en": "It's six o'clock.",
+              "es": "Son las seis."
+            },
+            {
+              "speaker": "Ana",
+              "en": "Oh no! I start work at half past six!",
+              "es": "¡Ay, no! ¡Entro a las seis y media!"
+            },
+            {
+              "speaker": "Ana",
+              "en": "I get up at five every day. I have breakfast at half past five and I go to work by bus.",
+              "es": "Me levanto a las cinco todos los días. Desayuno a las cinco y media y voy en bus al trabajo."
+            },
+            {
+              "speaker": "Ana",
+              "en": "I finish at three. I go to bed at ten.",
+              "es": "Termino a las tres. Me acuesto a las diez."
+            },
+            {
+              "speaker": "Ana",
+              "en": "I work Monday to Friday. On Saturday and Sunday I'm free!",
+              "es": "Trabajo de lunes a viernes. ¡El sábado y el domingo estoy libre!"
+            },
+            {
+              "speaker": "Helen",
+              "en": "Coffee on Saturday at ten?",
+              "es": "¿Café el sábado a las diez?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Perfect! See you!",
+              "es": "¡Perfecto! ¡Nos vemos!"
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-05/e1-p1.svg",
+              "alt_es": "Son las seis.",
+              "from_line": 0,
+              "to_line": 1
+            },
+            {
+              "img": "a1-05/e2-p1.svg",
+              "alt_es": "Ana desayuna.",
+              "from_line": 2,
+              "to_line": 2
+            },
+            {
+              "img": "a1-05/e2-p3.svg",
+              "alt_es": "Ana se va a dormir.",
+              "from_line": 3,
+              "to_line": 3
+            },
+            {
+              "img": "a1-05/e3-p2.svg",
+              "alt_es": "El fin de semana libre.",
+              "from_line": 4,
+              "to_line": 4
+            },
+            {
+              "img": "a1-05/e4-p2.svg",
+              "alt_es": "La cita del sábado.",
+              "from_line": 5,
+              "to_line": 6
+            }
+          ]
+        },
+        {
+          "type": "listen_tap",
+          "strand": "fluency",
+          "skills": [
+            "a1.vocab.daily_routine",
+            "a1.vocab.time_clock"
+          ],
+          "items": [
+            {
+              "say": "go to bed",
+              "options": [
+                "go to bed",
+                "get up",
+                "go home",
+                "go to work"
+              ],
+              "answer": 0
+            },
+            {
+              "say": "half past five",
+              "options": [
+                "5:00",
+                "5:30",
+                "6:30",
+                "5:15"
+              ],
+              "answer": 1
+            },
+            {
+              "say": "Sunday",
+              "options": [
+                "Monday",
+                "Saturday",
+                "Sunday",
+                "Tuesday"
+              ],
+              "answer": 2
+            },
+            {
+              "say": "have breakfast",
+              "options": [
+                "have dinner",
+                "have lunch",
+                "go home",
+                "have breakfast"
+              ],
+              "answer": 3
+            },
+            {
+              "say": "free",
+              "options": [
+                "free",
+                "three",
+                "tree",
+                "Friday"
+              ],
+              "answer": 0
+            },
+            {
+              "say": "finish",
+              "options": [
+                "Friday",
+                "finish",
+                "start",
+                "fine"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "speak_rounds",
+          "strand": "fluency",
+          "skills": [
+            "a1.speak.describe_routine",
+            "a1.grammar.present_simple"
+          ],
+          "prompt_es": "Cuenta tu día normal y tu semana: a qué hora te levantas, trabajas o estudias, terminas y te acuestas, y qué días estás libre. Cuéntalo tres veces, cada vez con menos tiempo.",
+          "support_en": [
+            "I get up at…",
+            "I start / finish at…",
+            "I go to bed at…",
+            "I work Monday to…",
+            "On Saturday I'm free."
+          ],
+          "rounds_seconds": [
+            60,
+            45,
+            30
+          ]
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title_es": "Repaso y mini examen",
+      "activities": [
+        {
+          "type": "memory",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.daily_routine",
+            "a1.vocab.days_months"
+          ],
+          "pairs": [
+            {
+              "en": "Wednesday",
+              "es": "miércoles"
+            },
+            {
+              "en": "Thursday",
+              "es": "jueves"
+            },
+            {
+              "en": "weekend",
+              "es": "fin de semana"
+            },
+            {
+              "en": "get up",
+              "es": "levantarse"
+            },
+            {
+              "en": "early",
+              "es": "temprano"
+            },
+            {
+              "en": "half past",
+              "es": "y media"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "strand": "input",
+          "skills": [
+            "a1.listen.prices_times",
+            "a1.vocab.time_clock",
+            "a1.vocab.daily_routine",
+            "a1.grammar.present_simple",
+            "a1.grammar.prep_time"
+          ],
+          "exam": true,
+          "items": [
+            {
+              "prompt_es": "Escucha. ¿Qué hora es?",
+              "en": "It's half past six.",
+              "options": [
+                "6:00",
+                "6:30",
+                "7:30"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "Escucha. ¿A qué hora se levanta Ana?",
+              "en": "I get up at five every day.",
+              "options": [
+                "4:00",
+                "5:00",
+                "9:00"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "Escucha. ¿Cuándo es el café?",
+              "en": "On Saturday at ten.",
+              "options": [
+                "sábado 10:00",
+                "viernes 10:00",
+                "sábado 2:00"
+              ],
+              "answer": 0
+            },
+            {
+              "prompt_es": "Completa: I work ___ Monday.",
+              "options": [
+                "at",
+                "on",
+                "in"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "Completa: I go to bed ___ ten.",
+              "options": [
+                "at",
+                "on",
+                "in"
+              ],
+              "answer": 0
+            },
+            {
+              "prompt_es": "Elige la frase correcta:",
+              "options": [
+                "Go to work at seven.",
+                "I go to work at seven.",
+                "I going to work at seven."
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "¿Cómo se escribe?",
+              "options": [
+                "eschool",
+                "school",
+                "escool"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "¿Qué significa have dinner?",
+              "options": [
+                "desayunar",
+                "almorzar",
+                "cenar"
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "type": "repeat",
+          "strand": "output",
+          "skills": [
+            "a1.speak.describe_routine"
+          ],
+          "items": [
+            {
+              "en": "I get up at five and I go to bed at ten.",
+              "es": "Me levanto a las cinco y me acuesto a las diez."
+            },
+            {
+              "en": "Are you free on Saturday?",
+              "es": "¿Estás libre el sábado?"
+            }
+          ]
+        },
+        {
+          "type": "write",
+          "strand": "output",
+          "skills": [
+            "a1.write.short_message"
+          ],
+          "prompt_es": "Escribe 3 frases sobre tu rutina con horas y días.",
+          "min_words": 15,
+          "model_en": "I get up at six. I work Monday to Friday. On Sunday I get up late."
+        }
+      ]
+    }
+  ]
+}

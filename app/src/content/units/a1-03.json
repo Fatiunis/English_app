@@ -1,0 +1,1506 @@
+{
+  "code": "a1-03",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "order": 3,
+  "title_en": "My family",
+  "title_es": "Mi familia",
+  "summary_es": "Ana habla por video con su familia en Guatemala y le enseña sus fotos a Helen.",
+  "can_do": [
+    "Puedo presentar a mi familia",
+    "Puedo usar my, your, his y her",
+    "Puedo decir quién tiene hijos o hermanos con have y has",
+    "Puedo hablar de varias personas en plural"
+  ],
+  "cast": [
+    {
+      "name": "Ana",
+      "role_es": "Vive en Houston"
+    },
+    {
+      "name": "Leo",
+      "role_es": "Hermano de Ana, en Quetzaltenango"
+    },
+    {
+      "name": "Rosa",
+      "role_es": "Mamá de Ana"
+    },
+    {
+      "name": "Jorge",
+      "role_es": "Papá de Ana"
+    },
+    {
+      "name": "Sofi",
+      "role_es": "Hija de Leo, 6 años"
+    },
+    {
+      "name": "Helen",
+      "role_es": "Vecina de Ana"
+    }
+  ],
+  "vocab": [
+    {
+      "term": "family",
+      "es": "familia",
+      "example": "This is my family.",
+      "emoji": "👨‍👩‍👧"
+    },
+    {
+      "term": "mom",
+      "es": "mamá",
+      "example": "Hi, Mom!",
+      "emoji": "👩"
+    },
+    {
+      "term": "dad",
+      "es": "papá",
+      "example": "Look, it's Mom and Dad!",
+      "emoji": "👨"
+    },
+    {
+      "term": "mother",
+      "es": "madre",
+      "example": "My mother is Rosa.",
+      "emoji": "👩"
+    },
+    {
+      "term": "father",
+      "es": "padre",
+      "example": "My father is Jorge.",
+      "emoji": "👨"
+    },
+    {
+      "term": "brother",
+      "es": "hermano",
+      "example": "I have a brother.",
+      "emoji": "👦"
+    },
+    {
+      "term": "sister",
+      "es": "hermana",
+      "example": "Leo has a sister: Ana!",
+      "emoji": "👧"
+    },
+    {
+      "term": "son",
+      "es": "hijo",
+      "example": "I have two sons.",
+      "emoji": "👦"
+    },
+    {
+      "term": "daughter",
+      "es": "hija",
+      "example": "Leo has a daughter.",
+      "emoji": "👧"
+    },
+    {
+      "term": "children",
+      "es": "hijos, niños",
+      "example": "Helen has two children.",
+      "emoji": "🧒"
+    },
+    {
+      "term": "grandchildren",
+      "es": "nietos",
+      "example": "Five grandchildren!",
+      "emoji": "👶"
+    },
+    {
+      "term": "niece",
+      "es": "sobrina",
+      "example": "Sofi is my niece.",
+      "emoji": "👧"
+    },
+    {
+      "term": "aunt",
+      "es": "tía",
+      "example": "Hi, Aunt Ana!",
+      "emoji": "👩"
+    },
+    {
+      "term": "husband",
+      "es": "esposo",
+      "example": "Her husband is Jorge.",
+      "emoji": "💍"
+    },
+    {
+      "term": "wife",
+      "es": "esposa",
+      "example": "His wife is Rosa.",
+      "emoji": "💍"
+    },
+    {
+      "term": "my",
+      "es": "mi, mis",
+      "example": "My mom is Rosa.",
+      "emoji": "🙋"
+    },
+    {
+      "term": "your",
+      "es": "tu, tus, su (de usted)",
+      "example": "Is this your dad?",
+      "emoji": "👉"
+    },
+    {
+      "term": "his",
+      "es": "su (de él)",
+      "example": "His name is Jorge.",
+      "emoji": "👨"
+    },
+    {
+      "term": "her",
+      "es": "su (de ella)",
+      "example": "Her name is Rosa.",
+      "emoji": "👩"
+    },
+    {
+      "term": "their",
+      "es": "su (de ellos)",
+      "example": "Their names are Mark and Paul.",
+      "emoji": "👥"
+    },
+    {
+      "term": "have",
+      "es": "tengo, tienes, tienen",
+      "example": "I have a brother.",
+      "emoji": "🤲"
+    },
+    {
+      "term": "has",
+      "es": "tiene (él, ella)",
+      "example": "Leo has a daughter.",
+      "emoji": "🤲"
+    },
+    {
+      "term": "photo",
+      "es": "foto",
+      "example": "Look at this photo!",
+      "emoji": "🖼️"
+    },
+    {
+      "term": "big",
+      "es": "grande",
+      "example": "Your family is big!",
+      "emoji": "🐘"
+    },
+    {
+      "term": "small",
+      "es": "pequeño, pequeña",
+      "example": "My family is small.",
+      "emoji": "🐭"
+    },
+    {
+      "term": "happy",
+      "es": "feliz, contento",
+      "example": "I'm happy!",
+      "emoji": "😊"
+    },
+    {
+      "term": "cat",
+      "es": "gato",
+      "example": "Sofi has a cat.",
+      "emoji": "🐱"
+    },
+    {
+      "term": "who",
+      "es": "quién",
+      "example": "Who's this?",
+      "emoji": "❓"
+    }
+  ],
+  "roleplay": {
+    "scenario_es": "Helen te invita un café y te pregunta por tu familia. Enséñale tus fotos (imaginarias) y pregúntale por la suya.",
+    "persona": "Helen Brooks, the kind 70-year-old neighbor. She has two sons, Mark and Paul, who live in Dallas, and five grandchildren. She asks the learner about their family with simple questions ('Who's this?', 'Is this your mom?', 'Have you got brothers or sisters?') and answers questions about her own family.",
+    "opening": "Coffee is ready! Oh, is that a photo of your family?",
+    "goals": [
+      "Presenta a dos personas de tu familia con This is my…",
+      "Di el nombre de alguien con his name o her name",
+      "Pregúntale a Helen por su familia"
+    ],
+    "hint_es": "Puedes decir: This is my mom. Her name is… / This is my brother. His name is… / And your family?",
+    "allowed_vocab": [
+      "family",
+      "mom",
+      "dad",
+      "brother",
+      "sister",
+      "son",
+      "daughter",
+      "children",
+      "grandchildren",
+      "my",
+      "your",
+      "his",
+      "her",
+      "their",
+      "have",
+      "has",
+      "photo",
+      "big",
+      "small",
+      "who"
+    ],
+    "max_turns": 10
+  },
+  "lessons": [
+    {
+      "n": 1,
+      "title_es": "La videollamada",
+      "activities": [
+        {
+          "type": "vocab_intro",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.family"
+          ],
+          "terms": [
+            "family",
+            "mom",
+            "dad",
+            "brother",
+            "niece",
+            "aunt",
+            "happy"
+          ]
+        },
+        {
+          "type": "story",
+          "strand": "input",
+          "skills": [
+            "a1.listen.personal_info",
+            "a1.vocab.family"
+          ],
+          "title_es": "Episodio 9: La videollamada",
+          "intro_es": "Es domingo. Leo llama a Ana por video desde la casa de sus papás en Quetzaltenango. Todos quieren hablar con ella… en inglés, para practicar.",
+          "lines": [
+            {
+              "speaker": "Leo",
+              "en": "Hi, Ana! Look, it's Mom and Dad!",
+              "es": "¡Hola, Ana! ¡Mira, son mamá y papá!"
+            },
+            {
+              "speaker": "Rosa",
+              "en": "Hello, my girl! How are you?",
+              "es": "¡Hola, mi niña! ¿Cómo estás?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Hi, Mom! Hi, Dad! I'm fine. I'm happy!",
+              "es": "¡Hola, mamá! ¡Hola, papá! Estoy bien. ¡Estoy contenta!"
+            },
+            {
+              "speaker": "Jorge",
+              "en": "Is your apartment nice?",
+              "es": "¿Tu apartamento es bonito?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Yes, it is. And my neighbor is very nice.",
+              "es": "Sí. Y mi vecina es muy amable."
+            },
+            {
+              "speaker": "Sofi",
+              "en": "Hi, Aunt Ana!",
+              "es": "¡Hola, tía Ana!"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Sofi! Hello, my little niece!",
+              "es": "¡Sofi! ¡Hola, mi sobrinita!"
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-03/e1-p1.svg",
+              "alt_es": "Ana mira su teléfono; en la pantalla están Leo, Rosa y Jorge.",
+              "from_line": 0,
+              "to_line": 4
+            },
+            {
+              "img": "a1-03/e1-p2.svg",
+              "alt_es": "Sofi, una niña de 6 años, saluda en la pantalla y Ana sonríe.",
+              "from_line": 5,
+              "to_line": 6
+            }
+          ]
+        },
+        {
+          "type": "grammar_tip",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.family"
+          ],
+          "title_es": "Mom, Dad, Aunt Ana",
+          "body_es": "En familia se dice Mom y Dad (mamá y papá); mother y father son más formales. Para llamar a alguien por su parentesco se pone primero la palabra: Aunt Ana es tía Ana.",
+          "examples": [
+            {
+              "en": "Hi, Mom!",
+              "es": "¡Hola, mamá!"
+            },
+            {
+              "en": "My mother is Rosa.",
+              "es": "Mi madre es Rosa."
+            },
+            {
+              "en": "Aunt Ana",
+              "es": "tía Ana"
+            }
+          ]
+        },
+        {
+          "type": "listen_tap",
+          "strand": "input",
+          "skills": [
+            "a1.vocab.family"
+          ],
+          "items": [
+            {
+              "say": "brother",
+              "options": [
+                "brother",
+                "mother",
+                "father",
+                "aunt"
+              ],
+              "answer": 0
+            },
+            {
+              "say": "mom",
+              "options": [
+                "dad",
+                "mom",
+                "niece",
+                "aunt"
+              ],
+              "answer": 1
+            },
+            {
+              "say": "niece",
+              "options": [
+                "aunt",
+                "brother",
+                "niece",
+                "family"
+              ],
+              "answer": 2
+            },
+            {
+              "say": "family",
+              "options": [
+                "happy",
+                "photo",
+                "father",
+                "family"
+              ],
+              "answer": 3
+            },
+            {
+              "say": "aunt",
+              "options": [
+                "aunt",
+                "mom",
+                "dad",
+                "niece"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "type": "repeat",
+          "strand": "output",
+          "skills": [
+            "a1.speak.greetings_feelings"
+          ],
+          "items": [
+            {
+              "en": "Hi, Mom! Hi, Dad!",
+              "es": "¡Hola, mamá! ¡Hola, papá!"
+            },
+            {
+              "en": "I'm fine. I'm happy!",
+              "es": "Estoy bien. ¡Estoy contenta!"
+            },
+            {
+              "en": "My neighbor is very nice.",
+              "es": "Mi vecina es muy amable."
+            }
+          ]
+        },
+        {
+          "type": "roleplay",
+          "strand": "output",
+          "skills": [
+            "a1.speak.greetings_feelings",
+            "a1.vocab.family"
+          ],
+          "scenario_es": "Tu hermano te llama por video y te pasa a tu mamá. Salúdalos y cuéntales cómo estás.",
+          "persona": "Leo, the learner's friendly brother, on a video call. After two turns he passes the phone to Mom (Rosa), who asks how the learner is and if they are happy. Say who is speaking in brackets, for example [Mamá].",
+          "opening": "Hi! Look, it's me, Leo! How are you?",
+          "goals": [
+            "Saluda a tu hermano",
+            "Saluda a tu mamá con Hi, Mom!",
+            "Di cómo estás"
+          ],
+          "hint_es": "Puedes decir: Hi, Leo! / Hi, Mom! / I'm fine. I'm happy!",
+          "allowed_vocab": [
+            "mom",
+            "dad",
+            "brother",
+            "family",
+            "happy",
+            "fine",
+            "tired",
+            "how are you"
+          ],
+          "max_turns": 8
+        },
+        {
+          "type": "write",
+          "strand": "output",
+          "skills": [
+            "a1.write.personal_form",
+            "a1.vocab.family"
+          ],
+          "prompt_es": "Escribe los nombres de 3 personas de tu familia y qué son tuyas. Ejemplo: Rosa – my mom.",
+          "min_words": 9,
+          "model_en": "Rosa is my mom. Jorge is my dad. Leo is my brother."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title_es": "Su nombre es…",
+      "activities": [
+        {
+          "type": "vocab_intro",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.possessive_adj"
+          ],
+          "terms": [
+            "my",
+            "your",
+            "his",
+            "her",
+            "photo",
+            "who",
+            "mother",
+            "father"
+          ]
+        },
+        {
+          "type": "story",
+          "strand": "input",
+          "skills": [
+            "a1.listen.personal_info",
+            "a1.grammar.possessive_adj"
+          ],
+          "title_es": "Episodio 10: Las fotos",
+          "intro_es": "Helen visita a Ana y ve una foto en la mesa.",
+          "lines": [
+            {
+              "speaker": "Helen",
+              "en": "Oh, what a nice photo! Who's this?",
+              "es": "¡Ay, qué bonita foto! ¿Quién es?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "This is my mother. Her name is Rosa.",
+              "es": "Es mi madre. Se llama Rosa."
+            },
+            {
+              "speaker": "Helen",
+              "en": "And is this your father?",
+              "es": "¿Y este es tu padre?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Yes. His name is Jorge. He's sixty.",
+              "es": "Sí. Se llama Jorge. Tiene sesenta."
+            },
+            {
+              "speaker": "Helen",
+              "en": "And the man with the little girl?",
+              "es": "¿Y el hombre con la niña?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "That's my brother, Leo. And his daughter, Sofi.",
+              "es": "Es mi hermano, Leo. Y su hija, Sofi."
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-03/e2-p1.svg",
+              "alt_es": "Helen sostiene una foto con un marco; Ana señala.",
+              "from_line": 0,
+              "to_line": 3
+            },
+            {
+              "img": "a1-03/e2-p2.svg",
+              "alt_es": "La foto de cerca: Rosa, Jorge, Leo y Sofi.",
+              "from_line": 4,
+              "to_line": 5
+            }
+          ]
+        },
+        {
+          "type": "grammar_tip",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.possessive_adj"
+          ],
+          "title_es": "His o her: depende de quién es dueño",
+          "body_es": "En español \"su\" sirve para todo, pero en inglés cambia: his es de él y her es de ella. Se fija en la persona dueña, no en la cosa: Leo y su hija = Leo and his daughter.",
+          "examples": [
+            {
+              "en": "My mother. Her name is Rosa.",
+              "es": "Mi madre. Su nombre es Rosa."
+            },
+            {
+              "en": "My father. His name is Jorge.",
+              "es": "Mi padre. Su nombre es Jorge."
+            },
+            {
+              "en": "Leo and his daughter.",
+              "es": "Leo y su hija."
+            },
+            {
+              "en": "Is this your father?",
+              "es": "¿Es tu padre?"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.possessive_adj"
+          ],
+          "items": [
+            {
+              "prompt_es": "This is my mother. ___ name is Rosa.",
+              "options": [
+                "His",
+                "Her",
+                "My"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "This is my father. ___ name is Jorge.",
+              "options": [
+                "His",
+                "Her",
+                "Your"
+              ],
+              "answer": 0
+            },
+            {
+              "prompt_es": "Leo and ___ daughter, Sofi.",
+              "options": [
+                "her",
+                "his",
+                "their"
+              ],
+              "answer": 1,
+              "explanation_es": "La hija es de Leo (él): his."
+            },
+            {
+              "prompt_es": "Preguntas a Helen: ¿Es tu hijo?",
+              "options": [
+                "Is this his son?",
+                "Is this your son?",
+                "Is this my son?"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "Sofi and ___ cat.",
+              "options": [
+                "his",
+                "her",
+                "your"
+              ],
+              "answer": 1,
+              "explanation_es": "El gato es de Sofi (ella): her."
+            }
+          ]
+        },
+        {
+          "type": "error_detective",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.possessive_adj"
+          ],
+          "items": [
+            {
+              "sentence": "Leo and her daughter.",
+              "wrong": "her",
+              "right": "his",
+              "explanation_es": "La hija es de Leo, que es hombre: his.",
+              "error_tag": "GRAM_PRONOUN_GENDER"
+            },
+            {
+              "sentence": "My mother. His name is Rosa.",
+              "wrong": "His",
+              "right": "Her",
+              "explanation_es": "Rosa es mujer: her name.",
+              "error_tag": "GRAM_PRONOUN_GENDER"
+            },
+            {
+              "sentence": "The name of my father is Jorge.",
+              "wrong": "The name of my father",
+              "right": "My father's name",
+              "explanation_es": "En inglés se dice My father's name is Jorge.",
+              "error_tag": "VOC_LITERAL_TRANSLATION"
+            },
+            {
+              "sentence": "Is this you father?",
+              "wrong": "you",
+              "right": "your",
+              "explanation_es": "Tu = your, con r.",
+              "error_tag": "SPELL_ORTHOGRAPHY"
+            }
+          ]
+        },
+        {
+          "type": "roleplay",
+          "strand": "output",
+          "skills": [
+            "a1.speak.introduce_self",
+            "a1.grammar.possessive_adj"
+          ],
+          "scenario_es": "Helen ve fotos de tu familia en tu teléfono y te pregunta quién es quién.",
+          "persona": "Helen Brooks, the kind neighbor. She points at people in the learner's (imaginary) photos and asks 'Who's this?' or 'Is this your mom?'. She sometimes asks 'What's his name?' or 'What's her name?'.",
+          "opening": "Oh, nice photos! Who's this?",
+          "goals": [
+            "Di quién es alguien con This is my…",
+            "Usa her name para una mujer",
+            "Usa his name para un hombre"
+          ],
+          "hint_es": "Puedes decir: This is my sister. Her name is… / This is my dad. His name is…",
+          "allowed_vocab": [
+            "my",
+            "your",
+            "his",
+            "her",
+            "mom",
+            "dad",
+            "mother",
+            "father",
+            "brother",
+            "sister",
+            "who",
+            "photo",
+            "name"
+          ],
+          "max_turns": 8
+        },
+        {
+          "type": "write",
+          "strand": "output",
+          "skills": [
+            "a1.write.personal_form",
+            "a1.grammar.possessive_adj"
+          ],
+          "prompt_es": "Describe una foto de tu familia: escribe quién es cada persona y su nombre con his o her.",
+          "min_words": 14,
+          "model_en": "This is my sister. Her name is Lucia. This is my uncle. His name is Pedro."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title_es": "Have y has",
+      "activities": [
+        {
+          "type": "vocab_intro",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.have_has",
+            "a1.vocab.family"
+          ],
+          "terms": [
+            "have",
+            "has",
+            "son",
+            "daughter",
+            "children",
+            "grandchildren",
+            "sister",
+            "cat"
+          ]
+        },
+        {
+          "type": "story",
+          "strand": "input",
+          "skills": [
+            "a1.listen.personal_info",
+            "a1.grammar.have_has"
+          ],
+          "title_es": "Episodio 11: La familia de Helen",
+          "intro_es": "Ahora Helen cuenta de su familia.",
+          "lines": [
+            {
+              "speaker": "Ana",
+              "en": "And you, Helen? Have you got children?",
+              "es": "¿Y usted, Helen? ¿Tiene hijos?"
+            },
+            {
+              "speaker": "Helen",
+              "en": "Yes! I have two sons, Mark and Paul.",
+              "es": "¡Sí! Tengo dos hijos, Mark y Paul."
+            },
+            {
+              "speaker": "Helen",
+              "en": "Mark has three daughters. Paul has two sons.",
+              "es": "Mark tiene tres hijas. Paul tiene dos hijos."
+            },
+            {
+              "speaker": "Ana",
+              "en": "So you have five grandchildren!",
+              "es": "¡Entonces tiene cinco nietos!"
+            },
+            {
+              "speaker": "Helen",
+              "en": "Yes, five! And a cat. His name is Mr. Whiskers.",
+              "es": "¡Sí, cinco! Y un gato. Se llama Mr. Whiskers."
+            },
+            {
+              "speaker": "Ana",
+              "en": "Ha! Sofi has a cat too.",
+              "es": "¡Ja! Sofi también tiene un gato."
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-03/e3-p1.svg",
+              "alt_es": "Helen muestra con los dedos el número cinco; Ana se sorprende.",
+              "from_line": 0,
+              "to_line": 3
+            },
+            {
+              "img": "a1-03/e3-p2.svg",
+              "alt_es": "Un gato gris duerme en el sofá; Helen y Ana se ríen.",
+              "from_line": 4,
+              "to_line": 5
+            }
+          ]
+        },
+        {
+          "type": "grammar_tip",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.have_has"
+          ],
+          "title_es": "I have, she has",
+          "body_es": "Have significa tener: I have, you have, we have, they have. Con he, she o un nombre de una persona cambia a has: Mark has three daughters. En la pregunta se oye mucho Have you got…?",
+          "examples": [
+            {
+              "en": "I have two sons.",
+              "es": "Tengo dos hijos."
+            },
+            {
+              "en": "Mark has three daughters.",
+              "es": "Mark tiene tres hijas."
+            },
+            {
+              "en": "Sofi has a cat.",
+              "es": "Sofi tiene un gato."
+            },
+            {
+              "en": "Have you got children?",
+              "es": "¿Tienes hijos?"
+            }
+          ]
+        },
+        {
+          "type": "order_sentence",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.have_has"
+          ],
+          "items": [
+            {
+              "en": "I have two sons.",
+              "es": "Tengo dos hijos."
+            },
+            {
+              "en": "Mark has three daughters.",
+              "es": "Mark tiene tres hijas."
+            },
+            {
+              "en": "Sofi has a cat too.",
+              "es": "Sofi también tiene un gato."
+            },
+            {
+              "en": "Have you got children?",
+              "es": "¿Tienes hijos?"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.have_has"
+          ],
+          "items": [
+            {
+              "prompt_es": "Helen ___ two sons.",
+              "options": [
+                "have",
+                "has",
+                "is"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "I ___ a brother.",
+              "options": [
+                "has",
+                "am",
+                "have"
+              ],
+              "answer": 2
+            },
+            {
+              "prompt_es": "Mark and Paul ___ children.",
+              "options": [
+                "have",
+                "has",
+                "is"
+              ],
+              "answer": 0,
+              "explanation_es": "Son dos personas (they): have."
+            },
+            {
+              "prompt_es": "Sofi ___ a cat.",
+              "options": [
+                "have",
+                "has",
+                "are"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "listen_tap",
+          "strand": "input",
+          "skills": [
+            "a1.vocab.family"
+          ],
+          "items": [
+            {
+              "say": "grandchildren",
+              "options": [
+                "children",
+                "grandchildren",
+                "daughter",
+                "sister"
+              ],
+              "answer": 1
+            },
+            {
+              "say": "daughter",
+              "options": [
+                "daughter",
+                "son",
+                "father",
+                "mother"
+              ],
+              "answer": 0
+            },
+            {
+              "say": "son",
+              "options": [
+                "sun",
+                "sister",
+                "son",
+                "cat"
+              ],
+              "answer": 2
+            },
+            {
+              "say": "children",
+              "options": [
+                "grandchildren",
+                "daughter",
+                "family",
+                "children"
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "type": "roleplay",
+          "strand": "output",
+          "skills": [
+            "a1.speak.ask_personal",
+            "a1.grammar.have_has"
+          ],
+          "scenario_es": "Conversas con Sam en el hospital sobre las familias. Pregúntale si tiene hijos o hermanos y cuéntale de la tuya.",
+          "persona": "Sam Reyes, the nurse from the Philippines. He has two sisters and one brother, and a daughter called Mia who is four. He asks 'Have you got brothers or sisters?' and 'Have you got children?'.",
+          "opening": "Hey! Is that your family on your phone? Have you got brothers or sisters?",
+          "goals": [
+            "Di cuántos hermanos o hijos tienes con I have",
+            "Pregúntale a Sam si tiene hijos",
+            "Di algo de una persona con has"
+          ],
+          "hint_es": "Puedes decir: I have one brother. / Have you got children? / My brother has a daughter.",
+          "allowed_vocab": [
+            "have",
+            "has",
+            "brother",
+            "sister",
+            "son",
+            "daughter",
+            "children",
+            "have you got",
+            "one",
+            "two",
+            "three"
+          ],
+          "max_turns": 8
+        },
+        {
+          "type": "write",
+          "strand": "output",
+          "skills": [
+            "a1.write.personal_form",
+            "a1.grammar.have_has"
+          ],
+          "prompt_es": "Escribe 3 frases sobre tu familia: una con I have y dos con has.",
+          "min_words": 12,
+          "model_en": "I have two sisters. My sister Ana has a son. My dad has a dog."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title_es": "Familias grandes y pequeñas",
+      "activities": [
+        {
+          "type": "vocab_intro",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.plural_nouns"
+          ],
+          "terms": [
+            "big",
+            "small",
+            "their",
+            "husband",
+            "wife",
+            "children"
+          ]
+        },
+        {
+          "type": "story",
+          "strand": "input",
+          "skills": [
+            "a1.listen.personal_info",
+            "a1.grammar.plural_nouns"
+          ],
+          "title_es": "Episodio 12: ¿Grande o pequeña?",
+          "intro_es": "Helen y Ana comparan sus familias.",
+          "lines": [
+            {
+              "speaker": "Helen",
+              "en": "My sons live in Dallas. Their names are Mark and Paul.",
+              "es": "Mis hijos viven en Dallas. Se llaman Mark y Paul."
+            },
+            {
+              "speaker": "Helen",
+              "en": "Their wives are Jen and Maria. My family is big!",
+              "es": "Sus esposas son Jen y María. ¡Mi familia es grande!"
+            },
+            {
+              "speaker": "Ana",
+              "en": "My family is small. My mom, my dad, my brother and my niece.",
+              "es": "Mi familia es pequeña. Mi mamá, mi papá, mi hermano y mi sobrina."
+            },
+            {
+              "speaker": "Helen",
+              "en": "Is Leo married?",
+              "es": "¿Leo está casado?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "No, he isn't. He has Sofi, and two cats!",
+              "es": "No. Tiene a Sofi, ¡y dos gatos!"
+            },
+            {
+              "speaker": "Helen",
+              "en": "Two cats! Cats are great.",
+              "es": "¡Dos gatos! Los gatos son geniales."
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-03/e4-p1.svg",
+              "alt_es": "Helen con un álbum de fotos lleno de personas.",
+              "from_line": 0,
+              "to_line": 2
+            },
+            {
+              "img": "a1-03/e4-p2.svg",
+              "alt_es": "Ana enseña en su teléfono una foto de Leo, Sofi y dos gatos.",
+              "from_line": 3,
+              "to_line": 5
+            }
+          ]
+        },
+        {
+          "type": "grammar_tip",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.plural_nouns",
+            "a1.grammar.possessive_adj"
+          ],
+          "title_es": "Plurales y their",
+          "body_es": "Casi todos los plurales llevan s: sons, cats, sisters. Algunos cambian: child → children, wife → wives, man → men. Their es \"su\" cuando los dueños son varios: Their names are Mark and Paul.",
+          "examples": [
+            {
+              "en": "one son, two sons",
+              "es": "un hijo, dos hijos"
+            },
+            {
+              "en": "one child, two children",
+              "es": "un niño, dos niños"
+            },
+            {
+              "en": "one wife, two wives",
+              "es": "una esposa, dos esposas"
+            },
+            {
+              "en": "Their names are Mark and Paul.",
+              "es": "Sus nombres son Mark y Paul."
+            }
+          ]
+        },
+        {
+          "type": "memory",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.plural_nouns"
+          ],
+          "pairs": [
+            {
+              "en": "son",
+              "es": "sons"
+            },
+            {
+              "en": "child",
+              "es": "children"
+            },
+            {
+              "en": "wife",
+              "es": "wives"
+            },
+            {
+              "en": "cat",
+              "es": "cats"
+            },
+            {
+              "en": "sister",
+              "es": "sisters"
+            },
+            {
+              "en": "man",
+              "es": "men"
+            }
+          ]
+        },
+        {
+          "type": "dictation",
+          "strand": "input",
+          "skills": [
+            "a1.grammar.plural_nouns",
+            "a1.vocab.family"
+          ],
+          "items": [
+            {
+              "en": "two cats",
+              "es": "dos gatos"
+            },
+            {
+              "en": "my sons",
+              "es": "mis hijos"
+            },
+            {
+              "en": "their children",
+              "es": "sus hijos (de ellos)"
+            },
+            {
+              "en": "a big family",
+              "es": "una familia grande"
+            }
+          ]
+        },
+        {
+          "type": "repeat",
+          "strand": "output",
+          "skills": [
+            "a1.speak.introduce_self",
+            "a1.vocab.family"
+          ],
+          "items": [
+            {
+              "en": "My family is small.",
+              "es": "Mi familia es pequeña."
+            },
+            {
+              "en": "I have two sisters and one brother.",
+              "es": "Tengo dos hermanas y un hermano."
+            },
+            {
+              "en": "Their names are Mark and Paul.",
+              "es": "Se llaman Mark y Paul. (th de their: la lengua entre los dientes.)"
+            }
+          ]
+        },
+        {
+          "type": "write",
+          "strand": "output",
+          "skills": [
+            "a1.write.personal_form",
+            "a1.grammar.plural_nouns"
+          ],
+          "prompt_es": "¿Tu familia es grande o pequeña? Escribe 3 frases con plurales (sisters, children…).",
+          "min_words": 14,
+          "model_en": "My family is big. I have three sisters and two brothers. My sisters have five children."
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title_es": "Fluidez: mi familia",
+      "activities": [
+        {
+          "type": "story",
+          "strand": "fluency",
+          "skills": [
+            "a1.listen.personal_info"
+          ],
+          "title_es": "Ana's family (completo)",
+          "intro_es": "Escucha de corrido lo que pasó esta semana.",
+          "continuous": true,
+          "lines": [
+            {
+              "speaker": "Leo",
+              "en": "Hi, Ana! Look, it's Mom and Dad!",
+              "es": "¡Hola, Ana! ¡Mira, son mamá y papá!"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Hi, Mom! Hi, Dad! I'm happy!",
+              "es": "¡Hola, mamá! ¡Hola, papá! ¡Estoy contenta!"
+            },
+            {
+              "speaker": "Sofi",
+              "en": "Hi, Aunt Ana!",
+              "es": "¡Hola, tía Ana!"
+            },
+            {
+              "speaker": "Ana",
+              "en": "This is my mother. Her name is Rosa. This is my father. His name is Jorge.",
+              "es": "Ella es mi madre. Se llama Rosa. Él es mi padre. Se llama Jorge."
+            },
+            {
+              "speaker": "Helen",
+              "en": "I have two sons and five grandchildren. And a cat!",
+              "es": "Tengo dos hijos y cinco nietos. ¡Y un gato!"
+            },
+            {
+              "speaker": "Ana",
+              "en": "My family is small. Leo has a daughter and two cats.",
+              "es": "Mi familia es pequeña. Leo tiene una hija y dos gatos."
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-03/e1-p1.svg",
+              "alt_es": "La videollamada con la familia.",
+              "from_line": 0,
+              "to_line": 1
+            },
+            {
+              "img": "a1-03/e1-p2.svg",
+              "alt_es": "Sofi saluda.",
+              "from_line": 2,
+              "to_line": 2
+            },
+            {
+              "img": "a1-03/e2-p2.svg",
+              "alt_es": "La foto de la familia de Ana.",
+              "from_line": 3,
+              "to_line": 3
+            },
+            {
+              "img": "a1-03/e3-p1.svg",
+              "alt_es": "Helen habla de su familia.",
+              "from_line": 4,
+              "to_line": 4
+            },
+            {
+              "img": "a1-03/e4-p2.svg",
+              "alt_es": "Leo, Sofi y los gatos.",
+              "from_line": 5,
+              "to_line": 5
+            }
+          ]
+        },
+        {
+          "type": "listen_tap",
+          "strand": "fluency",
+          "skills": [
+            "a1.vocab.family",
+            "a1.grammar.possessive_adj"
+          ],
+          "items": [
+            {
+              "say": "her name",
+              "options": [
+                "her name",
+                "his name",
+                "my name",
+                "your name"
+              ],
+              "answer": 0
+            },
+            {
+              "say": "wives",
+              "options": [
+                "wife",
+                "wives",
+                "white",
+                "with"
+              ],
+              "answer": 1
+            },
+            {
+              "say": "daughter",
+              "options": [
+                "doctor",
+                "dad",
+                "daughter",
+                "door"
+              ],
+              "answer": 2
+            },
+            {
+              "say": "has",
+              "options": [
+                "have",
+                "his",
+                "her",
+                "has"
+              ],
+              "answer": 3
+            },
+            {
+              "say": "their",
+              "options": [
+                "their",
+                "her",
+                "they",
+                "three"
+              ],
+              "answer": 0
+            },
+            {
+              "say": "small",
+              "options": [
+                "big",
+                "small",
+                "smile",
+                "son"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "speak_rounds",
+          "strand": "fluency",
+          "skills": [
+            "a1.speak.introduce_self",
+            "a1.grammar.have_has"
+          ],
+          "prompt_es": "Presenta a tu familia: quiénes son, sus nombres (his / her name) y quién tiene hijos (has). Cuéntalo tres veces, cada vez con menos tiempo.",
+          "support_en": [
+            "My family is big / small.",
+            "This is my… Her / His name is…",
+            "I have…",
+            "My brother has…"
+          ],
+          "rounds_seconds": [
+            60,
+            45,
+            30
+          ]
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title_es": "Repaso y mini examen",
+      "activities": [
+        {
+          "type": "memory",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.family"
+          ],
+          "pairs": [
+            {
+              "en": "niece",
+              "es": "sobrina"
+            },
+            {
+              "en": "grandchildren",
+              "es": "nietos"
+            },
+            {
+              "en": "daughter",
+              "es": "hija"
+            },
+            {
+              "en": "husband",
+              "es": "esposo"
+            },
+            {
+              "en": "aunt",
+              "es": "tía"
+            },
+            {
+              "en": "brother",
+              "es": "hermano"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "strand": "input",
+          "skills": [
+            "a1.listen.personal_info",
+            "a1.vocab.family",
+            "a1.grammar.possessive_adj",
+            "a1.grammar.have_has",
+            "a1.grammar.plural_nouns"
+          ],
+          "exam": true,
+          "items": [
+            {
+              "prompt_es": "Escucha. ¿Cómo se llama la mamá de Ana?",
+              "en": "This is my mother. Her name is Rosa.",
+              "options": [
+                "Sofi",
+                "Rosa",
+                "Helen"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "Escucha. ¿Cuántos nietos tiene Helen?",
+              "en": "I have five grandchildren.",
+              "options": [
+                "2",
+                "3",
+                "5"
+              ],
+              "answer": 2
+            },
+            {
+              "prompt_es": "Escucha. ¿Quién es Sofi?",
+              "en": "Sofi is my niece.",
+              "options": [
+                "la sobrina de Ana",
+                "la hermana de Ana",
+                "la mamá de Ana"
+              ],
+              "answer": 0
+            },
+            {
+              "prompt_es": "This is my dad. ___ name is Jorge.",
+              "options": [
+                "Her",
+                "His",
+                "Their"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "Leo ___ a daughter.",
+              "options": [
+                "have",
+                "has",
+                "is"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "El plural de child es:",
+              "options": [
+                "childs",
+                "children",
+                "childes"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "Mark and Paul are Helen's sons. ___ wives are Jen and Maria.",
+              "options": [
+                "Their",
+                "His",
+                "Her"
+              ],
+              "answer": 0
+            },
+            {
+              "prompt_es": "¿Qué significa aunt?",
+              "options": [
+                "abuela",
+                "tía",
+                "sobrina"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "repeat",
+          "strand": "output",
+          "skills": [
+            "a1.speak.introduce_self"
+          ],
+          "items": [
+            {
+              "en": "This is my mother. Her name is Rosa.",
+              "es": "Es mi madre. Se llama Rosa."
+            },
+            {
+              "en": "My brother has a daughter.",
+              "es": "Mi hermano tiene una hija."
+            }
+          ]
+        },
+        {
+          "type": "write",
+          "strand": "output",
+          "skills": [
+            "a1.write.personal_form"
+          ],
+          "prompt_es": "Escribe 3 frases sobre tu familia: quiénes son, sus nombres y si tienen hijos.",
+          "min_words": 14,
+          "model_en": "My family is small. My mom's name is Carmen. My brother has two children."
+        }
+      ]
+    }
+  ]
+}

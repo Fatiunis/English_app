@@ -1,0 +1,1763 @@
+{
+  "code": "a1-01",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "order": 1,
+  "title_en": "Hi, I'm Ana",
+  "title_es": "Hola, soy Ana",
+  "summary_es": "Ana llega a su nuevo edificio en Houston y conoce a su vecina.",
+  "can_do": [
+    "Puedo saludar y presentarme",
+    "Puedo deletrear mi nombre",
+    "Puedo dar mi número de teléfono",
+    "Puedo preguntar y decir cómo estoy"
+  ],
+  "cast": [
+    {
+      "name": "Ana",
+      "role_es": "Enfermera de Quetzaltenango que se muda a Houston"
+    },
+    {
+      "name": "Helen",
+      "role_es": "Vecina de Ana, apartamento 4"
+    },
+    {
+      "name": "Kim",
+      "role_es": "Recepcionista del edificio"
+    },
+    {
+      "name": "Leo",
+      "role_es": "Hermano de Ana, vive en Guatemala"
+    }
+  ],
+  "vocab": [
+    {
+      "term": "hi",
+      "es": "hola",
+      "example": "Hi! I'm Ana.",
+      "emoji": "👋"
+    },
+    {
+      "term": "hello",
+      "es": "hola",
+      "example": "Hello, Helen.",
+      "emoji": "👋"
+    },
+    {
+      "term": "bye",
+      "es": "adiós",
+      "example": "Bye, Ana!",
+      "emoji": "👋"
+    },
+    {
+      "term": "I'm",
+      "es": "yo soy / yo estoy",
+      "example": "I'm Ana.",
+      "emoji": "🙋"
+    },
+    {
+      "term": "you're",
+      "es": "tú eres / tú estás",
+      "example": "You're welcome.",
+      "emoji": "👉"
+    },
+    {
+      "term": "nice to meet you",
+      "es": "mucho gusto",
+      "example": "Nice to meet you, Ana.",
+      "emoji": "🤝"
+    },
+    {
+      "term": "neighbor",
+      "es": "vecino, vecina",
+      "example": "We're neighbors!",
+      "emoji": "🏘️"
+    },
+    {
+      "term": "apartment",
+      "es": "apartamento",
+      "example": "I'm in apartment 5.",
+      "emoji": "🏢"
+    },
+    {
+      "term": "welcome",
+      "es": "bienvenido, bienvenida",
+      "example": "Welcome to the building!",
+      "emoji": "🎉"
+    },
+    {
+      "term": "thank you",
+      "es": "gracias",
+      "example": "Thank you, Helen.",
+      "emoji": "🙏"
+    },
+    {
+      "term": "good morning",
+      "es": "buenos días",
+      "example": "Good morning, Ana!",
+      "emoji": "🌅"
+    },
+    {
+      "term": "name",
+      "es": "nombre",
+      "example": "What's your name?",
+      "emoji": "🏷️"
+    },
+    {
+      "term": "first name",
+      "es": "nombre (de pila)",
+      "example": "My first name is Ana.",
+      "emoji": "🏷️"
+    },
+    {
+      "term": "last name",
+      "es": "apellido",
+      "example": "My last name is Morales.",
+      "emoji": "🏷️"
+    },
+    {
+      "term": "spell",
+      "es": "deletrear, escribir letra por letra",
+      "example": "How do you spell your last name?",
+      "emoji": "🔤"
+    },
+    {
+      "term": "please",
+      "es": "por favor",
+      "example": "What's your name, please?",
+      "emoji": "🙏"
+    },
+    {
+      "term": "sorry",
+      "es": "perdón, lo siento",
+      "example": "Sorry! A-N-A.",
+      "emoji": "😅"
+    },
+    {
+      "term": "key",
+      "es": "llave",
+      "example": "Here's your key.",
+      "emoji": "🔑"
+    },
+    {
+      "term": "phone number",
+      "es": "número de teléfono",
+      "example": "What's your phone number?",
+      "emoji": "📱"
+    },
+    {
+      "term": "zero",
+      "es": "cero",
+      "example": "Zero, one, two.",
+      "emoji": "0️⃣"
+    },
+    {
+      "term": "one",
+      "es": "uno",
+      "example": "One N.",
+      "emoji": "1️⃣"
+    },
+    {
+      "term": "two",
+      "es": "dos",
+      "emoji": "2️⃣"
+    },
+    {
+      "term": "three",
+      "es": "tres",
+      "emoji": "3️⃣"
+    },
+    {
+      "term": "four",
+      "es": "cuatro",
+      "example": "I'm in apartment 4.",
+      "emoji": "4️⃣"
+    },
+    {
+      "term": "five",
+      "es": "cinco",
+      "example": "I'm in apartment 5.",
+      "emoji": "5️⃣"
+    },
+    {
+      "term": "six",
+      "es": "seis",
+      "emoji": "6️⃣"
+    },
+    {
+      "term": "seven",
+      "es": "siete",
+      "emoji": "7️⃣"
+    },
+    {
+      "term": "eight",
+      "es": "ocho",
+      "emoji": "8️⃣"
+    },
+    {
+      "term": "nine",
+      "es": "nueve",
+      "emoji": "9️⃣"
+    },
+    {
+      "term": "ten",
+      "es": "diez",
+      "emoji": "🔟"
+    },
+    {
+      "term": "how are you?",
+      "es": "¿cómo estás?",
+      "example": "Good morning! How are you?",
+      "emoji": "🙂"
+    },
+    {
+      "term": "fine",
+      "es": "bien",
+      "example": "I'm fine, thanks.",
+      "emoji": "🙂"
+    },
+    {
+      "term": "good",
+      "es": "bien, bueno",
+      "example": "I'm good.",
+      "emoji": "👍"
+    },
+    {
+      "term": "tired",
+      "es": "cansado, cansada",
+      "example": "Are you tired?",
+      "emoji": "🥱"
+    },
+    {
+      "term": "a little",
+      "es": "un poco",
+      "example": "Yes, a little.",
+      "emoji": "🤏"
+    },
+    {
+      "term": "good afternoon",
+      "es": "buenas tardes",
+      "example": "Good afternoon, Kim.",
+      "emoji": "☀️"
+    },
+    {
+      "term": "good night",
+      "es": "buenas noches (al despedirse)",
+      "example": "Good night, Leo!",
+      "emoji": "🌙"
+    }
+  ],
+  "roleplay": {
+    "scenario_es": "Es tu primer día en un edificio nuevo. Durante el día saludas a tres personas: tu vecina Helen en la mañana, Kim en la recepción en la tarde y tu hermano Leo por mensaje de voz en la noche.",
+    "persona": "You play three short scenes in order. Scene 1: Helen Brooks, a kind 70-year-old neighbor, in the hallway in the morning. Scene 2: Kim, the friendly building receptionist, in the afternoon. Scene 3: Leo, the learner's brother, answering a voice message at night. Say which scene starts with one short line in Spanish in brackets, for example [Escena 2: Kim, en la tarde].",
+    "opening": "Good morning! How are you?",
+    "goals": [
+      "Saluda a Helen en la mañana y responde cómo estás",
+      "Saluda a Kim en la tarde con good afternoon",
+      "Despídete de Leo en la noche con good night"
+    ],
+    "hint_es": "Puedes decir: Good morning! I'm fine, thanks. And you? / Good afternoon, Kim! / Good night, Leo!",
+    "allowed_vocab": [
+      "good morning",
+      "good afternoon",
+      "good night",
+      "how are you",
+      "fine",
+      "good",
+      "tired",
+      "a little",
+      "thanks",
+      "and you",
+      "bye"
+    ],
+    "max_turns": 12
+  },
+  "lessons": [
+    {
+      "n": 1,
+      "title_es": "La vecina nueva",
+      "activities": [
+        {
+          "type": "vocab_intro",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.greetings"
+          ],
+          "terms": [
+            "hi",
+            "I'm",
+            "nice to meet you",
+            "neighbor",
+            "apartment",
+            "welcome",
+            "thank you",
+            "bye"
+          ]
+        },
+        {
+          "type": "story",
+          "strand": "input",
+          "skills": [
+            "a1.listen.personal_info",
+            "a1.vocab.greetings"
+          ],
+          "title_es": "Episodio 1: La vecina nueva",
+          "intro_es": "Ana llega con sus cajas al edificio donde va a vivir en Houston. Una señora sale del apartamento de al lado.",
+          "lines": [
+            {
+              "speaker": "Helen",
+              "en": "Hi! Are you the new neighbor?",
+              "es": "¡Hola! ¿Eres la vecina nueva?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Yes! Hi, I'm Ana. Ana Morales.",
+              "es": "¡Sí! Hola, soy Ana. Ana Morales."
+            },
+            {
+              "speaker": "Helen",
+              "en": "Nice to meet you, Ana. I'm Helen Brooks.",
+              "es": "Mucho gusto, Ana. Soy Helen Brooks."
+            },
+            {
+              "speaker": "Ana",
+              "en": "Nice to meet you too, Mrs. Brooks.",
+              "es": "Mucho gusto también, señora Brooks."
+            },
+            {
+              "speaker": "Helen",
+              "en": "Please, call me Helen. I'm in apartment 4.",
+              "es": "Por favor, dime Helen. Estoy en el apartamento 4."
+            },
+            {
+              "speaker": "Ana",
+              "en": "I'm in apartment 5.",
+              "es": "Yo estoy en el apartamento 5."
+            },
+            {
+              "speaker": "Helen",
+              "en": "Oh, we're neighbors! Welcome!",
+              "es": "¡Ah, somos vecinas! ¡Bienvenida!"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Thank you, Helen. Bye!",
+              "es": "Gracias, Helen. ¡Adiós!"
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-01/e1-p1.svg",
+              "alt_es": "Ana carga cajas frente a la puerta de su edificio; Helen la saluda desde su puerta.",
+              "from_line": 0,
+              "to_line": 1
+            },
+            {
+              "img": "a1-01/e1-p2.svg",
+              "alt_es": "Ana y Helen se dan la mano en el pasillo.",
+              "from_line": 2,
+              "to_line": 4
+            },
+            {
+              "img": "a1-01/e1-p3.svg",
+              "alt_es": "Las puertas 4 y 5, una al lado de la otra; Ana se despide con la mano.",
+              "from_line": 5,
+              "to_line": 7
+            }
+          ]
+        },
+        {
+          "type": "grammar_tip",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.be_present"
+          ],
+          "title_es": "I'm = yo soy, yo estoy",
+          "body_es": "En inglés siempre se dice quién hace la acción: no basta con \"am Ana\", hay que decir I'm Ana. I'm es la forma corta de I am, y you're la de you are. Al hablar casi siempre se usa la forma corta.",
+          "examples": [
+            {
+              "en": "I'm Ana.",
+              "es": "Soy Ana."
+            },
+            {
+              "en": "I'm in apartment 5.",
+              "es": "Estoy en el apartamento 5."
+            },
+            {
+              "en": "We're neighbors.",
+              "es": "Somos vecinas."
+            },
+            {
+              "en": "You're welcome.",
+              "es": "De nada."
+            }
+          ]
+        },
+        {
+          "type": "repeat",
+          "strand": "output",
+          "skills": [
+            "a1.speak.introduce_self"
+          ],
+          "items": [
+            {
+              "en": "Hi, I'm Ana.",
+              "es": "Hola, soy Ana."
+            },
+            {
+              "en": "Nice to meet you.",
+              "es": "Mucho gusto."
+            },
+            {
+              "en": "I'm in apartment 5.",
+              "es": "Estoy en el apartamento 5."
+            },
+            {
+              "en": "Hello, Helen.",
+              "es": "Hola, Helen. (La h de hello y Helen suena como una j muy suave.)"
+            }
+          ]
+        },
+        {
+          "type": "listen_tap",
+          "strand": "input",
+          "skills": [
+            "a1.vocab.greetings"
+          ],
+          "items": [
+            {
+              "say": "neighbor",
+              "options": [
+                "neighbor",
+                "apartment",
+                "welcome",
+                "bye"
+              ],
+              "answer": 0
+            },
+            {
+              "say": "apartment",
+              "options": [
+                "thank you",
+                "apartment",
+                "neighbor",
+                "hi"
+              ],
+              "answer": 1
+            },
+            {
+              "say": "nice to meet you",
+              "options": [
+                "thank you",
+                "welcome",
+                "nice to meet you",
+                "bye"
+              ],
+              "answer": 2
+            },
+            {
+              "say": "welcome",
+              "options": [
+                "hi",
+                "bye",
+                "neighbor",
+                "welcome"
+              ],
+              "answer": 3
+            },
+            {
+              "say": "thank you",
+              "options": [
+                "thank you",
+                "nice to meet you",
+                "I'm",
+                "apartment"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "type": "order_sentence",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.be_present"
+          ],
+          "items": [
+            {
+              "en": "I'm in apartment 5.",
+              "es": "Estoy en el apartamento 5."
+            },
+            {
+              "en": "Nice to meet you, Helen.",
+              "es": "Mucho gusto, Helen."
+            },
+            {
+              "en": "Oh, we're neighbors!",
+              "es": "¡Ah, somos vecinas!"
+            }
+          ]
+        },
+        {
+          "type": "roleplay",
+          "strand": "output",
+          "skills": [
+            "a1.speak.introduce_self",
+            "a1.grammar.be_present"
+          ],
+          "scenario_es": "Eres nuevo en un edificio y una vecina te saluda en el pasillo.",
+          "persona": "Helen Brooks, a kind 70-year-old neighbor in apartment 4. She speaks slowly and warmly.",
+          "opening": "Hi! Are you the new neighbor?",
+          "goals": [
+            "Saluda",
+            "Di tu nombre",
+            "Di el número de tu apartamento"
+          ],
+          "hint_es": "Puedes decir: Hi, I'm… / I'm in apartment…",
+          "allowed_vocab": [
+            "hi",
+            "hello",
+            "I'm",
+            "you're",
+            "nice to meet you",
+            "neighbor",
+            "apartment",
+            "welcome",
+            "thank you",
+            "bye",
+            "one",
+            "two",
+            "three",
+            "four",
+            "five",
+            "six",
+            "seven",
+            "eight",
+            "nine",
+            "ten"
+          ],
+          "max_turns": 8
+        },
+        {
+          "type": "write",
+          "strand": "output",
+          "skills": [
+            "a1.write.personal_form"
+          ],
+          "prompt_es": "Escribe un mensaje corto para tu nuevo vecino: salúdalo, di tu nombre y el número de tu apartamento.",
+          "min_words": 8,
+          "model_en": "Hi! I'm Diego. I'm in apartment 3. Nice to meet you!"
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title_es": "¿Cómo se escribe?",
+      "activities": [
+        {
+          "type": "vocab_intro",
+          "strand": "form",
+          "skills": [
+            "a1.listen.personal_info"
+          ],
+          "terms": [
+            "good morning",
+            "name",
+            "first name",
+            "last name",
+            "spell",
+            "please",
+            "sorry",
+            "key"
+          ]
+        },
+        {
+          "type": "story",
+          "strand": "input",
+          "skills": [
+            "a1.listen.personal_info",
+            "a1.pron.alphabet"
+          ],
+          "title_es": "Episodio 2: En la oficina del edificio",
+          "intro_es": "Ana va a la oficina del edificio por la llave de su apartamento. Kim, la recepcionista, le pide sus datos.",
+          "lines": [
+            {
+              "speaker": "Kim",
+              "en": "Good morning. What's your name, please?",
+              "es": "Buenos días. ¿Cómo te llamas, por favor?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Ana Morales.",
+              "es": "Ana Morales."
+            },
+            {
+              "speaker": "Kim",
+              "en": "How do you spell your last name?",
+              "es": "¿Cómo se escribe tu apellido?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "M-O-R-A-L-E-S.",
+              "es": "M-O-R-A-L-E-S."
+            },
+            {
+              "speaker": "Kim",
+              "en": "Thank you. And your first name? A-N-N-A?",
+              "es": "Gracias. ¿Y tu nombre? ¿A-N-N-A?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "No, A-N-A. One N.",
+              "es": "No, A-N-A. Con una sola N."
+            },
+            {
+              "speaker": "Kim",
+              "en": "Sorry! OK, here's your key.",
+              "es": "¡Perdón! Bueno, aquí está tu llave."
+            },
+            {
+              "speaker": "Ana",
+              "en": "Thank you!",
+              "es": "¡Gracias!"
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-01/e2-p1.svg",
+              "alt_es": "Kim, detrás del mostrador de la oficina, saluda a Ana.",
+              "from_line": 0,
+              "to_line": 2
+            },
+            {
+              "img": "a1-01/e2-p2.svg",
+              "alt_es": "Ana deletrea su apellido; las letras M-O-R-A-L-E-S aparecen en un globo.",
+              "from_line": 3,
+              "to_line": 5
+            },
+            {
+              "img": "a1-01/e2-p3.svg",
+              "alt_es": "Kim le da una llave a Ana, que sonríe.",
+              "from_line": 6,
+              "to_line": 7
+            }
+          ]
+        },
+        {
+          "type": "grammar_tip",
+          "strand": "form",
+          "skills": [
+            "a1.pron.alphabet"
+          ],
+          "title_es": "El alfabeto: las letras que más confunden",
+          "body_es": "En inglés la A se dice \"ei\", la E se dice \"i\" y la I se dice \"ai\". La G suena \"yi\" y la J suena \"yei\". Para decir dos letras iguales se puede decir \"double\": double N.",
+          "examples": [
+            {
+              "en": "A, E, I",
+              "es": "ei, i, ai"
+            },
+            {
+              "en": "G, J",
+              "es": "yi, yei"
+            },
+            {
+              "en": "H, W, Y",
+              "es": "eich, dábliu, uai"
+            },
+            {
+              "en": "A-N-A",
+              "es": "ei, en, ei"
+            }
+          ]
+        },
+        {
+          "type": "twin_sounds",
+          "strand": "form",
+          "skills": [
+            "a1.pron.alphabet"
+          ],
+          "items": [
+            {
+              "a": "E",
+              "b": "I",
+              "say": "E"
+            },
+            {
+              "a": "E",
+              "b": "I",
+              "say": "I"
+            },
+            {
+              "a": "G",
+              "b": "J",
+              "say": "G"
+            },
+            {
+              "a": "G",
+              "b": "J",
+              "say": "J"
+            },
+            {
+              "a": "A",
+              "b": "E",
+              "say": "A"
+            },
+            {
+              "a": "A",
+              "b": "I",
+              "say": "I"
+            }
+          ]
+        },
+        {
+          "type": "listen_tap",
+          "strand": "input",
+          "skills": [
+            "a1.pron.alphabet",
+            "a1.listen.numbers_spelling"
+          ],
+          "items": [
+            {
+              "say": "M-O-R-A-L-E-S",
+              "options": [
+                "MORALES",
+                "MORELES",
+                "MURALES",
+                "MORALIS"
+              ],
+              "answer": 0
+            },
+            {
+              "say": "G-A-R-C-I-A",
+              "options": [
+                "JARCIA",
+                "GARCIA",
+                "GERCIA",
+                "GARCEA"
+              ],
+              "answer": 1
+            },
+            {
+              "say": "L-O-P-E-Z",
+              "options": [
+                "LOPIZ",
+                "LOPES",
+                "LOPEZ",
+                "LUPEZ"
+              ],
+              "answer": 2
+            },
+            {
+              "say": "J-U-A-N",
+              "options": [
+                "GUAN",
+                "JUAN",
+                "JUEN",
+                "YUAN"
+              ],
+              "answer": 1
+            },
+            {
+              "say": "D-I-E-G-O",
+              "options": [
+                "DEIGO",
+                "DIEJO",
+                "DIAGO",
+                "DIEGO"
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "type": "dictation",
+          "strand": "input",
+          "skills": [
+            "a1.listen.numbers_spelling",
+            "a1.write.personal_form"
+          ],
+          "items": [
+            {
+              "en": "key",
+              "es": "llave"
+            },
+            {
+              "en": "name",
+              "es": "nombre"
+            },
+            {
+              "en": "please",
+              "es": "por favor"
+            },
+            {
+              "en": "sorry",
+              "es": "perdón"
+            },
+            {
+              "en": "last name",
+              "es": "apellido"
+            }
+          ]
+        },
+        {
+          "type": "roleplay",
+          "strand": "output",
+          "skills": [
+            "a1.speak.ask_personal",
+            "a1.pron.alphabet"
+          ],
+          "scenario_es": "Llegas a la oficina de tu edificio para recoger tu llave. Kim te pide tu nombre y que lo deletrees.",
+          "persona": "Kim, the friendly building receptionist. She writes the learner's name. If the learner says a letter that sounds unclear (E/I, G/J), she asks back, for example \"I? Or E?\", so the learner can correct it. At the end she gives the key.",
+          "opening": "Good morning. What's your name, please?",
+          "goals": [
+            "Di tu nombre y apellido",
+            "Deletrea tu apellido",
+            "Da las gracias cuando recibes la llave"
+          ],
+          "hint_es": "Puedes decir: My name is… / It's… (y las letras una por una) / Thank you!",
+          "allowed_vocab": [
+            "good morning",
+            "name",
+            "first name",
+            "last name",
+            "spell",
+            "please",
+            "sorry",
+            "key",
+            "thank you",
+            "here's",
+            "double"
+          ],
+          "max_turns": 8
+        },
+        {
+          "type": "write",
+          "strand": "output",
+          "skills": [
+            "a1.write.personal_form"
+          ],
+          "prompt_es": "Completa la ficha del edificio en inglés con frases completas: tu nombre, tu apellido y cómo se deletrea tu apellido.",
+          "min_words": 10,
+          "model_en": "My first name is Diego. My last name is Perez. P-E-R-E-Z."
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title_es": "Mi número de teléfono",
+      "activities": [
+        {
+          "type": "vocab_intro",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.numbers_0_20"
+          ],
+          "terms": [
+            "phone number",
+            "zero",
+            "one",
+            "two",
+            "three",
+            "four",
+            "five",
+            "six",
+            "seven",
+            "eight",
+            "nine",
+            "ten"
+          ]
+        },
+        {
+          "type": "story",
+          "strand": "input",
+          "skills": [
+            "a1.listen.personal_info",
+            "a1.vocab.numbers_0_20"
+          ],
+          "title_es": "Episodio 3: El número de Ana",
+          "intro_es": "Kim necesita el teléfono de Ana para la lista del edificio. (El número es de ficción: en EE. UU. los números 555-01… no existen.)",
+          "lines": [
+            {
+              "speaker": "Kim",
+              "en": "One more thing. What's your phone number?",
+              "es": "Una cosa más. ¿Cuál es tu número de teléfono?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "It's eight three two, five five five, oh one four seven.",
+              "es": "Es 832, 555, 0147."
+            },
+            {
+              "speaker": "Kim",
+              "en": "Eight three two, five five five, oh one four seven?",
+              "es": "¿832, 555, 0147?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Yes, that's right.",
+              "es": "Sí, así es."
+            },
+            {
+              "speaker": "Kim",
+              "en": "Great. And my number is on the door. Ten, ten, ten!",
+              "es": "Muy bien. Y mi número está en la puerta. ¡Diez, diez, diez!"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Easy! Thank you, Kim.",
+              "es": "¡Fácil! Gracias, Kim."
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-01/e3-p1.svg",
+              "alt_es": "Kim escribe en una lista mientras Ana habla.",
+              "from_line": 0,
+              "to_line": 1
+            },
+            {
+              "img": "a1-01/e3-p2.svg",
+              "alt_es": "Primer plano de un teléfono con el número 832-555-0147.",
+              "from_line": 2,
+              "to_line": 3
+            },
+            {
+              "img": "a1-01/e3-p3.svg",
+              "alt_es": "La puerta de la oficina con un letrero que dice 101-010-1010 (número de ficción) y Ana sonriendo.",
+              "from_line": 4,
+              "to_line": 5
+            }
+          ]
+        },
+        {
+          "type": "grammar_tip",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.numbers_0_20"
+          ],
+          "title_es": "Los números de teléfono",
+          "body_es": "En inglés los números de teléfono se dicen de uno en uno: 832 es \"eight three two\". El cero casi siempre se dice \"oh\", como la letra O. Para confirmar, se repite el número como pregunta.",
+          "examples": [
+            {
+              "en": "It's eight three two.",
+              "es": "Es 832."
+            },
+            {
+              "en": "Oh one four seven.",
+              "es": "0147."
+            },
+            {
+              "en": "What's your phone number?",
+              "es": "¿Cuál es tu número de teléfono?"
+            }
+          ]
+        },
+        {
+          "type": "memory",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.numbers_0_20"
+          ],
+          "pairs": [
+            {
+              "en": "zero",
+              "es": "0"
+            },
+            {
+              "en": "three",
+              "es": "3"
+            },
+            {
+              "en": "five",
+              "es": "5"
+            },
+            {
+              "en": "seven",
+              "es": "7"
+            },
+            {
+              "en": "eight",
+              "es": "8"
+            },
+            {
+              "en": "ten",
+              "es": "10"
+            }
+          ]
+        },
+        {
+          "type": "listen_tap",
+          "strand": "input",
+          "skills": [
+            "a1.vocab.numbers_0_20",
+            "a1.listen.numbers_spelling"
+          ],
+          "items": [
+            {
+              "say": "five, five, five",
+              "options": [
+                "555",
+                "999",
+                "525",
+                "595"
+              ],
+              "answer": 0
+            },
+            {
+              "say": "oh one four seven",
+              "options": [
+                "0174",
+                "0147",
+                "1047",
+                "0417"
+              ],
+              "answer": 1
+            },
+            {
+              "say": "eight three two",
+              "options": [
+                "823",
+                "382",
+                "832",
+                "238"
+              ],
+              "answer": 2
+            },
+            {
+              "say": "six nine oh",
+              "options": [
+                "690",
+                "960",
+                "609",
+                "906"
+              ],
+              "answer": 0
+            },
+            {
+              "say": "two four eight",
+              "options": [
+                "842",
+                "284",
+                "428",
+                "248"
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "type": "dictation",
+          "strand": "input",
+          "skills": [
+            "a1.vocab.numbers_0_20",
+            "a1.write.personal_form"
+          ],
+          "items": [
+            {
+              "en": "three",
+              "es": "3"
+            },
+            {
+              "en": "eight",
+              "es": "8"
+            },
+            {
+              "en": "four",
+              "es": "4"
+            },
+            {
+              "en": "nine",
+              "es": "9"
+            },
+            {
+              "en": "phone number",
+              "es": "número de teléfono"
+            }
+          ]
+        },
+        {
+          "type": "roleplay",
+          "strand": "output",
+          "skills": [
+            "a1.speak.ask_personal",
+            "a1.vocab.numbers_0_20"
+          ],
+          "scenario_es": "Helen quiere tu número por si necesitas algo. Intercambian teléfonos. Inventa un número si no quieres dar el tuyo.",
+          "persona": "Helen Brooks, the kind neighbor. She asks for the learner's phone number and repeats it to confirm, making ONE deliberate mistake in one digit so the learner must correct her (\"No, it's…\"). Then she gives her own number: 832-555-0192.",
+          "opening": "Ana says you're new too! What's your phone number?",
+          "goals": [
+            "Di tu número de teléfono",
+            "Corrige a Helen cuando se equivoque",
+            "Repite el número de Helen"
+          ],
+          "hint_es": "Puedes decir: It's… (los números uno por uno) / No, it's… / Yes, that's right.",
+          "allowed_vocab": [
+            "phone number",
+            "zero",
+            "oh",
+            "one",
+            "two",
+            "three",
+            "four",
+            "five",
+            "six",
+            "seven",
+            "eight",
+            "nine",
+            "ten",
+            "yes",
+            "no",
+            "that's right",
+            "thank you"
+          ],
+          "max_turns": 8
+        },
+        {
+          "type": "write",
+          "strand": "output",
+          "skills": [
+            "a1.write.personal_form",
+            "a1.vocab.numbers_0_20"
+          ],
+          "prompt_es": "Escribe con letras, en inglés, un número de teléfono de 7 cifras (puede ser inventado). Ejemplo: 555-0147.",
+          "min_words": 7,
+          "model_en": "Five five five, oh one four seven."
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title_es": "¿Cómo estás?",
+      "activities": [
+        {
+          "type": "vocab_intro",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.greetings",
+            "a1.speak.greetings_feelings"
+          ],
+          "terms": [
+            "how are you?",
+            "fine",
+            "good",
+            "tired",
+            "a little",
+            "good afternoon",
+            "good night",
+            "you're"
+          ]
+        },
+        {
+          "type": "story",
+          "strand": "input",
+          "skills": [
+            "a1.listen.personal_info",
+            "a1.grammar.be_questions"
+          ],
+          "title_es": "Episodio 4: La mañana siguiente",
+          "intro_es": "Al otro día, Ana sale temprano. Helen está en el pasillo con una taza de café. En la noche, Ana le manda un mensaje de voz a su hermano Leo.",
+          "lines": [
+            {
+              "speaker": "Helen",
+              "en": "Good morning, Ana! How are you?",
+              "es": "¡Buenos días, Ana! ¿Cómo estás?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "I'm fine, thanks. And you?",
+              "es": "Bien, gracias. ¿Y usted?"
+            },
+            {
+              "speaker": "Helen",
+              "en": "I'm good. Are you tired?",
+              "es": "Bien. ¿Estás cansada?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Yes, a little. Boxes!",
+              "es": "Sí, un poco. ¡Las cajas!"
+            },
+            {
+              "speaker": "Helen",
+              "en": "Ha! Coffee?",
+              "es": "¡Ja! ¿Un café?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Yes, please! Thank you!",
+              "es": "¡Sí, por favor! ¡Gracias!"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Hi Leo! I'm in Houston. My neighbor is Helen. She's nice! Good night!",
+              "es": "¡Hola, Leo! Estoy en Houston. Mi vecina es Helen. ¡Es amable! ¡Buenas noches!"
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-01/e4-p1.svg",
+              "alt_es": "En la mañana, Helen saluda a Ana en el pasillo con una taza de café.",
+              "from_line": 0,
+              "to_line": 3
+            },
+            {
+              "img": "a1-01/e4-p2.svg",
+              "alt_es": "Helen le ofrece café a Ana, que sonríe cansada.",
+              "from_line": 4,
+              "to_line": 5
+            },
+            {
+              "img": "a1-01/e4-p3.svg",
+              "alt_es": "De noche, Ana graba un mensaje de voz en su teléfono junto a la ventana.",
+              "from_line": 6,
+              "to_line": 6
+            }
+          ]
+        },
+        {
+          "type": "grammar_tip",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.be_questions"
+          ],
+          "title_es": "Preguntas con are",
+          "body_es": "Para preguntar, are va antes de you: Are you tired? Se responde corto: Yes, I am. o No, I'm not. Good morning es para la mañana, good afternoon para la tarde y good night solo para despedirse en la noche.",
+          "examples": [
+            {
+              "en": "Are you tired?",
+              "es": "¿Estás cansado?"
+            },
+            {
+              "en": "Yes, I am.",
+              "es": "Sí."
+            },
+            {
+              "en": "No, I'm not.",
+              "es": "No."
+            },
+            {
+              "en": "How are you?",
+              "es": "¿Cómo estás?"
+            }
+          ]
+        },
+        {
+          "type": "error_detective",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.be_present",
+            "a1.grammar.be_questions"
+          ],
+          "items": [
+            {
+              "sentence": "Is Ana.",
+              "wrong": "Is",
+              "right": "I'm",
+              "explanation_es": "En inglés hay que decir quién: I'm Ana.",
+              "error_tag": "GRAM_SUBJECT_OMISSION"
+            },
+            {
+              "sentence": "My name Ana.",
+              "wrong": "name Ana",
+              "right": "name is Ana",
+              "explanation_es": "Falta el verbo is: My name is Ana.",
+              "error_tag": "GRAM_OTHER"
+            },
+            {
+              "sentence": "You are tired?",
+              "wrong": "You are",
+              "right": "Are you",
+              "explanation_es": "En la pregunta, are va primero: Are you tired?",
+              "error_tag": "GRAM_AUX_QUESTION_NEG"
+            },
+            {
+              "sentence": "I'm fine, thank.",
+              "wrong": "thank",
+              "right": "thanks",
+              "explanation_es": "Se dice thanks, con s, o thank you.",
+              "error_tag": "SPELL_ORTHOGRAPHY"
+            },
+            {
+              "sentence": "Nice to meet you to.",
+              "wrong": "to.",
+              "right": "too.",
+              "explanation_es": "También se escribe too, con dos o.",
+              "error_tag": "SPELL_ORTHOGRAPHY"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.greetings"
+          ],
+          "items": [
+            {
+              "prompt_es": "Son las 9 de la mañana. Saludas a tu vecina:",
+              "options": [
+                "Good morning!",
+                "Good night!",
+                "Good afternoon!"
+              ],
+              "answer": 0,
+              "explanation_es": "En la mañana se dice good morning."
+            },
+            {
+              "prompt_es": "Son las 3 de la tarde. Llegas a la oficina:",
+              "options": [
+                "Good night!",
+                "Good afternoon!",
+                "Good morning!"
+              ],
+              "answer": 1,
+              "explanation_es": "En la tarde se dice good afternoon."
+            },
+            {
+              "prompt_es": "Te vas a dormir. Te despides:",
+              "options": [
+                "Good morning!",
+                "Hello!",
+                "Good night!"
+              ],
+              "answer": 2,
+              "explanation_es": "Good night es solo para despedirse en la noche."
+            },
+            {
+              "prompt_es": "Te preguntan How are you? Respondes:",
+              "en": "How are you?",
+              "options": [
+                "I'm Ana.",
+                "I'm fine, thanks.",
+                "I'm in apartment 5."
+              ],
+              "answer": 1,
+              "explanation_es": "How are you? pregunta cómo estás."
+            },
+            {
+              "prompt_es": "Te preguntan Are you tired? y no lo estás:",
+              "en": "Are you tired?",
+              "options": [
+                "No, I'm not.",
+                "No, I am.",
+                "Yes, I'm not."
+              ],
+              "answer": 0,
+              "explanation_es": "La respuesta corta negativa es No, I'm not."
+            }
+          ]
+        },
+        {
+          "type": "repeat",
+          "strand": "output",
+          "skills": [
+            "a1.speak.greetings_feelings",
+            "a1.pron.question_intonation"
+          ],
+          "items": [
+            {
+              "en": "Good morning! How are you?",
+              "es": "¡Buenos días! ¿Cómo estás?"
+            },
+            {
+              "en": "I'm fine, thanks. And you?",
+              "es": "Bien, gracias. ¿Y tú?"
+            },
+            {
+              "en": "Are you tired?",
+              "es": "¿Estás cansado? (La voz sube al final.)"
+            },
+            {
+              "en": "Yes, a little.",
+              "es": "Sí, un poco."
+            }
+          ]
+        },
+        {
+          "type": "write",
+          "strand": "output",
+          "skills": [
+            "a1.write.short_message"
+          ],
+          "prompt_es": "Escribe el mensaje de voz de Ana, pero tuyo: saluda a alguien de tu familia, di dónde estás y despídete.",
+          "min_words": 10,
+          "model_en": "Hi Mom! I'm at home. I'm tired, but I'm fine. Good night!"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title_es": "Fluidez: el primer día de Ana",
+      "activities": [
+        {
+          "type": "story",
+          "strand": "fluency",
+          "skills": [
+            "a1.listen.personal_info"
+          ],
+          "title_es": "Ana's first day (completo)",
+          "intro_es": "Escucha los cuatro episodios de corrido, a velocidad normal. Ya conoces todas las palabras.",
+          "continuous": true,
+          "lines": [
+            {
+              "speaker": "Helen",
+              "en": "Hi! Are you the new neighbor?",
+              "es": "¡Hola! ¿Eres la vecina nueva?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Yes! Hi, I'm Ana. Ana Morales.",
+              "es": "¡Sí! Hola, soy Ana. Ana Morales."
+            },
+            {
+              "speaker": "Helen",
+              "en": "Nice to meet you, Ana. I'm Helen. I'm in apartment 4.",
+              "es": "Mucho gusto, Ana. Soy Helen. Estoy en el apartamento 4."
+            },
+            {
+              "speaker": "Ana",
+              "en": "I'm in apartment 5. We're neighbors!",
+              "es": "Yo estoy en el 5. ¡Somos vecinas!"
+            },
+            {
+              "speaker": "Kim",
+              "en": "Good morning. What's your name, please?",
+              "es": "Buenos días. ¿Cómo te llamas, por favor?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Ana Morales. M-O-R-A-L-E-S.",
+              "es": "Ana Morales. M-O-R-A-L-E-S."
+            },
+            {
+              "speaker": "Kim",
+              "en": "Thank you. Here's your key. And your phone number?",
+              "es": "Gracias. Aquí está tu llave. ¿Y tu número de teléfono?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "It's eight three two, five five five, oh one four seven.",
+              "es": "Es 832, 555, 0147."
+            },
+            {
+              "speaker": "Helen",
+              "en": "Good morning, Ana! How are you? Are you tired?",
+              "es": "¡Buenos días, Ana! ¿Cómo estás? ¿Estás cansada?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Yes, a little. But I'm fine, thanks!",
+              "es": "Sí, un poco. ¡Pero estoy bien, gracias!"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Hi Leo! I'm in Houston. My neighbor is Helen. She's nice! Good night!",
+              "es": "¡Hola, Leo! Estoy en Houston. Mi vecina es Helen. ¡Es amable! ¡Buenas noches!"
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-01/e1-p2.svg",
+              "alt_es": "Ana y Helen se conocen en el pasillo.",
+              "from_line": 0,
+              "to_line": 3
+            },
+            {
+              "img": "a1-01/e2-p2.svg",
+              "alt_es": "Ana deletrea su apellido en la oficina.",
+              "from_line": 4,
+              "to_line": 5
+            },
+            {
+              "img": "a1-01/e3-p2.svg",
+              "alt_es": "El teléfono con el número de Ana.",
+              "from_line": 6,
+              "to_line": 7
+            },
+            {
+              "img": "a1-01/e4-p1.svg",
+              "alt_es": "Helen saluda a Ana en la mañana.",
+              "from_line": 8,
+              "to_line": 9
+            },
+            {
+              "img": "a1-01/e4-p3.svg",
+              "alt_es": "Ana manda un mensaje de voz a Leo.",
+              "from_line": 10,
+              "to_line": 10
+            }
+          ]
+        },
+        {
+          "type": "listen_tap",
+          "strand": "fluency",
+          "skills": [
+            "a1.vocab.greetings",
+            "a1.vocab.numbers_0_20"
+          ],
+          "items": [
+            {
+              "say": "key",
+              "options": [
+                "key",
+                "name",
+                "phone",
+                "tired"
+              ],
+              "answer": 0
+            },
+            {
+              "say": "last name",
+              "options": [
+                "first name",
+                "last name",
+                "nice to meet you",
+                "neighbor"
+              ],
+              "answer": 1
+            },
+            {
+              "say": "seven",
+              "options": [
+                "7",
+                "1",
+                "11",
+                "6"
+              ],
+              "answer": 0
+            },
+            {
+              "say": "tired",
+              "options": [
+                "fine",
+                "good",
+                "tired",
+                "sorry"
+              ],
+              "answer": 2
+            },
+            {
+              "say": "good afternoon",
+              "options": [
+                "good morning",
+                "good night",
+                "good afternoon",
+                "goodbye"
+              ],
+              "answer": 2
+            },
+            {
+              "say": "please",
+              "options": [
+                "sorry",
+                "please",
+                "spell",
+                "thank you"
+              ],
+              "answer": 1
+            },
+            {
+              "say": "four",
+              "options": [
+                "14",
+                "40",
+                "5",
+                "4"
+              ],
+              "answer": 3
+            },
+            {
+              "say": "neighbor",
+              "options": [
+                "neighbor",
+                "number",
+                "name",
+                "night"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "type": "speak_rounds",
+          "strand": "fluency",
+          "skills": [
+            "a1.speak.introduce_self"
+          ],
+          "prompt_es": "Preséntate como Ana a un nuevo vecino: saluda, di tu nombre, deletréalo, di tu apartamento y tu teléfono. Cuéntalo tres veces, cada vez con menos tiempo.",
+          "support_en": [
+            "Hi, I'm…",
+            "My last name is…",
+            "I'm in apartment…",
+            "My phone number is…",
+            "Nice to meet you!"
+          ],
+          "rounds_seconds": [
+            60,
+            45,
+            30
+          ]
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title_es": "Repaso y mini examen",
+      "activities": [
+        {
+          "type": "memory",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.greetings",
+            "a1.listen.personal_info"
+          ],
+          "pairs": [
+            {
+              "en": "neighbor",
+              "es": "vecino"
+            },
+            {
+              "en": "key",
+              "es": "llave"
+            },
+            {
+              "en": "last name",
+              "es": "apellido"
+            },
+            {
+              "en": "tired",
+              "es": "cansado"
+            },
+            {
+              "en": "please",
+              "es": "por favor"
+            },
+            {
+              "en": "nice to meet you",
+              "es": "mucho gusto"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "strand": "input",
+          "skills": [
+            "a1.listen.personal_info",
+            "a1.vocab.greetings",
+            "a1.vocab.numbers_0_20",
+            "a1.grammar.be_present",
+            "a1.grammar.be_questions"
+          ],
+          "exam": true,
+          "items": [
+            {
+              "prompt_es": "Escucha. ¿En qué apartamento vive Helen?",
+              "en": "I'm in apartment 4.",
+              "options": [
+                "3",
+                "4",
+                "5"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "Escucha. ¿Qué apellido es?",
+              "en": "M-O-R-A-L-E-S",
+              "options": [
+                "Morales",
+                "Moreles",
+                "Murales"
+              ],
+              "answer": 0
+            },
+            {
+              "prompt_es": "Escucha. ¿Qué número oyes?",
+              "en": "Five five five, oh one four seven.",
+              "options": [
+                "555-0147",
+                "555-1047",
+                "555-0174"
+              ],
+              "answer": 0
+            },
+            {
+              "prompt_es": "¿Qué significa neighbor?",
+              "options": [
+                "número",
+                "vecino",
+                "nombre"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "¿Qué significa key?",
+              "options": [
+                "llave",
+                "cansado",
+                "por favor"
+              ],
+              "answer": 0
+            },
+            {
+              "prompt_es": "Completa: ___ Ana.",
+              "options": [
+                "Is",
+                "I'm",
+                "Am"
+              ],
+              "answer": 1,
+              "explanation_es": "Se dice I'm Ana."
+            },
+            {
+              "prompt_es": "Elige la pregunta correcta:",
+              "options": [
+                "You are tired?",
+                "Are you tired?",
+                "Tired you are?"
+              ],
+              "answer": 1,
+              "explanation_es": "En la pregunta, are va primero."
+            },
+            {
+              "prompt_es": "Te vas a dormir. ¿Qué dices?",
+              "options": [
+                "Good morning!",
+                "Good afternoon!",
+                "Good night!"
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "type": "repeat",
+          "strand": "output",
+          "skills": [
+            "a1.speak.introduce_self",
+            "a1.pron.alphabet"
+          ],
+          "items": [
+            {
+              "en": "Hi, I'm Ana. Nice to meet you.",
+              "es": "Hola, soy Ana. Mucho gusto."
+            },
+            {
+              "en": "My last name is Morales. M-O-R-A-L-E-S.",
+              "es": "Mi apellido es Morales. M-O-R-A-L-E-S."
+            }
+          ]
+        },
+        {
+          "type": "write",
+          "strand": "output",
+          "skills": [
+            "a1.write.personal_form"
+          ],
+          "prompt_es": "Escribe 2 o 3 frases para presentarte a un vecino nuevo: tu nombre, tu apartamento o casa, y un saludo.",
+          "min_words": 10,
+          "model_en": "Hello! I'm Diego. I'm in apartment 2. Nice to meet you!"
+        }
+      ]
+    }
+  ]
+}

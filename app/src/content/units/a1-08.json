@@ -1,0 +1,1451 @@
+{
+  "code": "a1-08",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "order": 8,
+  "title_en": "A coat for winter",
+  "title_es": "Un abrigo para el invierno",
+  "summary_es": "Llega el frío a Houston. Ana compra un abrigo, pregunta precios y tallas, y le compra un regalo a su sobrina Sofi.",
+  "can_do": [
+    "Puedo nombrar ropa y colores",
+    "Puedo preguntar el precio con How much is this? y How much are these?",
+    "Puedo pedir otra talla o color en una tienda",
+    "Puedo entender un anuncio de ofertas"
+  ],
+  "cast": [
+    {
+      "name": "Ana",
+      "role_es": "Necesita ropa de invierno"
+    },
+    {
+      "name": "Helen",
+      "role_es": "Vecina de Ana"
+    },
+    {
+      "name": "Clerk",
+      "role_es": "Vendedora de la tienda de ropa"
+    },
+    {
+      "name": "Leo",
+      "role_es": "Hermano de Ana"
+    },
+    {
+      "name": "Sofi",
+      "role_es": "Sobrina de Ana, 6 años"
+    }
+  ],
+  "vocab": [
+    {
+      "term": "coat",
+      "es": "abrigo",
+      "example": "I need a coat.",
+      "emoji": "🧥"
+    },
+    {
+      "term": "jacket",
+      "es": "chaqueta, chumpa",
+      "example": "A black jacket.",
+      "emoji": "🧥"
+    },
+    {
+      "term": "sweater",
+      "es": "suéter",
+      "example": "This sweater is nice.",
+      "emoji": "🧶"
+    },
+    {
+      "term": "T-shirt",
+      "es": "playera, camiseta",
+      "example": "I have a T-shirt.",
+      "emoji": "👕"
+    },
+    {
+      "term": "shirt",
+      "es": "camisa",
+      "emoji": "👔"
+    },
+    {
+      "term": "pants",
+      "es": "pantalón",
+      "example": "These pants are cheap.",
+      "emoji": "👖"
+    },
+    {
+      "term": "shoes",
+      "es": "zapatos",
+      "example": "How much are these shoes?",
+      "emoji": "👞"
+    },
+    {
+      "term": "dress",
+      "es": "vestido",
+      "example": "A red dress for Sofi.",
+      "emoji": "👗"
+    },
+    {
+      "term": "scarf",
+      "es": "bufanda",
+      "emoji": "🧣"
+    },
+    {
+      "term": "cold",
+      "es": "frío",
+      "example": "It's cold today!",
+      "emoji": "🥶"
+    },
+    {
+      "term": "how much is…?",
+      "es": "¿cuánto cuesta…? (uno)",
+      "example": "How much is this coat?",
+      "emoji": "💲"
+    },
+    {
+      "term": "how much are…?",
+      "es": "¿cuánto cuestan…? (varios)",
+      "example": "How much are these shoes?",
+      "emoji": "💲"
+    },
+    {
+      "term": "these",
+      "es": "estos, estas",
+      "example": "These shoes.",
+      "emoji": "👇"
+    },
+    {
+      "term": "those",
+      "es": "esos, esas, aquellos",
+      "example": "Those pants.",
+      "emoji": "👉"
+    },
+    {
+      "term": "size",
+      "es": "talla",
+      "example": "What size? Medium.",
+      "emoji": "📏"
+    },
+    {
+      "term": "small",
+      "es": "chico, pequeño",
+      "emoji": "🔹"
+    },
+    {
+      "term": "medium",
+      "es": "mediano",
+      "example": "Medium, please.",
+      "emoji": "🔸"
+    },
+    {
+      "term": "big",
+      "es": "grande",
+      "example": "It's very big!",
+      "emoji": "🔶"
+    },
+    {
+      "term": "very",
+      "es": "muy",
+      "example": "It's very nice.",
+      "emoji": "➕"
+    },
+    {
+      "term": "nice",
+      "es": "bonito, lindo",
+      "example": "Oh, that's nice!",
+      "emoji": "✨"
+    },
+    {
+      "term": "sale",
+      "es": "oferta, rebaja",
+      "example": "Sweaters on sale!",
+      "emoji": "🏷️"
+    },
+    {
+      "term": "gift",
+      "es": "regalo",
+      "example": "A gift for Sofi.",
+      "emoji": "🎁"
+    },
+    {
+      "term": "try on",
+      "es": "probarse (ropa)",
+      "example": "Can I try it on?",
+      "emoji": "🪞"
+    }
+  ],
+  "roleplay": {
+    "scenario_es": "Estás en una tienda de ropa en Houston. Quieres un abrigo o una chaqueta. Pregunta el precio, pide tu talla y un color, y decide si lo compras.",
+    "persona": "A friendly clerk at a clothing store. Coats are 60 dollars, jackets 45 dollars, sweaters on sale for 15 dollars, scarves 10 dollars. Sizes small, medium, large; colors black, blue, green and red. She asks 'Can I help you?', 'What size?', 'What color?', and offers 'Do you want to try it on?'.",
+    "opening": "Hi! Welcome. Can I help you?",
+    "goals": [
+      "Pregunta el precio con How much is…? o How much are…?",
+      "Pide tu talla y un color",
+      "Di si lo compras: I'll take it o No, thank you"
+    ],
+    "hint_es": "Puedes decir: How much is this jacket? / Medium, please. / Do you have it in blue? / I'll take it!",
+    "allowed_vocab": [
+      "how much is",
+      "how much are",
+      "this",
+      "these",
+      "coat",
+      "jacket",
+      "sweater",
+      "scarf",
+      "size",
+      "small",
+      "medium",
+      "large",
+      "black",
+      "blue",
+      "red",
+      "green",
+      "try on",
+      "I'll take it",
+      "no, thank you"
+    ],
+    "max_turns": 10
+  },
+  "lessons": [
+    {
+      "n": 1,
+      "title_es": "¡Hace frío!",
+      "activities": [
+        {
+          "type": "vocab_intro",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.clothes"
+          ],
+          "terms": [
+            "coat",
+            "jacket",
+            "sweater",
+            "T-shirt",
+            "pants",
+            "shoes",
+            "scarf",
+            "cold"
+          ]
+        },
+        {
+          "type": "story",
+          "strand": "input",
+          "skills": [
+            "a1.vocab.clothes",
+            "a1.vocab.colors"
+          ],
+          "title_es": "Episodio 29: El primer frío",
+          "intro_es": "Una mañana de diciembre llega un frente frío a Houston. Ana sale con playera.",
+          "lines": [
+            {
+              "speaker": "Helen",
+              "en": "Good morning, Ana! Oh no, it's very cold today!",
+              "es": "¡Buenos días, Ana! ¡Ay no, hoy hace mucho frío!"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Brrr! Yes, it's cold!",
+              "es": "¡Brrr! ¡Sí, hace frío!"
+            },
+            {
+              "speaker": "Helen",
+              "en": "Where's your coat?",
+              "es": "¿Dónde está tu abrigo?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "I don't have a coat. I have a T-shirt and a green sweater.",
+              "es": "No tengo abrigo. Tengo una playera y un suéter verde."
+            },
+            {
+              "speaker": "Helen",
+              "en": "Here, take my scarf. It's red and very warm.",
+              "es": "Toma, llévate mi bufanda. Es roja y muy calientita."
+            },
+            {
+              "speaker": "Ana",
+              "en": "Thank you, Helen! I need a coat.",
+              "es": "¡Gracias, Helen! Necesito un abrigo."
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-08/e1-p1.svg",
+              "alt_es": "Ana tiembla en el pasillo con playera; Helen con abrigo y bufanda.",
+              "from_line": 0,
+              "to_line": 3
+            },
+            {
+              "img": "a1-08/e1-p2.svg",
+              "alt_es": "Helen le pone a Ana una bufanda roja.",
+              "from_line": 4,
+              "to_line": 5
+            }
+          ]
+        },
+        {
+          "type": "grammar_tip",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.adj_order_basic",
+            "a1.vocab.colors"
+          ],
+          "title_es": "El color va antes: a red scarf",
+          "body_es": "En inglés el color (y cualquier adjetivo) va ANTES de la cosa: a red scarf, a green sweater. Y el adjetivo no cambia en plural: black shoes, no blacks shoes.",
+          "examples": [
+            {
+              "en": "a red scarf",
+              "es": "una bufanda roja"
+            },
+            {
+              "en": "a green sweater",
+              "es": "un suéter verde"
+            },
+            {
+              "en": "black shoes",
+              "es": "zapatos negros"
+            }
+          ]
+        },
+        {
+          "type": "error_detective",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.adj_order_basic"
+          ],
+          "items": [
+            {
+              "sentence": "I have a sweater green.",
+              "wrong": "sweater green",
+              "right": "green sweater",
+              "explanation_es": "El color va antes: a green sweater.",
+              "error_tag": "GRAM_ADJ_ORDER"
+            },
+            {
+              "sentence": "I like your blacks shoes.",
+              "wrong": "blacks",
+              "right": "black",
+              "explanation_es": "Los adjetivos no llevan s en plural: black shoes.",
+              "error_tag": "GRAM_ADJ_ORDER"
+            },
+            {
+              "sentence": "Is very cold today.",
+              "wrong": "Is very",
+              "right": "It's very",
+              "explanation_es": "En inglés hace falta el sujeto: It's very cold.",
+              "error_tag": "GRAM_SUBJECT_OMISSION"
+            },
+            {
+              "sentence": "I need a coat red.",
+              "wrong": "coat red",
+              "right": "red coat",
+              "explanation_es": "El color va antes de la cosa: a red coat.",
+              "error_tag": "GRAM_ADJ_ORDER"
+            }
+          ]
+        },
+        {
+          "type": "memory",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.clothes"
+          ],
+          "pairs": [
+            {
+              "en": "coat",
+              "es": "abrigo"
+            },
+            {
+              "en": "sweater",
+              "es": "suéter"
+            },
+            {
+              "en": "pants",
+              "es": "pantalón"
+            },
+            {
+              "en": "shoes",
+              "es": "zapatos"
+            },
+            {
+              "en": "scarf",
+              "es": "bufanda"
+            },
+            {
+              "en": "dress",
+              "es": "vestido"
+            }
+          ]
+        },
+        {
+          "type": "repeat",
+          "strand": "output",
+          "skills": [
+            "a1.grammar.adj_order_basic",
+            "a1.vocab.clothes"
+          ],
+          "items": [
+            {
+              "en": "It's very cold today!",
+              "es": "¡Hoy hace mucho frío!"
+            },
+            {
+              "en": "I have a green sweater.",
+              "es": "Tengo un suéter verde."
+            },
+            {
+              "en": "I need a coat.",
+              "es": "Necesito un abrigo."
+            }
+          ]
+        },
+        {
+          "type": "write",
+          "strand": "output",
+          "skills": [
+            "a1.write.short_message",
+            "a1.grammar.adj_order_basic"
+          ],
+          "prompt_es": "Describe la ropa que tienes puesta o tu ropa favorita, con colores.",
+          "min_words": 12,
+          "model_en": "I have blue pants, a white T-shirt and black shoes. My favorite is a red sweater."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title_es": "¿Cuánto cuesta?",
+      "activities": [
+        {
+          "type": "vocab_intro",
+          "strand": "form",
+          "skills": [
+            "a1.speak.shopping",
+            "a1.grammar.this_that"
+          ],
+          "terms": [
+            "how much is…?",
+            "how much are…?",
+            "these",
+            "those",
+            "nice",
+            "jacket"
+          ]
+        },
+        {
+          "type": "story",
+          "strand": "input",
+          "skills": [
+            "a1.listen.prices_times",
+            "a1.speak.shopping"
+          ],
+          "title_es": "Episodio 30: En la tienda",
+          "intro_es": "El sábado Ana va a una tienda de ropa.",
+          "lines": [
+            {
+              "speaker": "Clerk",
+              "en": "Hi! Can I help you?",
+              "es": "¡Hola! ¿Le puedo ayudar?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Yes. How much is this coat?",
+              "es": "Sí. ¿Cuánto cuesta este abrigo?"
+            },
+            {
+              "speaker": "Clerk",
+              "en": "It's sixty dollars.",
+              "es": "Cuesta sesenta dólares."
+            },
+            {
+              "speaker": "Ana",
+              "en": "Hmm. And those jackets?",
+              "es": "Mmm. ¿Y esas chaquetas?"
+            },
+            {
+              "speaker": "Clerk",
+              "en": "Those are forty-five dollars.",
+              "es": "Esas cuestan cuarenta y cinco dólares."
+            },
+            {
+              "speaker": "Ana",
+              "en": "And how much are these shoes?",
+              "es": "¿Y cuánto cuestan estos zapatos?"
+            },
+            {
+              "speaker": "Clerk",
+              "en": "They're on sale. Twenty dollars!",
+              "es": "Están en oferta. ¡Veinte dólares!"
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-08/e2-p1.svg",
+              "alt_es": "Ana toca un abrigo azul en un perchero; la vendedora sonríe; etiqueta de $60.",
+              "from_line": 0,
+              "to_line": 2
+            },
+            {
+              "img": "a1-08/e2-p2.svg",
+              "alt_es": "Chaquetas al fondo con $45 y unos zapatos con letrero SALE $20.",
+              "from_line": 3,
+              "to_line": 6
+            }
+          ]
+        },
+        {
+          "type": "grammar_tip",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.this_that",
+            "a1.grammar.plural_nouns"
+          ],
+          "title_es": "This / these, that / those",
+          "body_es": "This (este) y these (estos) son para lo que está cerca; that (ese) y those (esos) para lo que está lejos. Con una cosa: How much is this coat? Con varias: How much are these shoes? Ojo: pants y shoes siempre son plural.",
+          "examples": [
+            {
+              "en": "How much is this coat?",
+              "es": "¿Cuánto cuesta este abrigo?"
+            },
+            {
+              "en": "How much are these shoes?",
+              "es": "¿Cuánto cuestan estos zapatos?"
+            },
+            {
+              "en": "Those jackets are nice.",
+              "es": "Esas chaquetas son bonitas."
+            },
+            {
+              "en": "These pants are cheap.",
+              "es": "Este pantalón es barato."
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.this_that",
+            "a1.grammar.plural_nouns"
+          ],
+          "items": [
+            {
+              "prompt_es": "Completa: How much ___ this coat?",
+              "options": [
+                "is",
+                "are"
+              ],
+              "answer": 0
+            },
+            {
+              "prompt_es": "Completa: How much ___ these shoes?",
+              "options": [
+                "is",
+                "are"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "Unos zapatos que tienes en la mano:",
+              "options": [
+                "this shoes",
+                "these shoes",
+                "those shoe"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "Unas chaquetas lejos, al fondo de la tienda:",
+              "options": [
+                "these jackets",
+                "that jackets",
+                "those jackets"
+              ],
+              "answer": 2
+            },
+            {
+              "prompt_es": "Completa: These pants ___ cheap.",
+              "options": [
+                "is",
+                "are"
+              ],
+              "answer": 1,
+              "explanation_es": "Pants es plural en inglés: these pants are."
+            }
+          ]
+        },
+        {
+          "type": "listen_tap",
+          "strand": "input",
+          "skills": [
+            "a1.listen.prices_times",
+            "a1.vocab.numbers_big"
+          ],
+          "items": [
+            {
+              "say": "It's sixty dollars.",
+              "options": [
+                "$16",
+                "$60",
+                "$66",
+                "$6"
+              ],
+              "answer": 1
+            },
+            {
+              "say": "Those are forty-five dollars.",
+              "options": [
+                "$45",
+                "$54",
+                "$14.50",
+                "$40"
+              ],
+              "answer": 0
+            },
+            {
+              "say": "Twenty dollars.",
+              "options": [
+                "$12",
+                "$2",
+                "$20",
+                "$22"
+              ],
+              "answer": 2
+            },
+            {
+              "say": "It's fifteen ninety-nine.",
+              "options": [
+                "$50.99",
+                "$15.19",
+                "$19.95",
+                "$15.99"
+              ],
+              "answer": 3
+            },
+            {
+              "say": "Seventy dollars.",
+              "options": [
+                "$17",
+                "$70",
+                "$7",
+                "$77"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "dictation",
+          "strand": "input",
+          "skills": [
+            "a1.speak.shopping",
+            "a1.grammar.this_that"
+          ],
+          "items": [
+            {
+              "en": "How much is this coat?",
+              "es": "¿Cuánto cuesta este abrigo?"
+            },
+            {
+              "en": "How much are these shoes?",
+              "es": "¿Cuánto cuestan estos zapatos?"
+            },
+            {
+              "en": "They're on sale.",
+              "es": "Están en oferta.",
+              "accept": [
+                "They are on sale."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "roleplay",
+          "strand": "output",
+          "skills": [
+            "a1.speak.shopping",
+            "a1.grammar.this_that"
+          ],
+          "scenario_es": "Estás en una tienda de ropa. Pregunta el precio de dos cosas: una sola (this) y varias (these).",
+          "persona": "A clerk at a clothing store. Prices: coat 60 dollars, sweater 25 dollars, scarf 10 dollars, shoes 20 dollars (on sale), pants 30 dollars. Answer prices clearly and say 'They're on sale!' for the shoes.",
+          "opening": "Hi! Can I help you?",
+          "goals": [
+            "Pregunta con How much is this…?",
+            "Pregunta con How much are these…?",
+            "Di si te parece barato o caro: It's cheap! / It's expensive."
+          ],
+          "hint_es": "Puedes decir: How much is this sweater? / How much are these shoes? / Oh, that's cheap!",
+          "allowed_vocab": [
+            "how much is",
+            "how much are",
+            "this",
+            "these",
+            "coat",
+            "sweater",
+            "scarf",
+            "shoes",
+            "pants",
+            "dollars",
+            "cheap",
+            "expensive",
+            "on sale",
+            "thank you"
+          ],
+          "max_turns": 8
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title_es": "Talla y color",
+      "activities": [
+        {
+          "type": "vocab_intro",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.adjectives_basic",
+            "a1.speak.shopping"
+          ],
+          "terms": [
+            "size",
+            "small",
+            "medium",
+            "big",
+            "very",
+            "try on"
+          ]
+        },
+        {
+          "type": "story",
+          "strand": "input",
+          "skills": [
+            "a1.speak.shopping",
+            "a1.vocab.adjectives_basic"
+          ],
+          "title_es": "Episodio 31: ¿Qué talla?",
+          "intro_es": "Ana se prueba el abrigo.",
+          "lines": [
+            {
+              "speaker": "Ana",
+              "en": "Can I try on this coat?",
+              "es": "¿Me puedo probar este abrigo?"
+            },
+            {
+              "speaker": "Clerk",
+              "en": "Sure. What size?",
+              "es": "Claro. ¿Qué talla?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Large, please.",
+              "es": "Grande, por favor."
+            },
+            {
+              "speaker": "Ana",
+              "en": "Oh, it's very big!",
+              "es": "¡Uy, está muy grande!"
+            },
+            {
+              "speaker": "Clerk",
+              "en": "Try a medium. In blue or black?",
+              "es": "Pruébese una mediana. ¿En azul o en negro?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Blue. Oh, it's very nice! I'll take it.",
+              "es": "Azul. ¡Ay, está muy bonito! Me lo llevo."
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-08/e3-p1.svg",
+              "alt_es": "Ana frente al espejo con un abrigo enorme que le cubre las manos.",
+              "from_line": 0,
+              "to_line": 3
+            },
+            {
+              "img": "a1-08/e3-p2.svg",
+              "alt_es": "Ana con un abrigo azul de su talla, feliz; la vendedora aplaude.",
+              "from_line": 4,
+              "to_line": 5
+            }
+          ]
+        },
+        {
+          "type": "grammar_tip",
+          "strand": "form",
+          "skills": [
+            "a1.pron.b_v",
+            "a1.speak.shopping"
+          ],
+          "title_es": "Very no es berry",
+          "body_es": "En inglés la v se dice con los dientes de arriba sobre el labio de abajo, y vibra: very. La b se dice con los dos labios: berry. Practica: very nice, very big. En la tienda: I'll take it significa me lo llevo.",
+          "examples": [
+            {
+              "en": "very / berry",
+              "es": "muy / baya"
+            },
+            {
+              "en": "It's very nice.",
+              "es": "Está muy bonito."
+            },
+            {
+              "en": "I'll take it.",
+              "es": "Me lo llevo."
+            }
+          ]
+        },
+        {
+          "type": "twin_sounds",
+          "strand": "form",
+          "skills": [
+            "a1.pron.b_v"
+          ],
+          "items": [
+            {
+              "a": "very",
+              "b": "berry",
+              "say": "very"
+            },
+            {
+              "a": "vest",
+              "b": "best",
+              "say": "best"
+            },
+            {
+              "a": "vote",
+              "b": "boat",
+              "say": "vote"
+            },
+            {
+              "a": "van",
+              "b": "ban",
+              "say": "van"
+            },
+            {
+              "a": "curve",
+              "b": "curb",
+              "say": "curb"
+            }
+          ]
+        },
+        {
+          "type": "order_sentence",
+          "strand": "form",
+          "skills": [
+            "a1.speak.shopping"
+          ],
+          "items": [
+            {
+              "en": "Can I try on this coat?",
+              "es": "¿Me puedo probar este abrigo?"
+            },
+            {
+              "en": "It's very big.",
+              "es": "Está muy grande."
+            },
+            {
+              "en": "Do you have it in blue?",
+              "es": "¿Lo tiene en azul?"
+            }
+          ]
+        },
+        {
+          "type": "repeat",
+          "strand": "output",
+          "skills": [
+            "a1.pron.b_v"
+          ],
+          "items": [
+            {
+              "en": "It's very nice.",
+              "es": "Está muy bonito."
+            },
+            {
+              "en": "It's very big.",
+              "es": "Está muy grande."
+            },
+            {
+              "en": "I'll take the blue coat.",
+              "es": "Me llevo el abrigo azul."
+            }
+          ]
+        },
+        {
+          "type": "roleplay",
+          "strand": "output",
+          "skills": [
+            "a1.speak.shopping",
+            "a1.vocab.adjectives_basic"
+          ],
+          "scenario_es": "Te pruebas una chaqueta y no es tu talla. Pide otra talla y otro color, y decide si la compras.",
+          "persona": "A clerk at a clothing store. The learner tries on a jacket that is too small. She offers medium or large, in black, blue or green. Jacket 45 dollars.",
+          "opening": "How is the jacket?",
+          "goals": [
+            "Di que es muy chica o muy grande con very",
+            "Pide otra talla",
+            "Pide un color y di I'll take it"
+          ],
+          "hint_es": "Puedes decir: It's very small. / Medium, please. / Do you have it in green? / I'll take it!",
+          "allowed_vocab": [
+            "very",
+            "small",
+            "big",
+            "medium",
+            "large",
+            "size",
+            "black",
+            "blue",
+            "green",
+            "do you have it in",
+            "I'll take it",
+            "try on"
+          ],
+          "max_turns": 8
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title_es": "Un regalo para Sofi",
+      "activities": [
+        {
+          "type": "vocab_intro",
+          "strand": "form",
+          "skills": [
+            "a1.read.menus_ads",
+            "a1.vocab.clothes"
+          ],
+          "terms": [
+            "sale",
+            "gift",
+            "dress",
+            "shirt"
+          ]
+        },
+        {
+          "type": "story",
+          "strand": "input",
+          "skills": [
+            "a1.read.menus_ads",
+            "a1.vocab.colors"
+          ],
+          "title_es": "Episodio 32: El regalo",
+          "intro_es": "Ana ve un anuncio de ofertas y le compra un regalo de Navidad a Sofi. Luego hace videollamada.",
+          "lines": [
+            {
+              "speaker": "Ana",
+              "en": "Look! Big sale. Dresses fifteen dollars, T-shirts eight dollars.",
+              "es": "¡Mira! Gran oferta. Vestidos a quince dólares, playeras a ocho dólares."
+            },
+            {
+              "speaker": "Ana",
+              "en": "This red dress is perfect for Sofi.",
+              "es": "Este vestido rojo es perfecto para Sofi."
+            },
+            {
+              "speaker": "Leo",
+              "en": "Hi, Ana! Sofi, it's your aunt!",
+              "es": "¡Hola, Ana! Sofi, ¡es tu tía!"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Sofi, I have a gift for you. A red dress!",
+              "es": "Sofi, tengo un regalo para ti. ¡Un vestido rojo!"
+            },
+            {
+              "speaker": "Sofi",
+              "en": "Red! My favorite color! Thank you!",
+              "es": "¡Rojo! ¡Mi color favorito! ¡Gracias!"
+            },
+            {
+              "speaker": "Leo",
+              "en": "And you have a new coat! Very nice!",
+              "es": "¡Y tienes abrigo nuevo! ¡Muy bonito!"
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-08/e4-p1.svg",
+              "alt_es": "Un anuncio de oferta: Dresses $15, T-shirts $8, Sweaters $15, Shoes $20.",
+              "from_line": 0,
+              "to_line": 1
+            },
+            {
+              "img": "a1-08/e4-p2.svg",
+              "alt_es": "En la pantalla del teléfono, Sofi y Leo sonríen; Ana muestra un vestido rojo.",
+              "from_line": 2,
+              "to_line": 5
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "strand": "input",
+          "skills": [
+            "a1.read.menus_ads",
+            "a1.listen.prices_times"
+          ],
+          "items": [
+            {
+              "prompt_es": "Lee el anuncio: BIG SALE · Dresses $15 · T-shirts $8 · Sweaters $15 · Shoes $20. ¿Cuánto cuestan las playeras?",
+              "options": [
+                "$15",
+                "$8",
+                "$20"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "En el mismo anuncio, ¿qué cuesta lo mismo que un vestido?",
+              "options": [
+                "las playeras",
+                "los suéteres",
+                "los zapatos"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "¿Qué significa SALE en una tienda?",
+              "options": [
+                "venta de garaje",
+                "salida",
+                "oferta"
+              ],
+              "answer": 2
+            },
+            {
+              "prompt_es": "¿Por qué le gusta el vestido a Sofi?",
+              "options": [
+                "Es barato.",
+                "El rojo es su color favorito.",
+                "Es grande."
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "listen_tap",
+          "strand": "input",
+          "skills": [
+            "a1.vocab.colors",
+            "a1.vocab.clothes"
+          ],
+          "items": [
+            {
+              "say": "a red dress",
+              "options": [
+                "un vestido rojo",
+                "una camisa roja",
+                "un vestido rosa",
+                "un suéter rojo"
+              ],
+              "answer": 0
+            },
+            {
+              "say": "a blue coat",
+              "options": [
+                "un abrigo negro",
+                "un abrigo azul",
+                "una chaqueta azul",
+                "un abrigo verde"
+              ],
+              "answer": 1
+            },
+            {
+              "say": "black shoes",
+              "options": [
+                "zapatos cafés",
+                "pantalón negro",
+                "zapatos negros",
+                "zapatos blancos"
+              ],
+              "answer": 2
+            },
+            {
+              "say": "a white shirt",
+              "options": [
+                "una playera blanca",
+                "una camisa verde",
+                "un vestido blanco",
+                "una camisa blanca"
+              ],
+              "answer": 3
+            }
+          ]
+        },
+        {
+          "type": "roleplay",
+          "strand": "output",
+          "skills": [
+            "a1.speak.shopping",
+            "a1.vocab.clothes"
+          ],
+          "scenario_es": "Quieres comprar un regalo de ropa para alguien de tu familia. Pide algo, pregunta el precio, la talla y el color.",
+          "persona": "A clerk at a clothing store during a big sale: dresses 15 dollars, T-shirts 8 dollars, sweaters 15 dollars, shoes 20 dollars, scarves 10 dollars. She asks who the gift is for, what size and what color, and offers gift wrapping.",
+          "opening": "Hi! Everything is on sale today. Are you looking for a gift?",
+          "goals": [
+            "Di para quién es el regalo",
+            "Pregunta el precio",
+            "Elige talla y color"
+          ],
+          "hint_es": "Puedes decir: Yes, a gift for my mom. / How much is this sweater? / Medium, in blue, please.",
+          "allowed_vocab": [
+            "gift",
+            "for my",
+            "how much is",
+            "how much are",
+            "sweater",
+            "dress",
+            "T-shirt",
+            "scarf",
+            "size",
+            "small",
+            "medium",
+            "large",
+            "color",
+            "red",
+            "blue",
+            "green",
+            "black",
+            "white"
+          ],
+          "max_turns": 8
+        },
+        {
+          "type": "write",
+          "strand": "output",
+          "skills": [
+            "a1.write.short_message",
+            "a1.vocab.clothes"
+          ],
+          "prompt_es": "Escribe un mensaje a un familiar: qué regalo le compraste, de qué color y cuánto costó.",
+          "min_words": 15,
+          "model_en": "Hi Mom! I have a gift for you. It's a green scarf. It's very nice and it was ten dollars!"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title_es": "Fluidez: de compras",
+      "activities": [
+        {
+          "type": "story",
+          "strand": "fluency",
+          "skills": [
+            "a1.listen.prices_times"
+          ],
+          "title_es": "Ana goes shopping (completo)",
+          "intro_es": "Escucha de corrido cómo Ana compra su ropa de invierno.",
+          "continuous": true,
+          "lines": [
+            {
+              "speaker": "Helen",
+              "en": "It's very cold today! Where's your coat?",
+              "es": "¡Hoy hace mucho frío! ¿Dónde está tu abrigo?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "I don't have a coat. I need a coat.",
+              "es": "No tengo abrigo. Necesito un abrigo."
+            },
+            {
+              "speaker": "Ana",
+              "en": "How much is this coat?",
+              "es": "¿Cuánto cuesta este abrigo?"
+            },
+            {
+              "speaker": "Clerk",
+              "en": "It's sixty dollars. And these shoes are on sale. Twenty dollars!",
+              "es": "Cuesta sesenta dólares. Y estos zapatos están en oferta. ¡Veinte dólares!"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Oh, it's very big! A medium, please. Blue. I'll take it.",
+              "es": "¡Uy, está muy grande! Una mediana, por favor. Azul. Me lo llevo."
+            },
+            {
+              "speaker": "Sofi",
+              "en": "A red dress! My favorite color! Thank you!",
+              "es": "¡Un vestido rojo! ¡Mi color favorito! ¡Gracias!"
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-08/e1-p1.svg",
+              "alt_es": "El primer frío.",
+              "from_line": 0,
+              "to_line": 1
+            },
+            {
+              "img": "a1-08/e2-p1.svg",
+              "alt_es": "En la tienda.",
+              "from_line": 2,
+              "to_line": 3
+            },
+            {
+              "img": "a1-08/e3-p2.svg",
+              "alt_es": "El abrigo azul.",
+              "from_line": 4,
+              "to_line": 4
+            },
+            {
+              "img": "a1-08/e4-p2.svg",
+              "alt_es": "Sofi y su vestido.",
+              "from_line": 5,
+              "to_line": 5
+            }
+          ]
+        },
+        {
+          "type": "listen_tap",
+          "strand": "fluency",
+          "skills": [
+            "a1.vocab.clothes",
+            "a1.pron.b_v"
+          ],
+          "items": [
+            {
+              "say": "very",
+              "options": [
+                "berry",
+                "very",
+                "vary",
+                "ferry"
+              ],
+              "answer": 1
+            },
+            {
+              "say": "sweater",
+              "options": [
+                "sweater",
+                "shirt",
+                "scarf",
+                "shoes"
+              ],
+              "answer": 0
+            },
+            {
+              "say": "these",
+              "options": [
+                "this",
+                "those",
+                "these",
+                "that"
+              ],
+              "answer": 2
+            },
+            {
+              "say": "medium",
+              "options": [
+                "small",
+                "large",
+                "big",
+                "medium"
+              ],
+              "answer": 3
+            },
+            {
+              "say": "forty",
+              "options": [
+                "fourteen",
+                "forty",
+                "four",
+                "forty-four"
+              ],
+              "answer": 1
+            },
+            {
+              "say": "jacket",
+              "options": [
+                "jacket",
+                "coat",
+                "pants",
+                "dress"
+              ],
+              "answer": 0
+            }
+          ]
+        },
+        {
+          "type": "speak_rounds",
+          "strand": "fluency",
+          "skills": [
+            "a1.vocab.clothes",
+            "a1.speak.shopping"
+          ],
+          "prompt_es": "Habla de tu ropa: qué ropa tienes para el frío, tus colores favoritos y una compra reciente con su precio. Cuéntalo tres veces, cada vez con menos tiempo.",
+          "support_en": [
+            "I have a … coat / sweater.",
+            "My favorite color is…",
+            "I need…",
+            "It was … dollars."
+          ],
+          "rounds_seconds": [
+            60,
+            45,
+            30
+          ]
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title_es": "Repaso y mini examen",
+      "activities": [
+        {
+          "type": "memory",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.clothes",
+            "a1.vocab.adjectives_basic"
+          ],
+          "pairs": [
+            {
+              "en": "jacket",
+              "es": "chaqueta"
+            },
+            {
+              "en": "size",
+              "es": "talla"
+            },
+            {
+              "en": "sale",
+              "es": "oferta"
+            },
+            {
+              "en": "gift",
+              "es": "regalo"
+            },
+            {
+              "en": "these",
+              "es": "estos"
+            },
+            {
+              "en": "very",
+              "es": "muy"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "strand": "input",
+          "skills": [
+            "a1.listen.prices_times",
+            "a1.vocab.clothes",
+            "a1.grammar.this_that",
+            "a1.grammar.adj_order_basic",
+            "a1.speak.shopping"
+          ],
+          "exam": true,
+          "items": [
+            {
+              "prompt_es": "Escucha. ¿Cuánto cuesta?",
+              "en": "It's sixty dollars.",
+              "options": [
+                "$16",
+                "$60",
+                "$66"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "Escucha. ¿Qué necesita Ana?",
+              "en": "I need a coat.",
+              "options": [
+                "un abrigo",
+                "una bufanda",
+                "unos zapatos"
+              ],
+              "answer": 0
+            },
+            {
+              "prompt_es": "Escucha. ¿Qué talla pide?",
+              "en": "A medium, please.",
+              "options": [
+                "chica",
+                "mediana",
+                "grande"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "Completa: How much ___ these shoes?",
+              "options": [
+                "is",
+                "are",
+                "be"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "Un suéter verde:",
+              "options": [
+                "a sweater green",
+                "a green sweater",
+                "a greens sweater"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "Unas chaquetas lejos de ti:",
+              "options": [
+                "these jackets",
+                "this jackets",
+                "those jackets"
+              ],
+              "answer": 2
+            },
+            {
+              "prompt_es": "Quieres probarte la ropa:",
+              "options": [
+                "Can I try on this coat?",
+                "Can I prove this coat?",
+                "Can I test this coat?"
+              ],
+              "answer": 0,
+              "explanation_es": "Probarse ropa es try on. Prove significa demostrar."
+            },
+            {
+              "prompt_es": "Decides comprarlo:",
+              "options": [
+                "I take it?",
+                "I'll take it.",
+                "I'm take it."
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "repeat",
+          "strand": "output",
+          "skills": [
+            "a1.speak.shopping",
+            "a1.pron.b_v"
+          ],
+          "items": [
+            {
+              "en": "How much is this coat?",
+              "es": "¿Cuánto cuesta este abrigo?"
+            },
+            {
+              "en": "It's very nice. I'll take it.",
+              "es": "Está muy bonito. Me lo llevo."
+            }
+          ]
+        },
+        {
+          "type": "write",
+          "strand": "output",
+          "skills": [
+            "a1.write.short_message"
+          ],
+          "prompt_es": "Escribe tu lista de ropa para el invierno: qué necesitas, de qué color y cuánto quieres gastar.",
+          "min_words": 15,
+          "model_en": "I need a black coat and a red scarf. I have a blue sweater. I want to spend eighty dollars."
+        }
+      ]
+    }
+  ]
+}

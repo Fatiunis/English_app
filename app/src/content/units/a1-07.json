@@ -1,0 +1,1346 @@
+{
+  "code": "a1-07",
+  "level": "A1",
+  "sublevel": "A1.1",
+  "order": 7,
+  "title_en": "Where's the pharmacy?",
+  "title_es": "¿Dónde está la farmacia?",
+  "summary_es": "Ana conoce su barrio, se pierde buscando la farmacia, pide ayuda y le explica a Sam cómo llegar a su casa.",
+  "can_do": [
+    "Puedo nombrar lugares de mi ciudad",
+    "Puedo decir dónde está un lugar: next to, across from, on the corner",
+    "Puedo preguntar cómo llegar y entender direcciones sencillas",
+    "Puedo pedir ayuda con Can you…? y Can I…?"
+  ],
+  "cast": [
+    {
+      "name": "Ana",
+      "role_es": "Explora su barrio"
+    },
+    {
+      "name": "Helen",
+      "role_es": "Vecina de Ana"
+    },
+    {
+      "name": "Kim",
+      "role_es": "Recepcionista, se encuentra a Ana en la calle"
+    },
+    {
+      "name": "Pharmacist",
+      "role_es": "Farmacéutico"
+    },
+    {
+      "name": "Sam",
+      "role_es": "Compañero de Ana"
+    }
+  ],
+  "vocab": [
+    {
+      "term": "bank",
+      "es": "banco",
+      "example": "There's a bank on Main Street.",
+      "emoji": "🏦"
+    },
+    {
+      "term": "pharmacy",
+      "es": "farmacia",
+      "example": "Where's the pharmacy?",
+      "emoji": "💊"
+    },
+    {
+      "term": "supermarket",
+      "es": "supermercado",
+      "emoji": "🛒"
+    },
+    {
+      "term": "park",
+      "es": "parque",
+      "example": "The park is across from the bank.",
+      "emoji": "🌳"
+    },
+    {
+      "term": "bus stop",
+      "es": "parada de bus",
+      "example": "The bus stop is on the corner.",
+      "emoji": "🚏"
+    },
+    {
+      "term": "street",
+      "es": "calle",
+      "example": "Main Street",
+      "emoji": "🛣️"
+    },
+    {
+      "term": "next to",
+      "es": "al lado de",
+      "example": "The pharmacy is next to the bank.",
+      "emoji": "↔️"
+    },
+    {
+      "term": "across from",
+      "es": "enfrente de",
+      "example": "It's across from the park.",
+      "emoji": "↕️"
+    },
+    {
+      "term": "between",
+      "es": "entre",
+      "example": "The café is between the bank and the pharmacy.",
+      "emoji": "⏸️"
+    },
+    {
+      "term": "on the corner",
+      "es": "en la esquina",
+      "example": "It's on the corner.",
+      "emoji": "📐"
+    },
+    {
+      "term": "excuse me",
+      "es": "disculpe",
+      "example": "Excuse me, where's the bank?",
+      "emoji": "🙋"
+    },
+    {
+      "term": "go straight",
+      "es": "siga recto",
+      "example": "Go straight.",
+      "emoji": "⬆️"
+    },
+    {
+      "term": "turn left",
+      "es": "doble a la izquierda",
+      "example": "Turn left on Oak Street.",
+      "emoji": "⬅️"
+    },
+    {
+      "term": "turn right",
+      "es": "doble a la derecha",
+      "example": "Turn right at the park.",
+      "emoji": "➡️"
+    },
+    {
+      "term": "near",
+      "es": "cerca",
+      "example": "Is it near?",
+      "emoji": "📍"
+    },
+    {
+      "term": "far",
+      "es": "lejos",
+      "example": "It isn't far.",
+      "emoji": "🗺️"
+    },
+    {
+      "term": "walk",
+      "es": "caminar",
+      "example": "Can I walk there?",
+      "emoji": "🚶"
+    },
+    {
+      "term": "can you…?",
+      "es": "¿puede…?",
+      "example": "Can you help me?",
+      "emoji": "🤝"
+    },
+    {
+      "term": "medicine",
+      "es": "medicina",
+      "example": "Medicine for my neighbor.",
+      "emoji": "💊"
+    },
+    {
+      "term": "card",
+      "es": "tarjeta",
+      "example": "Can I pay by card?",
+      "emoji": "💳"
+    }
+  ],
+  "roleplay": {
+    "scenario_es": "Estás en el centro de Houston y buscas la farmacia. Detén a una persona en la calle, pregunta dónde está y si está lejos, y agradece.",
+    "persona": "A friendly local woman on Main Street. The pharmacy is on Oak Street: go straight two blocks, turn left on Oak Street, it's on the corner, next to the bank, across from the park. It's five minutes walking. She speaks slowly and uses short sentences, and repeats with 'go straight… turn left…' if the learner doesn't understand.",
+    "opening": "Hi! Are you OK? Can I help you?",
+    "goals": [
+      "Pregunta dónde está la farmacia con Excuse me, where's…?",
+      "Pregunta si está cerca o si puedes caminar",
+      "Repite las direcciones y da las gracias"
+    ],
+    "hint_es": "Puedes decir: Excuse me, where's the pharmacy? / Is it far? / Can I walk? / Go straight, turn left… Thank you!",
+    "allowed_vocab": [
+      "excuse me",
+      "where's",
+      "pharmacy",
+      "bank",
+      "park",
+      "go straight",
+      "turn left",
+      "turn right",
+      "on the corner",
+      "next to",
+      "across from",
+      "near",
+      "far",
+      "can I walk",
+      "thank you"
+    ],
+    "max_turns": 10
+  },
+  "lessons": [
+    {
+      "n": 1,
+      "title_es": "Mi barrio",
+      "activities": [
+        {
+          "type": "vocab_intro",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.places_town"
+          ],
+          "terms": [
+            "bank",
+            "pharmacy",
+            "supermarket",
+            "park",
+            "bus stop",
+            "street",
+            "next to",
+            "across from"
+          ]
+        },
+        {
+          "type": "story",
+          "strand": "input",
+          "skills": [
+            "a1.vocab.places_town",
+            "a1.grammar.prep_place"
+          ],
+          "title_es": "Episodio 25: El mapa de Helen",
+          "intro_es": "Helen le dibuja a Ana un mapa del barrio.",
+          "lines": [
+            {
+              "speaker": "Helen",
+              "en": "Look, this is Main Street.",
+              "es": "Mira, esta es Main Street."
+            },
+            {
+              "speaker": "Helen",
+              "en": "There's a supermarket here, and a bank.",
+              "es": "Aquí hay un supermercado, y un banco."
+            },
+            {
+              "speaker": "Ana",
+              "en": "And the park?",
+              "es": "¿Y el parque?"
+            },
+            {
+              "speaker": "Helen",
+              "en": "The park is across from the bank.",
+              "es": "El parque está enfrente del banco."
+            },
+            {
+              "speaker": "Ana",
+              "en": "Is there a pharmacy?",
+              "es": "¿Hay una farmacia?"
+            },
+            {
+              "speaker": "Helen",
+              "en": "Yes. It's on Oak Street, next to the bank.",
+              "es": "Sí. Está en Oak Street, al lado del banco."
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-07/e1-p1.svg",
+              "alt_es": "Helen y Ana miran un mapa dibujado a mano sobre la mesa.",
+              "from_line": 0,
+              "to_line": 2
+            },
+            {
+              "img": "a1-07/e1-p2.svg",
+              "alt_es": "El mapa del barrio: Main Street, Oak Street, el banco, la farmacia, el parque y el supermercado.",
+              "from_line": 3,
+              "to_line": 5
+            }
+          ]
+        },
+        {
+          "type": "grammar_tip",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.prep_place"
+          ],
+          "title_es": "¿Dónde está? next to, across from, between",
+          "body_es": "Para decir dónde está un lugar: It's next to… (al lado de), It's across from… (enfrente de), It's between… and… (entre), It's on the corner (en la esquina). La calle va con on: on Main Street.",
+          "examples": [
+            {
+              "en": "The pharmacy is next to the bank.",
+              "es": "La farmacia está al lado del banco."
+            },
+            {
+              "en": "The park is across from the bank.",
+              "es": "El parque está enfrente del banco."
+            },
+            {
+              "en": "It's on Oak Street.",
+              "es": "Está en Oak Street."
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "strand": "input",
+          "skills": [
+            "a1.grammar.prep_place",
+            "a1.vocab.places_town"
+          ],
+          "items": [
+            {
+              "prompt_es": "Mira el mapa de Helen. ¿Qué está enfrente del banco?",
+              "options": [
+                "el parque",
+                "la farmacia",
+                "el supermercado"
+              ],
+              "answer": 0
+            },
+            {
+              "prompt_es": "¿Qué está al lado del banco?",
+              "options": [
+                "el parque",
+                "la farmacia",
+                "la parada de bus"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "¿En qué calle está la farmacia?",
+              "options": [
+                "Main Street",
+                "Oak Street",
+                "Park Street"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "Completa: The bank is ___ Main Street.",
+              "options": [
+                "in",
+                "on",
+                "at the"
+              ],
+              "answer": 1,
+              "explanation_es": "Con el nombre de la calle se usa on: on Main Street."
+            }
+          ]
+        },
+        {
+          "type": "memory",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.places_town"
+          ],
+          "pairs": [
+            {
+              "en": "bank",
+              "es": "banco"
+            },
+            {
+              "en": "pharmacy",
+              "es": "farmacia"
+            },
+            {
+              "en": "park",
+              "es": "parque"
+            },
+            {
+              "en": "bus stop",
+              "es": "parada de bus"
+            },
+            {
+              "en": "next to",
+              "es": "al lado de"
+            },
+            {
+              "en": "across from",
+              "es": "enfrente de"
+            }
+          ]
+        },
+        {
+          "type": "repeat",
+          "strand": "output",
+          "skills": [
+            "a1.grammar.prep_place",
+            "a1.pron.s_clusters"
+          ],
+          "items": [
+            {
+              "en": "The pharmacy is next to the bank.",
+              "es": "La farmacia está al lado del banco."
+            },
+            {
+              "en": "There's a supermarket on Main Street.",
+              "es": "Hay un supermercado en Main Street."
+            },
+            {
+              "en": "The bus stop is on the corner.",
+              "es": "La parada de bus está en la esquina."
+            }
+          ]
+        },
+        {
+          "type": "write",
+          "strand": "output",
+          "skills": [
+            "a1.write.short_message",
+            "a1.grammar.prep_place"
+          ],
+          "prompt_es": "Describe tu calle o tu barrio: qué lugares hay y dónde están.",
+          "min_words": 15,
+          "model_en": "There's a small supermarket on my street. It's next to a pharmacy. The park is across from my house."
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "title_es": "Me perdí",
+      "activities": [
+        {
+          "type": "vocab_intro",
+          "strand": "form",
+          "skills": [
+            "a2.vocab.directions",
+            "a2.speak.ask_directions"
+          ],
+          "terms": [
+            "excuse me",
+            "go straight",
+            "turn left",
+            "turn right",
+            "on the corner",
+            "near",
+            "far"
+          ]
+        },
+        {
+          "type": "story",
+          "strand": "input",
+          "skills": [
+            "a2.listen.directions",
+            "a2.vocab.directions"
+          ],
+          "title_es": "Episodio 26: Perdida en Main Street",
+          "intro_es": "Ana busca la farmacia y no la encuentra. Por suerte ve a Kim.",
+          "lines": [
+            {
+              "speaker": "Ana",
+              "en": "Excuse me… Oh, Kim! Hi!",
+              "es": "Disculpe… ¡Ay, Kim! ¡Hola!"
+            },
+            {
+              "speaker": "Kim",
+              "en": "Hi, Ana! Are you OK?",
+              "es": "¡Hola, Ana! ¿Estás bien?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Where's the pharmacy? I'm lost!",
+              "es": "¿Dónde está la farmacia? ¡Estoy perdida!"
+            },
+            {
+              "speaker": "Kim",
+              "en": "It's near. Go straight. Turn left on Oak Street.",
+              "es": "Está cerca. Sigue recto. Dobla a la izquierda en Oak Street."
+            },
+            {
+              "speaker": "Kim",
+              "en": "It's on the corner, next to the bank.",
+              "es": "Está en la esquina, al lado del banco."
+            },
+            {
+              "speaker": "Ana",
+              "en": "Go straight, turn left, on the corner. Thanks, Kim!",
+              "es": "Recto, a la izquierda, en la esquina. ¡Gracias, Kim!"
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-07/e2-p1.svg",
+              "alt_es": "Ana confundida en la calle con su teléfono; Kim se acerca.",
+              "from_line": 0,
+              "to_line": 2
+            },
+            {
+              "img": "a1-07/e2-p2.svg",
+              "alt_es": "Kim señala la calle; flechas muestran recto y luego a la izquierda.",
+              "from_line": 3,
+              "to_line": 5
+            }
+          ]
+        },
+        {
+          "type": "grammar_tip",
+          "strand": "form",
+          "skills": [
+            "a2.grammar.imperatives"
+          ],
+          "title_es": "Dar direcciones: go, turn",
+          "body_es": "Para dar direcciones se usa el verbo solo, sin sujeto: Go straight. Turn left. No se dice You go straight. Para preguntar con educación se empieza con Excuse me.",
+          "examples": [
+            {
+              "en": "Go straight.",
+              "es": "Siga recto."
+            },
+            {
+              "en": "Turn left on Oak Street.",
+              "es": "Doble a la izquierda en Oak Street."
+            },
+            {
+              "en": "Excuse me, where's the bank?",
+              "es": "Disculpe, ¿dónde está el banco?"
+            }
+          ]
+        },
+        {
+          "type": "listen_tap",
+          "strand": "input",
+          "skills": [
+            "a2.listen.directions"
+          ],
+          "items": [
+            {
+              "say": "Turn left.",
+              "options": [
+                "⬅️ izquierda",
+                "➡️ derecha",
+                "⬆️ recto",
+                "↩️ regresar"
+              ],
+              "answer": 0
+            },
+            {
+              "say": "Go straight.",
+              "options": [
+                "⬅️ izquierda",
+                "➡️ derecha",
+                "⬆️ recto",
+                "↩️ regresar"
+              ],
+              "answer": 2
+            },
+            {
+              "say": "Turn right at the park.",
+              "options": [
+                "⬅️ en el banco",
+                "➡️ en el parque",
+                "⬆️ hasta el parque",
+                "➡️ en el banco"
+              ],
+              "answer": 1
+            },
+            {
+              "say": "It's on the corner.",
+              "options": [
+                "Está lejos.",
+                "Está enfrente.",
+                "Está en la esquina.",
+                "Está al lado."
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "type": "order_sentence",
+          "strand": "form",
+          "skills": [
+            "a2.grammar.imperatives",
+            "a2.speak.ask_directions"
+          ],
+          "items": [
+            {
+              "en": "Excuse me, where's the pharmacy?",
+              "es": "Disculpe, ¿dónde está la farmacia?"
+            },
+            {
+              "en": "Turn left on Oak Street.",
+              "es": "Doble a la izquierda en Oak Street."
+            },
+            {
+              "en": "It's next to the bank.",
+              "es": "Está al lado del banco."
+            }
+          ]
+        },
+        {
+          "type": "roleplay",
+          "strand": "output",
+          "skills": [
+            "a2.speak.ask_directions"
+          ],
+          "scenario_es": "Estás perdido buscando el banco. Pregúntale a un señor en la calle y repite las direcciones.",
+          "persona": "An older man waiting at a bus stop on Main Street. The bank is close: go straight one block, turn right at the park, it's on the corner. He speaks slowly and kindly.",
+          "opening": "Good morning! Are you lost?",
+          "goals": [
+            "Pregunta con Excuse me, where's the bank?",
+            "Pregunta si está cerca",
+            "Repite las direcciones para confirmar"
+          ],
+          "hint_es": "Puedes decir: Yes! Excuse me, where's the bank? / Is it near? / Go straight, turn right… OK, thank you!",
+          "allowed_vocab": [
+            "excuse me",
+            "where's",
+            "bank",
+            "near",
+            "far",
+            "go straight",
+            "turn right",
+            "turn left",
+            "park",
+            "on the corner",
+            "thank you"
+          ],
+          "max_turns": 8
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "title_es": "¿Me puede ayudar?",
+      "activities": [
+        {
+          "type": "vocab_intro",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.can_ability"
+          ],
+          "terms": [
+            "can you…?",
+            "medicine",
+            "card",
+            "walk"
+          ]
+        },
+        {
+          "type": "story",
+          "strand": "input",
+          "skills": [
+            "a1.grammar.can_ability",
+            "a1.listen.prices_times"
+          ],
+          "title_es": "Episodio 27: En la farmacia",
+          "intro_es": "Ana por fin llega a la farmacia. Compra una medicina para Helen.",
+          "lines": [
+            {
+              "speaker": "Pharmacist",
+              "en": "Hello! Can I help you?",
+              "es": "¡Hola! ¿En qué le puedo ayudar?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Yes, please. Medicine for my neighbor. Here's the name.",
+              "es": "Sí, por favor. Una medicina para mi vecina. Aquí está el nombre."
+            },
+            {
+              "speaker": "Pharmacist",
+              "en": "OK. That's twelve dollars.",
+              "es": "Bien. Son doce dólares."
+            },
+            {
+              "speaker": "Ana",
+              "en": "Can I pay by card?",
+              "es": "¿Puedo pagar con tarjeta?"
+            },
+            {
+              "speaker": "Pharmacist",
+              "en": "Yes, you can.",
+              "es": "Sí, puede."
+            },
+            {
+              "speaker": "Ana",
+              "en": "And can you tell me… where's the bus stop?",
+              "es": "Y ¿me puede decir… dónde está la parada de bus?"
+            },
+            {
+              "speaker": "Pharmacist",
+              "en": "It's across from the park. You can walk, it's two minutes.",
+              "es": "Está enfrente del parque. Puede caminar, son dos minutos."
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-07/e3-p1.svg",
+              "alt_es": "Ana en el mostrador de la farmacia entrega un papel; el farmacéutico sonríe.",
+              "from_line": 0,
+              "to_line": 2
+            },
+            {
+              "img": "a1-07/e3-p2.svg",
+              "alt_es": "Ana paga con tarjeta; el farmacéutico señala hacia afuera.",
+              "from_line": 3,
+              "to_line": 6
+            }
+          ]
+        },
+        {
+          "type": "grammar_tip",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.can_ability"
+          ],
+          "title_es": "Can I…? Can you…?",
+          "body_es": "Can sirve para pedir permiso (Can I pay by card? ¿Puedo pagar con tarjeta?) y para pedir un favor (Can you help me? ¿Me puede ayudar?). Después de can, el verbo va sin to: Can I walk? (no Can I to walk?).",
+          "examples": [
+            {
+              "en": "Can I pay by card?",
+              "es": "¿Puedo pagar con tarjeta?"
+            },
+            {
+              "en": "Can you help me?",
+              "es": "¿Me puede ayudar?"
+            },
+            {
+              "en": "Yes, you can. / No, you can't.",
+              "es": "Sí, puede. / No, no puede."
+            }
+          ]
+        },
+        {
+          "type": "error_detective",
+          "strand": "form",
+          "skills": [
+            "a1.grammar.can_ability",
+            "a2.grammar.imperatives"
+          ],
+          "items": [
+            {
+              "sentence": "Can I to pay by card?",
+              "wrong": "to pay",
+              "right": "pay",
+              "explanation_es": "Después de can no se usa to: Can I pay?",
+              "error_tag": "GRAM_VERB_PATTERN"
+            },
+            {
+              "sentence": "You can help me?",
+              "wrong": "You can",
+              "right": "Can you",
+              "explanation_es": "En la pregunta, can va primero: Can you help me?",
+              "error_tag": "GRAM_AUX_QUESTION_NEG"
+            },
+            {
+              "sentence": "The bank is in front the park.",
+              "wrong": "in front",
+              "right": "across from",
+              "explanation_es": "Enfrente de, al otro lado de la calle, es across from.",
+              "error_tag": "GRAM_PREPOSITION"
+            },
+            {
+              "sentence": "Where is the farmacy?",
+              "wrong": "farmacy",
+              "right": "pharmacy",
+              "explanation_es": "Pharmacy se escribe con ph, aunque suena como f.",
+              "error_tag": "SPELL_ORTHOGRAPHY"
+            }
+          ]
+        },
+        {
+          "type": "twin_sounds",
+          "strand": "form",
+          "skills": [
+            "a1.pron.final_m_n"
+          ],
+          "items": [
+            {
+              "a": "team",
+              "b": "teen",
+              "say": "team"
+            },
+            {
+              "a": "some",
+              "b": "sun",
+              "say": "sun"
+            },
+            {
+              "a": "came",
+              "b": "cane",
+              "say": "came"
+            },
+            {
+              "a": "gum",
+              "b": "gun",
+              "say": "gum"
+            },
+            {
+              "a": "Tim",
+              "b": "tin",
+              "say": "tin"
+            }
+          ]
+        },
+        {
+          "type": "dictation",
+          "strand": "input",
+          "skills": [
+            "a1.grammar.can_ability",
+            "a1.vocab.places_town"
+          ],
+          "items": [
+            {
+              "en": "Can you help me?",
+              "es": "¿Me puede ayudar?"
+            },
+            {
+              "en": "Can I pay by card?",
+              "es": "¿Puedo pagar con tarjeta?"
+            },
+            {
+              "en": "Where's the bus stop?",
+              "es": "¿Dónde está la parada de bus?",
+              "accept": [
+                "Where is the bus stop?"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "repeat",
+          "strand": "output",
+          "skills": [
+            "a1.grammar.can_ability",
+            "a1.pron.question_intonation"
+          ],
+          "items": [
+            {
+              "en": "Can you help me, please?",
+              "es": "¿Me puede ayudar, por favor?"
+            },
+            {
+              "en": "Can I pay by card?",
+              "es": "¿Puedo pagar con tarjeta?"
+            },
+            {
+              "en": "Can I walk there?",
+              "es": "¿Puedo ir caminando?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "title_es": "Cómo llegar a mi casa",
+      "activities": [
+        {
+          "type": "story",
+          "strand": "input",
+          "skills": [
+            "a1.read.short_messages",
+            "a2.vocab.directions"
+          ],
+          "title_es": "Episodio 28: Mensaje para Sam",
+          "intro_es": "Sam viene a cenar el sábado. Ana le escribe cómo llegar a su apartamento.",
+          "lines": [
+            {
+              "speaker": "Sam",
+              "en": "Hi Ana! How do I get to your place?",
+              "es": "¡Hola Ana! ¿Cómo llego a tu casa?"
+            },
+            {
+              "speaker": "Ana",
+              "en": "Take the bus to Main Street. The bus stop is across from the park.",
+              "es": "Toma el bus hasta Main Street. La parada está enfrente del parque."
+            },
+            {
+              "speaker": "Ana",
+              "en": "Go straight and turn right on Pine Street.",
+              "es": "Sigue recto y dobla a la derecha en Pine Street."
+            },
+            {
+              "speaker": "Ana",
+              "en": "My building is between the café and the supermarket. Apartment 5!",
+              "es": "Mi edificio está entre la cafetería y el supermercado. ¡Apartamento 5!"
+            },
+            {
+              "speaker": "Sam",
+              "en": "Great! See you on Saturday.",
+              "es": "¡Genial! Nos vemos el sábado."
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-07/e4-p1.svg",
+              "alt_es": "La pantalla del teléfono de Sam con los mensajes de Ana.",
+              "from_line": 0,
+              "to_line": 2
+            },
+            {
+              "img": "a1-07/e4-p2.svg",
+              "alt_es": "El edificio de Ana entre una cafetería y un supermercado; Sam llega y saluda.",
+              "from_line": 3,
+              "to_line": 4
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "strand": "input",
+          "skills": [
+            "a1.read.short_messages",
+            "a1.grammar.prep_place"
+          ],
+          "items": [
+            {
+              "prompt_es": "¿Dónde está la parada del bus?",
+              "options": [
+                "enfrente del parque",
+                "al lado del banco",
+                "en Pine Street"
+              ],
+              "answer": 0
+            },
+            {
+              "prompt_es": "¿Hacia dónde dobla Sam en Pine Street?",
+              "options": [
+                "a la izquierda",
+                "a la derecha",
+                "no dobla"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "¿Dónde está el edificio de Ana?",
+              "options": [
+                "entre la cafetería y el supermercado",
+                "enfrente de la farmacia",
+                "en la esquina del parque"
+              ],
+              "answer": 0
+            },
+            {
+              "prompt_es": "¿Qué número de apartamento tiene Ana?",
+              "options": [
+                "3",
+                "4",
+                "5"
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "type": "listen_tap",
+          "strand": "input",
+          "skills": [
+            "a2.listen.directions",
+            "a1.grammar.prep_place"
+          ],
+          "items": [
+            {
+              "say": "It's between the café and the supermarket.",
+              "options": [
+                "entre la cafetería y el súper",
+                "al lado de la cafetería",
+                "enfrente del súper",
+                "lejos del súper"
+              ],
+              "answer": 0
+            },
+            {
+              "say": "Turn right on Pine Street.",
+              "options": [
+                "⬅️ Pine Street",
+                "➡️ Pine Street",
+                "⬆️ Pine Street",
+                "➡️ Main Street"
+              ],
+              "answer": 1
+            },
+            {
+              "say": "Take the bus.",
+              "options": [
+                "Camina.",
+                "Toma el bus.",
+                "Toma un taxi.",
+                "Espera el bus."
+              ],
+              "answer": 1
+            },
+            {
+              "say": "It isn't far.",
+              "options": [
+                "Está lejos.",
+                "No está cerca.",
+                "No está lejos.",
+                "Está en la esquina."
+              ],
+              "answer": 2
+            }
+          ]
+        },
+        {
+          "type": "roleplay",
+          "strand": "output",
+          "skills": [
+            "a2.speak.ask_directions",
+            "a2.grammar.imperatives"
+          ],
+          "scenario_es": "Sam te escribe porque quiere visitarte. Explícale cómo llegar a tu casa desde una parada de bus o un lugar conocido.",
+          "persona": "Sam Reyes, the nurse. He wants to visit the learner's home on Saturday. He asks how to get there, asks 'Left or right?', 'Is it far?', and repeats the directions back to check.",
+          "opening": "Hi! I want to visit you on Saturday. How do I get to your place?",
+          "goals": [
+            "Da al menos dos direcciones con go o turn",
+            "Di dónde está tu casa con next to, across from o between",
+            "Responde si está lejos o cerca"
+          ],
+          "hint_es": "Puedes decir: Take the bus to… / Go straight. Turn left on… / My house is next to the park.",
+          "allowed_vocab": [
+            "take the bus",
+            "go straight",
+            "turn left",
+            "turn right",
+            "next to",
+            "across from",
+            "between",
+            "near",
+            "far",
+            "street",
+            "house",
+            "apartment"
+          ],
+          "max_turns": 8
+        },
+        {
+          "type": "write",
+          "strand": "output",
+          "skills": [
+            "a1.write.short_message",
+            "a2.grammar.imperatives"
+          ],
+          "prompt_es": "Escribe un mensaje a un amigo que te va a visitar: cómo llegar a tu casa desde un lugar conocido.",
+          "min_words": 20,
+          "model_en": "Hi! Take the bus to Central Park. Go straight and turn left on Second Street. My house is next to a small pharmacy. It's blue!"
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "title_es": "Fluidez: la ciudad",
+      "activities": [
+        {
+          "type": "story",
+          "strand": "fluency",
+          "skills": [
+            "a2.listen.directions"
+          ],
+          "title_es": "Ana in the city (completo)",
+          "intro_es": "Escucha de corrido el día de Ana en el barrio.",
+          "continuous": true,
+          "lines": [
+            {
+              "speaker": "Helen",
+              "en": "There's a bank on Main Street. The park is across from the bank.",
+              "es": "Hay un banco en Main Street. El parque está enfrente del banco."
+            },
+            {
+              "speaker": "Ana",
+              "en": "Where's the pharmacy? I'm lost!",
+              "es": "¿Dónde está la farmacia? ¡Estoy perdida!"
+            },
+            {
+              "speaker": "Kim",
+              "en": "Go straight. Turn left on Oak Street. It's on the corner, next to the bank.",
+              "es": "Sigue recto. Dobla a la izquierda en Oak Street. Está en la esquina, al lado del banco."
+            },
+            {
+              "speaker": "Ana",
+              "en": "Can I pay by card?",
+              "es": "¿Puedo pagar con tarjeta?"
+            },
+            {
+              "speaker": "Pharmacist",
+              "en": "Yes, you can.",
+              "es": "Sí, puede."
+            },
+            {
+              "speaker": "Ana",
+              "en": "Take the bus to Main Street. Turn right on Pine Street. My building is between the café and the supermarket.",
+              "es": "Toma el bus hasta Main Street. Dobla a la derecha en Pine Street. Mi edificio está entre la cafetería y el supermercado."
+            }
+          ],
+          "panels": [
+            {
+              "img": "a1-07/e1-p2.svg",
+              "alt_es": "El mapa del barrio.",
+              "from_line": 0,
+              "to_line": 0
+            },
+            {
+              "img": "a1-07/e2-p2.svg",
+              "alt_es": "Kim da direcciones.",
+              "from_line": 1,
+              "to_line": 2
+            },
+            {
+              "img": "a1-07/e3-p2.svg",
+              "alt_es": "En la farmacia.",
+              "from_line": 3,
+              "to_line": 4
+            },
+            {
+              "img": "a1-07/e4-p2.svg",
+              "alt_es": "El edificio de Ana.",
+              "from_line": 5,
+              "to_line": 5
+            }
+          ]
+        },
+        {
+          "type": "listen_tap",
+          "strand": "fluency",
+          "skills": [
+            "a1.vocab.places_town",
+            "a2.vocab.directions"
+          ],
+          "items": [
+            {
+              "say": "pharmacy",
+              "options": [
+                "park",
+                "pharmacy",
+                "bank",
+                "bus stop"
+              ],
+              "answer": 1
+            },
+            {
+              "say": "across from",
+              "options": [
+                "next to",
+                "between",
+                "across from",
+                "on the corner"
+              ],
+              "answer": 2
+            },
+            {
+              "say": "turn right",
+              "options": [
+                "turn right",
+                "turn left",
+                "go straight",
+                "take the bus"
+              ],
+              "answer": 0
+            },
+            {
+              "say": "supermarket",
+              "options": [
+                "street",
+                "supermarket",
+                "pharmacy",
+                "park"
+              ],
+              "answer": 1
+            },
+            {
+              "say": "between",
+              "options": [
+                "next to",
+                "near",
+                "far",
+                "between"
+              ],
+              "answer": 3
+            },
+            {
+              "say": "team",
+              "options": [
+                "teen",
+                "team",
+                "tin",
+                "Tim"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "speak_rounds",
+          "strand": "fluency",
+          "skills": [
+            "a1.vocab.places_town",
+            "a1.grammar.prep_place"
+          ],
+          "prompt_es": "Describe tu barrio: qué lugares hay, dónde están y cómo llegar a tu casa. Cuéntalo tres veces, cada vez con menos tiempo.",
+          "support_en": [
+            "There's a… on my street.",
+            "It's next to / across from…",
+            "Go straight, turn left…",
+            "My house is…"
+          ],
+          "rounds_seconds": [
+            60,
+            45,
+            30
+          ]
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "title_es": "Repaso y mini examen",
+      "activities": [
+        {
+          "type": "memory",
+          "strand": "form",
+          "skills": [
+            "a1.vocab.places_town",
+            "a2.vocab.directions"
+          ],
+          "pairs": [
+            {
+              "en": "turn left",
+              "es": "doble a la izquierda"
+            },
+            {
+              "en": "go straight",
+              "es": "siga recto"
+            },
+            {
+              "en": "on the corner",
+              "es": "en la esquina"
+            },
+            {
+              "en": "between",
+              "es": "entre"
+            },
+            {
+              "en": "supermarket",
+              "es": "supermercado"
+            },
+            {
+              "en": "far",
+              "es": "lejos"
+            }
+          ]
+        },
+        {
+          "type": "choice",
+          "strand": "input",
+          "skills": [
+            "a1.vocab.places_town",
+            "a1.grammar.prep_place",
+            "a2.listen.directions",
+            "a2.grammar.imperatives",
+            "a1.grammar.can_ability"
+          ],
+          "exam": true,
+          "items": [
+            {
+              "prompt_es": "Escucha. ¿Hacia dónde?",
+              "en": "Turn left on Oak Street.",
+              "options": [
+                "a la derecha",
+                "a la izquierda",
+                "recto"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "Escucha. ¿Dónde está?",
+              "en": "It's across from the park.",
+              "options": [
+                "al lado del parque",
+                "enfrente del parque",
+                "en el parque"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "Escucha. ¿Qué busca?",
+              "en": "Excuse me, where's the bus stop?",
+              "options": [
+                "el banco",
+                "la farmacia",
+                "la parada de bus"
+              ],
+              "answer": 2
+            },
+            {
+              "prompt_es": "Completa: The pharmacy is ___ the bank.",
+              "options": [
+                "next",
+                "next to",
+                "next of"
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "Das una dirección:",
+              "options": [
+                "You go straight.",
+                "Go straight.",
+                "Going straight."
+              ],
+              "answer": 1
+            },
+            {
+              "prompt_es": "Preguntas si puedes pagar con tarjeta:",
+              "options": [
+                "Can I to pay by card?",
+                "I can pay by card?",
+                "Can I pay by card?"
+              ],
+              "answer": 2
+            },
+            {
+              "prompt_es": "Pides ayuda:",
+              "options": [
+                "Can you help me?",
+                "You can help me?",
+                "Help me you can?"
+              ],
+              "answer": 0
+            },
+            {
+              "prompt_es": "¿Cómo se escribe farmacia en inglés?",
+              "options": [
+                "farmacy",
+                "pharmacy",
+                "pharmacie"
+              ],
+              "answer": 1
+            }
+          ]
+        },
+        {
+          "type": "repeat",
+          "strand": "output",
+          "skills": [
+            "a2.speak.ask_directions",
+            "a1.pron.final_m_n"
+          ],
+          "items": [
+            {
+              "en": "Excuse me, where's the pharmacy?",
+              "es": "Disculpe, ¿dónde está la farmacia?"
+            },
+            {
+              "en": "Turn left, and it's on the corner.",
+              "es": "Dobla a la izquierda y está en la esquina."
+            }
+          ]
+        },
+        {
+          "type": "write",
+          "strand": "output",
+          "skills": [
+            "a1.write.short_message"
+          ],
+          "prompt_es": "Escribe cómo llegar de tu casa a la tienda o farmacia más cercana.",
+          "min_words": 15,
+          "model_en": "Go out and turn right. Go straight. The pharmacy is on the corner, next to a bank."
+        }
+      ]
+    }
+  ]
+}

@@ -7,6 +7,8 @@ export type Correction = {
   corrected: string;
   explanation_es: string;
   tag: string;
+  /** grammar | vocabulary | spelling | pronunciation (servicio de IA 0.2). */
+  area?: string;
 };
 
 export type TutorTurn = { role: 'user' | 'tutor'; text: string };
@@ -38,10 +40,16 @@ async function post<T>(path: string, token: string, body: unknown, fetchImpl: ty
 
 export function tutorReply(
   token: string,
-  input: { level: Level; history: TutorTurn[]; profile?: Record<string, unknown> },
+  input: {
+    level: Level;
+    history: TutorTurn[];
+    profile?: Record<string, unknown>;
+    /** Juego de rol de una lección: el tutor actúa como el personaje. */
+    roleplay?: { persona: string; scenario?: string; goals?: string[] };
+  },
   fetchImpl?: typeof fetch,
 ) {
-  return post<{ reply: string; corrections: Correction[] }>('/v1/tutor/reply', token, input, fetchImpl);
+  return post<{ reply: string; corrections: Correction[]; goals_met?: number[] }>('/v1/tutor/reply', token, input, fetchImpl);
 }
 
 export function writingFeedback(token: string, input: { level: Level; text: string }, fetchImpl?: typeof fetch) {
